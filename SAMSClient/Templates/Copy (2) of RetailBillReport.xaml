@@ -1,0 +1,643 @@
+﻿<FlowDocument xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+              xmlns:xrd="clr-namespace:CodeReason.Reports.Document;assembly=CodeReason.Reports"
+              xmlns:xrbc="clr-namespace:CodeReason.Reports.Document.Barcode;assembly=CodeReason.Reports"
+              PageHeight="29.7cm" PageWidth="21cm" ColumnWidth="21cm">
+    <xrd:ReportProperties>
+        <xrd:ReportProperties.ReportName>BILL</xrd:ReportProperties.ReportName>
+        <xrd:ReportProperties.ReportTitle>Complex Report</xrd:ReportProperties.ReportTitle>
+    </xrd:ReportProperties>
+  
+    
+    <Section Padding="40,10,20,10" FontSize="12" BreakPageBefore="True" FontFamily="Verdana">
+        <Table CellSpacing="0">
+            <Table.Columns>
+                <TableColumn Width="*" />
+                <TableColumn Width="*" />
+                <TableColumn Width="*" />
+            </Table.Columns>
+            <TableRowGroup>
+                <TableRow>
+                    <TableCell >
+                        <Paragraph FontSize="12" FontWeight="Bold" TextAlignment="Left" >
+                            Bill No.:
+                            <xrd:InlineDocumentValue PropertyName="BillNo" />
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell >
+                        <Paragraph FontSize="12"   TextAlignment="Center" >
+                            <xrd:InlineDocumentValue PropertyName="BillType"/>
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell >
+                        <Paragraph FontSize="12" FontWeight="Bold" TextAlignment="Right" >
+                            Date:
+                            <xrd:InlineDocumentValue PropertyName="BillDate" />
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+            </TableRowGroup>
+        </Table>
+
+
+        <Table CellSpacing="0">
+            <Table.Columns>
+                <TableColumn Width="*" />                
+            </Table.Columns>
+            <TableRowGroup>
+                
+                <TableRow>
+                    <TableCell >                        
+                        <Paragraph TextAlignment="Center" >
+                            <Image Tag="logos.jpg" Width="12cm" Height="2cm"  />
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+                <TableRow>
+                    <TableCell >
+                        <Paragraph FontSize="10" Margin="2" TextAlignment="Center" >
+                            <Bold>
+                                <xrd:InlineDocumentValue PropertyName="BusinessDescription"/>
+                            </Bold>
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+                <TableRow>
+                    <TableCell >
+                        <Paragraph FontSize="10"  TextAlignment="Center"  >
+                            <xrd:InlineDocumentValue PropertyName="Address1" /> ,
+                            <xrd:InlineDocumentValue PropertyName="Place" /> .
+                             Phone:
+                            <xrd:InlineDocumentValue PropertyName="Phone" /> ,
+                           TIN:
+                            <xrd:InlineDocumentValue PropertyName="TIN" /> .
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+                
+            </TableRowGroup>
+        </Table>
+
+        <Table CellSpacing="0" >
+            <Table.Columns >
+                <TableColumn Width="0.5*"  />
+                <TableColumn Width="2*" />
+                <TableColumn Width="*" />
+            </Table.Columns>
+            <TableRowGroup>
+
+                <TableRow >
+                    <TableCell >
+                        <Paragraph FontSize="12" FontWeight="Bold" TextAlignment="Left" >Customer Name:
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell >
+                        <Paragraph FontSize="12"  TextAlignment="Left" >
+                            <xrd:InlineDocumentValue PropertyName="CustName" /> 
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>         
+                <TableRow>
+                    <TableCell >
+                        <Paragraph FontSize="12" FontWeight="Bold" TextAlignment="Left" >Phone:
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell >
+                        <Paragraph FontSize="12"  TextAlignment="Left" >
+                         <xrd:InlineDocumentValue PropertyName="CustPhone" /> 
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+            </TableRowGroup>
+        </Table>
+
+       <Table CellSpacing="0" BorderBrush="Black" BorderThickness="0.02cm">
+                <Table.Resources>
+                    <!-- Style for header/footer rows. -->
+                    <Style x:Key="headerFooterRowStyle" TargetType="{x:Type TableRowGroup}">
+                        <Setter Property="FontWeight" Value="DemiBold"/>
+                        <Setter Property="FontSize" Value="14"/>
+                        <Setter Property="Background" Value="LightGray"/>
+                    </Style>
+
+                    <!-- Style for data rows. -->
+                    <Style x:Key="dataRowStyle" TargetType="{x:Type TableRowGroup}">
+                        <Setter Property="FontSize" Value="12"/>
+                    </Style>
+
+                    <!-- Style for data cells. -->
+                    <Style TargetType="{x:Type TableCell}">
+                        <Setter Property="Padding" Value="0.1cm"/>
+                        <Setter Property="BorderBrush" Value="Black"/>
+                        <Setter Property="BorderThickness" Value="0.01cm"/>
+                    </Style>
+                </Table.Resources>
+
+            <Table.Columns>
+                <TableColumn Width="0.3*" />
+                <TableColumn Width="2*" />
+                <TableColumn Width="0.3*" />
+                <TableColumn Width="0.6*" />
+                <TableColumn Width="0.5*" />
+            </Table.Columns>
+            <TableRowGroup Style="{StaticResource headerFooterRowStyle}">
+                <TableRow>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+                            <Bold>S.No.</Bold>
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+                            <Bold>PARTICULARS</Bold>
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+                            <Bold>PCS</Bold>
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+                            <Bold>RATE</Bold>
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+                            <Bold>Amount</Bold>
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+            </TableRowGroup>
+            <TableRowGroup Style="{StaticResource dataRowStyle}">
+                <xrd:TableRowForDataTable TableName="BillData">
+                    <TableCell>
+                        <Paragraph TextAlignment="Center" >
+                            <xrd:InlineTableCellValue PropertyName="Sno" />
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph>
+                            <Bold>
+                                <xrd:InlineTableCellValue PropertyName="ProductName" />
+                            </Bold>
+                        </Paragraph>                        
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center" >
+                            <xrd:InlineTableCellValue PropertyName="Qty" />
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Right">
+                            <xrd:InlineTableCellValue PropertyName="Price" />
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Right" >
+                            <xrd:InlineTableCellValue PropertyName="Amount" AggregateGroup="Amount"/>
+                        </Paragraph>
+                    </TableCell>
+                </xrd:TableRowForDataTable>
+            </TableRowGroup>           
+        </Table>
+
+        <Table CellSpacing="0" BorderBrush="Black" BorderThickness="0">
+            <Table.Columns>
+                <TableColumn Width="0.5*" />
+                <TableColumn Width="1.5*" />
+                <TableColumn Width="0.6*" />
+                <TableColumn Width="0.6*" />
+                <TableColumn Width="0.5*" />
+            </Table.Columns>
+            <TableRowGroup >
+                <TableRow>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+                            
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Right" >
+                            <Bold>Total Amount:</Bold>
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+                            
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+                            
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph FontWeight="Bold" Padding="0,0,0.1cm,0" TextAlignment="Right" >
+                            <xrd:InlineDocumentValue PropertyName="BillAmount" />                            
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+                <TableRow>
+                    <TableCell>
+                        <Paragraph TextAlignment="Left">
+                           
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Right" >
+                            <Bold>Discount:</Bold>
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph FontWeight="Bold" Padding="0,0,0.1cm,0" TextAlignment="Right" >
+                            <xrd:InlineDocumentValue PropertyName="DisAmount" />
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>               
+                <TableRow>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Right" >
+                            <Bold>Net Amount:</Bold>
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph FontWeight="Bold" Padding="0,0,0.1cm,0" TextAlignment="Right" >
+                            <xrd:InlineDocumentValue PropertyName="NetAmount" />
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+            </TableRowGroup>           
+        </Table>
+        
+      
+        <Table CellSpacing="0">
+            <Table.Columns>
+                <TableColumn Width="*" />
+                <TableColumn Width="*" />
+                <TableColumn Width="*" />
+            </Table.Columns>
+            <TableRowGroup>
+                <TableRow>
+                    <TableCell >
+                        <Paragraph FontSize="12" FontWeight="Bold" TextAlignment="Center"  >
+                            Customer Signature                            
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell >
+                        <Paragraph FontSize="12"   TextAlignment="Center" >
+                        
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell >
+                        <Paragraph FontSize="12" FontWeight="Bold" TextAlignment="Center"  >
+                            Authorized Signature                        
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+            </TableRowGroup>
+        </Table>
+        <Paragraph FontSize="12"   TextAlignment="Center" >
+
+        </Paragraph>
+      
+        <Table CellSpacing="0">
+            <Table.Columns>
+                <TableColumn Width="*" />
+                <TableColumn Width="*" />
+                <TableColumn Width="*" />
+            </Table.Columns>
+            <TableRowGroup>
+                <TableRow>
+                    <TableCell >
+                        <Paragraph FontSize="12" FontWeight="Bold" TextAlignment="Left" >
+                            Bill No.:
+                            <xrd:InlineDocumentValue PropertyName="BillNo" />
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell >
+                        <Paragraph FontSize="12"   TextAlignment="Center" >
+                            <xrd:InlineDocumentValue PropertyName="BillType"/>
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell >
+                        <Paragraph FontSize="12" FontWeight="Bold" TextAlignment="Right" >
+                            Date:
+                            <xrd:InlineDocumentValue PropertyName="BillDate" />
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+            </TableRowGroup>
+        </Table>
+
+
+        <Table CellSpacing="0">
+            <Table.Columns>
+                <TableColumn Width="*" />
+            </Table.Columns>
+            <TableRowGroup>
+
+                <TableRow>
+                    <TableCell >
+                        <Paragraph TextAlignment="Center" >
+                            <Image Tag="logos.jpg" Width="12cm" Height="2cm"  />
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+                <TableRow>
+                    <TableCell >
+                        <Paragraph FontSize="10" Margin="2" TextAlignment="Center" >
+                            <Bold>
+                                <xrd:InlineDocumentValue PropertyName="BusinessDescription"/>
+                            </Bold>
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+                <TableRow>
+                    <TableCell >
+                        <Paragraph FontSize="10"  TextAlignment="Center"  >
+                            <xrd:InlineDocumentValue PropertyName="Address1" /> ,
+                            <xrd:InlineDocumentValue PropertyName="Place" /> .
+                             Phone:
+                            <xrd:InlineDocumentValue PropertyName="Phone" /> ,
+                           TIN:
+                            <xrd:InlineDocumentValue PropertyName="TIN" /> .
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+
+            </TableRowGroup>
+        </Table>
+
+        <Table CellSpacing="0" >
+            <Table.Columns >
+                <TableColumn Width="0.5*"  />
+                <TableColumn Width="2*" />
+                <TableColumn Width="*" />
+            </Table.Columns>
+            <TableRowGroup>
+
+                <TableRow >
+                    <TableCell >
+                        <Paragraph FontSize="12" FontWeight="Bold" TextAlignment="Left" >Customer Name:
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell >
+                        <Paragraph FontSize="12"  TextAlignment="Left" >
+                            <xrd:InlineDocumentValue PropertyName="CustName" />
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+                <TableRow>
+                    <TableCell >
+                        <Paragraph FontSize="12" FontWeight="Bold" TextAlignment="Left" >Phone:
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell >
+                        <Paragraph FontSize="12"  TextAlignment="Left" >
+                            <xrd:InlineDocumentValue PropertyName="CustPhone" />
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+            </TableRowGroup>
+        </Table>
+
+        <Table CellSpacing="0" BorderBrush="Black" BorderThickness="0.02cm">
+            <Table.Resources>
+                <!-- Style for header/footer rows. -->
+                <Style x:Key="headerFooterRowStyle" TargetType="{x:Type TableRowGroup}">
+                    <Setter Property="FontWeight" Value="DemiBold"/>
+                    <Setter Property="FontSize" Value="14"/>
+                    <Setter Property="Background" Value="LightGray"/>
+                </Style>
+
+                <!-- Style for data rows. -->
+                <Style x:Key="dataRowStyle" TargetType="{x:Type TableRowGroup}">
+                    <Setter Property="FontSize" Value="12"/>
+                </Style>
+
+                <!-- Style for data cells. -->
+                <Style TargetType="{x:Type TableCell}">
+                    <Setter Property="Padding" Value="0.1cm"/>
+                    <Setter Property="BorderBrush" Value="Black"/>
+                    <Setter Property="BorderThickness" Value="0.01cm"/>
+                </Style>
+            </Table.Resources>
+
+            <Table.Columns>
+                <TableColumn Width="0.3*" />
+                <TableColumn Width="2*" />
+                <TableColumn Width="0.3*" />
+                <TableColumn Width="0.6*" />
+                <TableColumn Width="0.5*" />
+            </Table.Columns>
+            <TableRowGroup Style="{StaticResource headerFooterRowStyle}">
+                <TableRow>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+                            <Bold>S.No.</Bold>
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+                            <Bold>PARTICULARS</Bold>
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+                            <Bold>PCS</Bold>
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+                            <Bold>RATE</Bold>
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+                            <Bold>Amount</Bold>
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+            </TableRowGroup>
+            <TableRowGroup Style="{StaticResource dataRowStyle}">
+                <xrd:TableRowForDataTable TableName="BillData">
+                    <TableCell>
+                        <Paragraph TextAlignment="Center" >
+                            <xrd:InlineTableCellValue PropertyName="Sno" />
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph>
+                            <Bold>
+                                <xrd:InlineTableCellValue PropertyName="ProductName" />
+                            </Bold>
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center" >
+                            <xrd:InlineTableCellValue PropertyName="Qty" />
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Right">
+                            <xrd:InlineTableCellValue PropertyName="Price" />
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Right" >
+                            <xrd:InlineTableCellValue PropertyName="Amount" AggregateGroup="Amount"/>
+                        </Paragraph>
+                    </TableCell>
+                </xrd:TableRowForDataTable>
+            </TableRowGroup>
+        </Table>
+
+        <Table CellSpacing="0" BorderBrush="Black" BorderThickness="0">
+            <Table.Columns>
+                <TableColumn Width="0.5*" />
+                <TableColumn Width="1.5*" />
+                <TableColumn Width="0.6*" />
+                <TableColumn Width="0.6*" />
+                <TableColumn Width="0.5*" />
+            </Table.Columns>
+            <TableRowGroup >
+                <TableRow>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Right" >
+                            <Bold>Total Amount:</Bold>
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph FontWeight="Bold" Padding="0,0,0.1cm,0" TextAlignment="Right" >
+                            <xrd:InlineDocumentValue PropertyName="BillAmount" />
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+                <TableRow>
+                    <TableCell>
+                        <Paragraph TextAlignment="Left">
+
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Right" >
+                            <Bold>Discount:</Bold>
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph FontWeight="Bold" Padding="0,0,0.1cm,0" TextAlignment="Right" >
+                            <xrd:InlineDocumentValue PropertyName="DisAmount" />
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+                <TableRow>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Right" >
+                            <Bold>Net Amount:</Bold>
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph TextAlignment="Center">
+
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell>
+                        <Paragraph FontWeight="Bold" Padding="0,0,0.1cm,0" TextAlignment="Right" >
+                            <xrd:InlineDocumentValue PropertyName="NetAmount" />
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+            </TableRowGroup>
+        </Table>
+
+
+        <Table CellSpacing="0">
+            <Table.Columns>
+                <TableColumn Width="*" />
+                <TableColumn Width="*" />
+                <TableColumn Width="*" />
+            </Table.Columns>
+            <TableRowGroup>
+                <TableRow>
+                    <TableCell >
+                        <Paragraph FontSize="12" FontWeight="Bold" TextAlignment="Center"  >
+                            Customer Signature
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell >
+                        <Paragraph FontSize="12"   TextAlignment="Center" >
+
+                        </Paragraph>
+                    </TableCell>
+                    <TableCell >
+                        <Paragraph FontSize="12" FontWeight="Bold" TextAlignment="Center"  >
+                            Authorized Signature
+                        </Paragraph>
+                    </TableCell>
+                </TableRow>
+            </TableRowGroup>
+        </Table>
+    </Section>
+</FlowDocument>
+

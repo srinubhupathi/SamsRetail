@@ -1,0 +1,1334 @@
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\bin\Debug\SAMSClient.exe
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\bin\Debug\SAMSClient.pdb
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\ResolveAssemblyReference.cache
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\MainWindow.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\MainWindow.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\App.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.cache
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSClient.g.resources
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSClient.Properties.Resources.resources
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\GenerateResource.read.1.tlog
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\GenerateResource.write.1.tlog
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSClient.exe
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSClient.pdb
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\Window1.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\Window1.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\bin\Debug\SAMSClient.exe.config
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\GenerateResource-ResGen.read.1.tlog
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\GenerateResource-ResGen.write.1.tlog
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\Resources\Skins\BaseSkin.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\Resources\Skins\BlackSkin.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\Resources\Skins\BlueSkin.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\Resources\Skins\GreenSkin.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.lref
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\RdlCompile.cache
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\RdlCompile.compiled
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\bin\Debug\SAMSData.dll
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\bin\Debug\SAMSData.pdb
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\ProductsPage.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\ProductsPage.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\PurchasePage.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\PurchasePage.g.cs
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\bin\Debug\SAMSClient.exe.config
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSClient.exe
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSClient.pdb
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\bin\Debug\SAMSClient.exe
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\bin\Debug\SAMSClient.pdb
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\bin\Debug\SAMSData.dll
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\bin\Debug\SAMSData.pdb
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\ResolveAssemblyReference.cache
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\ProductsPage.baml
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\PurchasePage.baml
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\Resources\Skins\BaseSkin.baml
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\Resources\Skins\BlackSkin.baml
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\Resources\Skins\BlueSkin.baml
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\Resources\Skins\GreenSkin.baml
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\Window1.baml
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\Window2.baml
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\MainWindow.g.cs
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\ProductsPage.g.cs
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\PurchasePage.g.cs
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\Window1.g.cs
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\Window2.g.cs
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\App.g.cs
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.cache
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.lref
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\MainWindow.baml
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSClient.g.resources
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSClient.Properties.Resources.resources
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\GenerateResource-ResGen.read.1.tlog
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\GenerateResource.read.1.tlog
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\GenerateResource-ResGen.write.1.tlog
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\GenerateResource.write.1.tlog
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\RdlCompile.cache
+E:\Srinu\SAMS\SAMS WPF Application\SAMSClient\obj\x86\Debug\RdlCompile.compiled
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\PurchaseList.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\PurchaseList.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SalePage.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SalePage.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\bin\Debug\EntityFramework.dll
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SalePageList.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SalePageList.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\AccountsPage.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\AccountsPage.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\VourcherPage.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\VourcherPage.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\bin\Debug\CodeReason.Reports.dll
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\bin\Debug\Templates\BarcodeReport.xaml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSClient_Content.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\bin\Debug\Templates\BillReport.xaml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSLogin.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSLogin.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\Resources\Skins\RoundedButton.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\ProductGroupPage.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\ProductGroupPage.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\ReportsPage.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\BillPrint.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\ReportsPage.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\BillPrint.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\LedgerReport.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\LedgerReport.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\bin\Debug\Templates\LedgerReport.xaml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\BarcodeReportPage.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\BarcodeReportPage.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\Templates\Barcodereport111.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\Templates\barcode222.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SaleProducts.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SaleProducts.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\StockReport.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\StockReport.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\bin\Debug\Templates\StockReport.xaml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\bin\Debug\Templates\DaybookReport.xaml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\DaybookReport.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\DaybookReport.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSAdminPage.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSAdminPage.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\ServicePage.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\ServicePage.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\ServicePageList.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\ServicePageList.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\UsersPage.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSAdminLogin.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\UsersPage.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSClient\obj\x86\Debug\SAMSAdminLogin.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\bin\Debug\Templates\BarcodeReport.xaml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\bin\Debug\Templates\BillReport.xaml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\bin\Debug\Templates\LedgerReport.xaml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\bin\Debug\Templates\StockReport.xaml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\bin\Debug\Templates\DaybookReport.xaml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\bin\Debug\SAMSClient.exe.config
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\bin\Debug\SAMSClient.exe
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\bin\Debug\SAMSClient.pdb
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\bin\Debug\CodeReason.Reports.dll
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\bin\Debug\EntityFramework.dll
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\bin\Debug\SAMSData.dll
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\bin\Debug\SAMSData.pdb
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\ResolveAssemblyReference.cache
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\AccountsPage.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\BarcodeReportPage.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\UsersPage.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SAMSAdminLogin.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\ServicePageList.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\ServicePage.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SAMSAdminPage.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\DaybookReport.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\StockReport.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\LedgerReport.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\ProductGroupPage.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\ProductsPage.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\PurchaseList.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\PurchasePage.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\ReportsPage.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\Resources\Skins\RoundedButton.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\Resources\Skins\BaseSkin.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\Resources\Skins\BlackSkin.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\Resources\Skins\BlueSkin.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\Resources\Skins\GreenSkin.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SalePage.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SalePageList.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SaleProducts.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SAMSLogin.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\Templates\barcode222.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\VourcherPage.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\Window1.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\BillPrint.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\AccountsPage.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\BarcodeReportPage.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\UsersPage.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SAMSAdminLogin.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\ServicePageList.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\ServicePage.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SAMSAdminPage.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\DaybookReport.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\StockReport.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\LedgerReport.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\MainWindow.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\ProductGroupPage.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\ProductsPage.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\PurchaseList.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\PurchasePage.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\ReportsPage.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SalePage.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SalePageList.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SaleProducts.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SAMSLogin.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\VourcherPage.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\Window1.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\BillPrint.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\App.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SAMSClient_Content.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.cache
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.lref
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\MainWindow.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SAMSClient.g.resources
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SAMSClient.Properties.Resources.resources
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\GenerateResource-ResGen.read.1.tlog
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\GenerateResource.read.1.tlog
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\GenerateResource-ResGen.write.1.tlog
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\GenerateResource.write.1.tlog
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\RdlCompile.cache
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\RdlCompile.compiled
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SAMSClient.exe
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SAMSClient.pdb
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SalePageRetail.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\SalePageRetail.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\PurchasePageRetail.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\PurchasePageRetail.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\bin\Debug\Templates\Barcodereport111.xaml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\MainWindowRetail.g.cs
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\obj\x86\Debug\MainWindowRetail.baml
+E:\Srinu\packages\SAMS Retail Application\SAMSClient\bin\Debug\Templates\StockReportRetail.xaml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\Templates\BarcodeReport.xaml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\Templates\BillReport.xaml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\Templates\LedgerReport.xaml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\Templates\Barcodereport111.xaml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\Templates\StockReport.xaml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\Templates\DaybookReport.xaml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\Templates\StockReportRetail.xaml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\Images\Image1.jpg
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\Images\Image2.jpg
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\Images\Image3.jpg
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\Images\Image4.jpg
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\Images\Image5.jpg
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\SAMSClient.exe.config
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\SAMSClient.exe
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\SAMSClient.pdb
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\CodeReason.Reports.dll
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\EntityFramework.dll
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\SAMSData.dll
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\SAMSData.pdb
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\ResolveAssemblyReference.cache
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\AccountsPage.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\BarcodeReportPage.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\PurchasePage.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SalePageRetail.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\UsersPage.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SAMSAdminLogin.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\ServicePageList.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\ServicePage.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SAMSAdminPage.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\DaybookReport.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\StockReport.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\LedgerReport.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\ProductGroupPage.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\ProductsPage.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\PurchaseList.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\PurchasePageRetail.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\ReportsPage.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\Resources\Skins\RoundedButton.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\Resources\Skins\BaseSkin.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\Resources\Skins\BlackSkin.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\Resources\Skins\BlueSkin.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\Resources\Skins\GreenSkin.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SalePage.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SalePageList.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SaleProducts.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SAMSLogin.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\Templates\barcode222.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\VourcherPage.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\Window1.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\BillPrint.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\AccountsPage.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\BarcodeReportPage.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\MainWindowRetail.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\PurchasePage.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SalePageRetail.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\UsersPage.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SAMSAdminLogin.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\ServicePageList.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\ServicePage.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SAMSAdminPage.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\DaybookReport.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\StockReport.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\LedgerReport.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\MainWindow.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\ProductGroupPage.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\ProductsPage.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\PurchaseList.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\PurchasePageRetail.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\ReportsPage.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SalePage.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SalePageList.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SaleProducts.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SAMSLogin.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\VourcherPage.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\Window1.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\BillPrint.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\App.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SAMSClient_Content.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.cache
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.lref
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\MainWindowRetail.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\MainWindow.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SAMSClient.g.resources
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SAMSClient.Properties.Resources.resources
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\GenerateResource-ResGen.read.1.tlog
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\GenerateResource.read.1.tlog
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\GenerateResource-ResGen.write.1.tlog
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\GenerateResource.write.1.tlog
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\RdlCompile.cache
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\RdlCompile.compiled
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SAMSClient.exe
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SAMSClient.pdb
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SalePageListRetail.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\PurchaseListRetail.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\SalePageListRetail.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\PurchaseListRetail.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\bin\Debug\Templates\JobCardReport.xaml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\JobCardPrint.baml
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\JobCardPrint.g.cs
+E:\Srinu\packages\SAMS Generic Application\SAMSClient\obj\x86\Debug\Templates\Copy of Barcodereport111.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\SAMSClient.exe.config
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SAMSClient.exe
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SAMSClient.pdb
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\ResolveAssemblyReference.cache
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\AccountsPage.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\BarcodeReportPage.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\JobCardPrint.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SalePageListRetail.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\PurchaseListRetail.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\PurchasePage.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SalePageRetail.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\Templates\Copy of Barcodereport111.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\UsersPage.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SAMSAdminLogin.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\ServicePageList.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\ServicePage.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SAMSAdminPage.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\DaybookReport.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\StockReport.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\LedgerReport.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\ProductGroupPage.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\ProductsPage.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\PurchaseList.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\PurchasePageRetail.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\ReportsPage.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\Resources\Skins\RoundedButton.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\Resources\Skins\BaseSkin.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\Resources\Skins\BlackSkin.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\Resources\Skins\BlueSkin.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\Resources\Skins\GreenSkin.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SalePage.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SalePageList.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SaleProducts.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SAMSLogin.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\Templates\barcode222.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\VourcherPage.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\Window1.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\BillPrint.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\AccountsPage.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\BarcodeReportPage.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\JobCardPrint.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SalePageListRetail.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\PurchaseListRetail.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\MainWindowRetail.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\PurchasePage.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SalePageRetail.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\UsersPage.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SAMSAdminLogin.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\ServicePageList.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\ServicePage.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SAMSAdminPage.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\DaybookReport.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\StockReport.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\LedgerReport.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\MainWindow.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\ProductGroupPage.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\ProductsPage.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\PurchaseList.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\PurchasePageRetail.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\ReportsPage.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SalePage.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SalePageList.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SaleProducts.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SAMSLogin.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\VourcherPage.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\Window1.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\BillPrint.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\App.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SAMSClient_Content.g.cs
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.cache
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.lref
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\Templates\StockReportRetail.xaml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\Templates\JobCardReport.xaml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\Images\Image1.jpg
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\Images\Image2.jpg
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\Images\Image3.jpg
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\Images\Image4.jpg
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\Images\Image5.jpg
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\Templates\BarcodeReport.xaml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\Templates\BillReport.xaml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\Templates\LedgerReport.xaml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\Templates\Barcodereport111.xaml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\Templates\StockReport.xaml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\Templates\DaybookReport.xaml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\SAMSClient.exe
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\SAMSClient.pdb
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\CodeReason.Reports.dll
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\EntityFramework.dll
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\SAMSData.dll
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\bin\Debug\SAMSData.pdb
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\MainWindowRetail.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\MainWindow.baml
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SAMSClient.g.resources
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\SAMSClient.Properties.Resources.resources
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\GenerateResource.read.1.tlog
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\GenerateResource.write.1.tlog
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\RdlCompile.cache
+E:\Srinu\SAMS Generic Application_30thNov\SAMSClient\obj\x86\Debug\RdlCompile.compiled
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\SAMSClient.exe.config
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SAMSClient.exe
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SAMSClient.pdb
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\Templates\StockReportRetail.xaml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\Templates\JobCardReport.xaml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\Images\Image1.jpg
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\Images\Image2.jpg
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\Images\Image3.jpg
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\Images\Image4.jpg
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\Images\Image5.jpg
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\Templates\BarcodeReport.xaml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\Templates\BillReport.xaml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\Templates\LedgerReport.xaml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\Templates\Barcodereport111.xaml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\Templates\StockReport.xaml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\Templates\DaybookReport.xaml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\SAMSClient.exe
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\SAMSClient.pdb
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\CodeReason.Reports.dll
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\EntityFramework.dll
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\SAMSData.dll
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\SAMSData.pdb
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\ResolveAssemblyReference.cache
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\AccountsPage.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\BarcodeReportPage.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\Dictionary1.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\JobCardPrint.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SalePageListRetail.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\PurchaseListRetail.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\PurchasePage.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SalePageRetail.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\Templates\Copy of Barcodereport111.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\UsersPage.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SAMSAdminLogin.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\ServicePageList.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\ServicePage.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SAMSAdminPage.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\DaybookReport.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\StockReport.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\LedgerReport.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\ProductGroupPage.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\ProductsPage.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\PurchaseList.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\PurchasePageRetail.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\ReportsPage.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\Resources\Skins\RoundedButton.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\Resources\Skins\BaseSkin.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\Resources\Skins\BlackSkin.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\Resources\Skins\BlueSkin.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\Resources\Skins\GreenSkin.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SalePage.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SalePageList.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SaleProducts.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SAMSLogin.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\Templates\barcode222.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\VourcherPage.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\Window1.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\BillPrint.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\AccountsPage.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\BarcodeReportPage.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\JobCardPrint.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SalePageListRetail.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\PurchaseListRetail.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\MainWindowRetail.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\PurchasePage.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SalePageRetail.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\UsersPage.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SAMSAdminLogin.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\ServicePageList.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\ServicePage.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SAMSAdminPage.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\DaybookReport.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\StockReport.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\LedgerReport.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\MainWindow.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\ProductGroupPage.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\ProductsPage.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\PurchaseList.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\PurchasePageRetail.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\ReportsPage.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SalePage.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SalePageList.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SaleProducts.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SAMSLogin.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\VourcherPage.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\Window1.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\BillPrint.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\App.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SAMSClient_Content.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.cache
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.lref
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\MainWindowRetail.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\MainWindow.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SAMSClient.g.resources
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SAMSClient.Properties.Resources.resources
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\GenerateResource.read.1.tlog
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\GenerateResource.write.1.tlog
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\RdlCompile.cache
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\RdlCompile.compiled
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\Templates\Copy (2) of Barcodereport111.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\Templates\RetailBillReport.xaml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\bin\Debug\Templates\logos.jpg
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SalePageRetail1.baml
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\SalePageRetail1.g.cs
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSClient\obj\x86\Debug\Templates\Copy of RetailBillReport.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\SAMSClient.exe.config
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SAMSClient.exe
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SAMSClient.pdb
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\Templates\StockReportRetail.xaml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\Templates\JobCardReport.xaml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\Templates\RetailBillReport.xaml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\Images\Image1.jpg
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\Images\Image2.jpg
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\Images\Image3.jpg
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\Images\Image4.jpg
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\Images\Image5.jpg
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\Templates\BarcodeReport.xaml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\Templates\BillReport.xaml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\Templates\LedgerReport.xaml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\Templates\Barcodereport111.xaml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\Templates\StockReport.xaml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\Templates\DaybookReport.xaml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\Templates\logos.jpg
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\SAMSClient.exe
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\SAMSClient.pdb
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\CodeReason.Reports.dll
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\EntityFramework.dll
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\SAMSData.dll
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\bin\Debug\SAMSData.pdb
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\ResolveAssemblyReference.cache
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\AccountsPage.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\BarcodeReportPage.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SalePageRetail1.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\Dictionary1.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\JobCardPrint.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SalePageListRetail.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\PurchaseListRetail.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\PurchasePage.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SalePageRetail.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\Templates\Copy (2) of Barcodereport111.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\Templates\Copy of Barcodereport111.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\Templates\Copy of RetailBillReport.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\UsersPage.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SAMSAdminLogin.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\ServicePageList.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\ServicePage.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SAMSAdminPage.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\DaybookReport.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\StockReport.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\LedgerReport.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\ProductGroupPage.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\ProductsPage.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\PurchaseList.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\PurchasePageRetail.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\ReportsPage.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\Resources\Skins\RoundedButton.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\Resources\Skins\BaseSkin.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\Resources\Skins\BlackSkin.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\Resources\Skins\BlueSkin.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\Resources\Skins\GreenSkin.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SalePage.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SalePageList.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SaleProducts.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SAMSLogin.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\Templates\barcode222.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\VourcherPage.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\Window1.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\BillPrint.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\AccountsPage.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\BarcodeReportPage.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SalePageRetail1.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\JobCardPrint.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SalePageListRetail.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\PurchaseListRetail.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\MainWindowRetail.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\PurchasePage.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SalePageRetail.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\UsersPage.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SAMSAdminLogin.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\ServicePageList.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\ServicePage.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SAMSAdminPage.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\DaybookReport.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\StockReport.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\LedgerReport.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\MainWindow.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\ProductGroupPage.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\ProductsPage.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\PurchaseList.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\PurchasePageRetail.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\ReportsPage.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SalePage.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SalePageList.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SaleProducts.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SAMSLogin.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\VourcherPage.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\Window1.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\BillPrint.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\App.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SAMSClient_Content.g.cs
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.cache
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.lref
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\MainWindowRetail.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\MainWindow.baml
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SAMSClient.g.resources
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\SAMSClient.Properties.Resources.resources
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\GenerateResource.read.1.tlog
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\GenerateResource.write.1.tlog
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\RdlCompile.cache
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\RdlCompile.compiled
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSClient\obj\x86\Debug\Templates\Copy (3) of Barcodereport111.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\Templates\StockReportRetail.xaml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\Templates\JobCardReport.xaml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\Images\Image1.jpg
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\Images\Image2.jpg
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\Images\Image3.jpg
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\Images\Image4.jpg
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\Images\Image5.jpg
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\Templates\BarcodeReport.xaml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\Templates\BillReport.xaml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\Templates\LedgerReport.xaml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\Templates\Barcodereport111.xaml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\Templates\StockReport.xaml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\Templates\DaybookReport.xaml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\Templates\RetailBillReport.xaml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\Templates\logos.jpg
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\SAMSClient.exe.config
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\SAMSClient.exe
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\SAMSClient.pdb
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\CodeReason.Reports.dll
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\EntityFramework.dll
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\SAMSData.dll
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\bin\Debug\SAMSData.pdb
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\ResolveAssemblyReference.cache
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\AccountsPage.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\BarcodeReportPage.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SalePageRetail1.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\Dictionary1.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\JobCardPrint.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SalePageListRetail.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\PurchaseListRetail.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\PurchasePage.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SalePageRetail.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\Templates\Copy (2) of Barcodereport111.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\Templates\Copy (3) of Barcodereport111.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\Templates\Copy of Barcodereport111.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\Templates\Copy of RetailBillReport.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\UsersPage.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SAMSAdminLogin.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\ServicePageList.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\ServicePage.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SAMSAdminPage.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\DaybookReport.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\StockReport.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\LedgerReport.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\ProductGroupPage.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\ProductsPage.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\PurchaseList.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\PurchasePageRetail.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\ReportsPage.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\Resources\Skins\RoundedButton.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\Resources\Skins\BaseSkin.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\Resources\Skins\BlackSkin.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\Resources\Skins\BlueSkin.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\Resources\Skins\GreenSkin.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SalePage.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SalePageList.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SaleProducts.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SAMSLogin.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\Templates\barcode222.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\VourcherPage.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\Window1.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\BillPrint.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\AccountsPage.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\BarcodeReportPage.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SalePageRetail1.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\JobCardPrint.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SalePageListRetail.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\PurchaseListRetail.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\MainWindowRetail.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\PurchasePage.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SalePageRetail.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\UsersPage.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SAMSAdminLogin.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\ServicePageList.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\ServicePage.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SAMSAdminPage.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\DaybookReport.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\StockReport.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\LedgerReport.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\MainWindow.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\ProductGroupPage.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\ProductsPage.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\PurchaseList.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\PurchasePageRetail.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\ReportsPage.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SalePage.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SalePageList.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SaleProducts.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SAMSLogin.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\VourcherPage.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\Window1.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\BillPrint.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\App.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SAMSClient_Content.g.cs
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.cache
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.lref
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\MainWindowRetail.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\MainWindow.baml
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SAMSClient.g.resources
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SAMSClient.Properties.Resources.resources
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\GenerateResource.read.1.tlog
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\GenerateResource.write.1.tlog
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\RdlCompile.cache
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\RdlCompile.compiled
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SAMSClient.exe
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSClient\obj\x86\Debug\SAMSClient.pdb
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSClient.exe.config
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.exe
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.pdb
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\StockReportRetail.xaml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\JobCardReport.xaml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image1.jpg
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image2.jpg
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image3.jpg
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image4.jpg
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image5.jpg
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\BillReport.xaml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\LedgerReport.xaml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\StockReport.xaml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\DaybookReport.xaml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\RetailBillReport.xaml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\VoucherReport.xaml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\BarcodeReport.xaml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\Barcodereport111.xaml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\logo.jpg
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\logos.jpg
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSClient.exe
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSClient.pdb
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\CodeReason.Reports.dll
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\EntityFramework.dll
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSData.dll
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSData.pdb
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.csprojResolveAssemblyReference.cache
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\AccountsPage.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\BarcodeReportPage.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail1GST.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePageRetailGST.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail1.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Dictionary1.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageListRetail.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchaseListRetail.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePage.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\Copy (2) of Barcodereport111.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\Copy (2) of RetailBillReport.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\Copy (3) of Barcodereport111.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\Copy of Barcodereport111.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\UsersPage.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSAdminLogin.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSAdminPage.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\DaybookReport.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\StockReport.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\LedgerReport.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ProductGroupPage.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ProductsPage.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchaseList.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePageRetail.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReportsPage.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\RoundedButton.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\BaseSkin.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\BlackSkin.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\BlueSkin.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\GreenSkin.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePage.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageList.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SaleProducts.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSLogin.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\barcode222.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VoucherPrint.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VourcherPage.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VourcherPage1.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Window1.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\BillPrint.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\AccountsPage.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\BarcodeReportPage.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail1GST.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePageRetailGST.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail1.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageListRetail.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchaseListRetail.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\MainWindowRetail.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePage.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\UsersPage.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSAdminLogin.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSAdminPage.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\DaybookReport.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\StockReport.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\LedgerReport.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\MainWindow.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ProductGroupPage.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ProductsPage.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchaseList.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePageRetail.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReportsPage.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePage.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageList.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SaleProducts.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSLogin.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VoucherPrint.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VourcherPage.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VourcherPage1.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Window1.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\BillPrint.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\App.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient_Content.g.cs
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.cache
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.lref
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\MainWindowRetail.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\MainWindow.baml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.g.resources
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.Properties.Resources.resources
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.csproj.GenerateResource.Cache
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\RdlCompile.cache
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\RdlCompile.compiled
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\RetailBillReport111Summary.xaml
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\RetailBillReportSummary.xaml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\StockReportRetail.xaml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\JobCardReport.xaml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\RetailBillReport111Summary.xaml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\VoucherReport.xaml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image1.jpg
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image2.jpg
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image3.jpg
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image4.jpg
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image5.jpg
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\BarcodeReport.xaml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\BillReport.xaml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\LedgerReport.xaml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\Barcodereport111.xaml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\StockReport.xaml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\DaybookReport.xaml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\RetailBillReportSummary.xaml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\RetailBillReport.xaml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\logo.jpg
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\logos.jpg
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSClient.exe.config
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSClient.exe
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSClient.pdb
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\CodeReason.Reports.dll
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\EntityFramework.dll
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSData.dll
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSData.pdb
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSData.dll.config
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.csprojResolveAssemblyReference.cache
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\AccountsPage.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\BarcodeReportPage.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\GSTReports.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail1GST.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePageRetailGST.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail1.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Dictionary1.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageListRetail.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchaseListRetail.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePage.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\Copy (2) of Barcodereport111.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\Copy (2) of RetailBillReport.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\Copy (3) of Barcodereport111.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\Copy of Barcodereport111.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\UsersPage.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSAdminLogin.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSAdminPage.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\DaybookReport.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\StockReport.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\LedgerReport.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ProductGroupPage.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ProductsPage.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchaseList.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePageRetail.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReportsPage.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\RoundedButton.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\BaseSkin.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\BlackSkin.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\BlueSkin.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\GreenSkin.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePage.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageList.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SaleProducts.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSLogin.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\barcode222.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VoucherPrint.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VourcherPage.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VourcherPage1.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Window1.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\BillPrint.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\AccountsPage.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\BarcodeReportPage.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\GSTReports.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail1GST.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePageRetailGST.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail1.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageListRetail.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchaseListRetail.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\MainWindowRetail.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePage.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\UsersPage.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSAdminLogin.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSAdminPage.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\DaybookReport.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\StockReport.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\LedgerReport.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\MainWindow.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ProductGroupPage.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ProductsPage.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchaseList.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePageRetail.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReportsPage.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePage.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageList.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SaleProducts.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSLogin.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VoucherPrint.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VourcherPage.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VourcherPage1.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Window1.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\BillPrint.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\App.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient_Content.g.cs
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.cache
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.lref
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\MainWindowRetail.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\MainWindow.baml
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.g.resources
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.Properties.Resources.resources
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.csproj.GenerateResource.Cache
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.csproj.CoreCompileInputs.cache
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.exe
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.pdb
+E:\WorksmsNew\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\BillReportDP.xaml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\StockReportRetail.xaml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\JobCardReport.xaml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\BillReportDP.xaml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\RetailBillReportSummary.xaml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\RetailBillReport.xaml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\RetailBillReport111Summary.xaml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\VoucherReport.xaml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image1.jpg
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image2.jpg
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image3.jpg
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image4.jpg
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image5.jpg
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\BarcodeReport.xaml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\BillReport.xaml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\LedgerReport.xaml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\Barcodereport111.xaml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\StockReport.xaml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\DaybookReport.xaml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\logo.jpg
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\logos.jpg
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSClient.exe.config
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSClient.exe
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSClient.pdb
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\CodeReason.Reports.dll
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\EntityFramework.dll
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSData.dll
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSData.pdb
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSData.dll.config
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\AccountsPage.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\BarcodeReportPage.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\GSTReports.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail1GST.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePageRetailGST.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail1.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Dictionary1.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageListRetail.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchaseListRetail.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePage.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\Copy (2) of Barcodereport111.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\Copy (2) of RetailBillReport.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\Copy (3) of Barcodereport111.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\Copy of Barcodereport111.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\UsersPage.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSAdminLogin.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSAdminPage.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\DaybookReport.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\StockReport.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\LedgerReport.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ProductGroupPage.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ProductsPage.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchaseList.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePageRetail.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReportsPage.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\RoundedButton.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\BaseSkin.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\BlackSkin.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\BlueSkin.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\GreenSkin.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePage.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageList.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SaleProducts.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSLogin.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\barcode222.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VoucherPrint.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VourcherPage.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VourcherPage1.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Window1.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\BillPrint.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\AccountsPage.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\BarcodeReportPage.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\GSTReports.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail1GST.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePageRetailGST.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail1.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageListRetail.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchaseListRetail.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\MainWindowRetail.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePage.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\UsersPage.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSAdminLogin.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSAdminPage.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\DaybookReport.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\StockReport.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\LedgerReport.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\MainWindow.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ProductGroupPage.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ProductsPage.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchaseList.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePageRetail.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReportsPage.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePage.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageList.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SaleProducts.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSLogin.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VoucherPrint.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VourcherPage.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VourcherPage1.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Window1.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\BillPrint.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\App.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient_Content.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.cache
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.lref
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\MainWindowRetail.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\MainWindow.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.g.resources
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.Properties.Resources.resources
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.csproj.GenerateResource.Cache
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.csproj.CoreCompileInputs.cache
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.exe
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.pdb
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReturnSalePageRetail1GST.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReturnSalePageListRetail.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReturnSalePageRetail1GST.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReturnSalePageListRetail.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReturnBillPrint.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\RetailBillReport - Copy (2).baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReturnBillPrint.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\RetailReturnBillReport.xaml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\OutStandingReport.baml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\OutStandingReport.g.cs
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\OutStandingReport.xaml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.csproj.CopyComplete
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\BillReportDP5.xaml
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.csproj.AssemblyReference.cache
+E:\ActivePackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\logos.png
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\StockReportRetail.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\JobCardReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\BillReportDP.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\BillReportDP5.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\RetailBillReportSummary.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\RetailBillReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\RetailBillReport111Summary.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\VoucherReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\OutStandingReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image1.jpg
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image2.jpg
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image3.jpg
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image4.jpg
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Images\Image5.jpg
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\BarcodeReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\BillReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\LedgerReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\Barcodereport111.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\StockReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\DaybookReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\logo.jpg
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\logos.jpg
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\logos.png
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\RetailReturnBillReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSClient.exe.config
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSClient.exe
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSClient.pdb
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\CodeReason.Reports.dll
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\EntityFramework.dll
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSData.dll
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSData.pdb
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\SAMSData.dll.config
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.csproj.AssemblyReference.cache
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\AccountsPage.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\BarcodeReportPage.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\OutStandingReport.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReturnBillPrint.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\GSTReports.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReturnSalePageRetail1GST.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReturnSalePageListRetail.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail1GST.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePageRetailGST.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail1.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Dictionary1.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageListRetail.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchaseListRetail.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePage.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\Copy (2) of Barcodereport111.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\Copy (2) of RetailBillReport.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\Copy (3) of Barcodereport111.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\Copy of Barcodereport111.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\RetailBillReport - Copy (2).baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\UsersPage.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSAdminLogin.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSAdminPage.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\DaybookReport.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\StockReport.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\LedgerReport.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ProductGroupPage.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ProductsPage.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchaseList.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePageRetail.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReportsPage.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\RoundedButton.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\BaseSkin.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\BlackSkin.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\BlueSkin.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Resources\Skins\GreenSkin.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePage.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageList.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SaleProducts.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSLogin.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Templates\barcode222.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VoucherPrint.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VourcherPage.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VourcherPage1.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Window1.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\BillPrint.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\AccountsPage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\BarcodeReportPage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\OutStandingReport.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReturnBillPrint.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\GSTReports.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReturnSalePageRetail1GST.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReturnSalePageListRetail.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail1GST.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePageRetailGST.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail1.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageListRetail.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchaseListRetail.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\MainWindowRetail.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageRetail.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\UsersPage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSAdminLogin.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSAdminPage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\DaybookReport.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\StockReport.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\LedgerReport.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\MainWindow.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ProductGroupPage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ProductsPage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchaseList.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\PurchasePageRetail.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\ReportsPage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalePageList.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SaleProducts.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSLogin.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VoucherPrint.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VourcherPage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\VourcherPage1.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\Window1.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\BillPrint.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\App.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient_Content.g.cs
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.cache
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.lref
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\MainWindowRetail.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\MainWindow.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.g.resources
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.Properties.Resources.resources
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.csproj.GenerateResource.cache
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.csproj.CoreCompileInputs.cache
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.csproj.Up2Date
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.exe
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SAMSClient.pdb
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\BillReportDP1.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\bin\Debug\Templates\Salereportbycode.xaml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalesReport.baml
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSClient\obj\x86\Debug\SalesReport.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\StockReportRetail.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\JobCardReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\BillReportDP.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\BillReportDP5.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\BillReportDP1.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\RetailBillReportSummary.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\RetailBillReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\RetailBillReport111Summary.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\VoucherReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\OutStandingReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\Salereportbycode.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Images\Image1.jpg
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Images\Image2.jpg
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Images\Image3.jpg
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Images\Image4.jpg
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Images\Image5.jpg
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\BarcodeReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\BillReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\LedgerReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\Barcodereport111.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\StockReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\DaybookReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\logo.jpg
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\logos.jpg
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\logos.png
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\Templates\RetailReturnBillReport.xaml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\SAMSClient.exe.config
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\SAMSClient.exe
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\SAMSClient.pdb
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\CodeReason.Reports.dll
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\EntityFramework.dll
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\SAMSData.dll
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\SAMSData.pdb
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\bin\Debug\SAMSData.dll.config
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SAMSClient.csproj.AssemblyReference.cache
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\AccountsPage.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\BarcodeReportPage.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SalesReport.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\OutStandingReport.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\ReturnBillPrint.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\GSTReports.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\ReturnSalePageRetail1GST.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\ReturnSalePageListRetail.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SalePageRetail1GST.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\PurchasePageRetailGST.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SalePageRetail1.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\Dictionary1.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SalePageListRetail.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\PurchaseListRetail.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\PurchasePage.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SalePageRetail.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\Templates\Copy (2) of Barcodereport111.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\Templates\Copy (2) of RetailBillReport.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\Templates\Copy (3) of Barcodereport111.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\Templates\Copy of Barcodereport111.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\Templates\RetailBillReport - Copy (2).baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\UsersPage.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SAMSAdminLogin.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SAMSAdminPage.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\DaybookReport.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\StockReport.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\LedgerReport.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\ProductGroupPage.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\ProductsPage.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\PurchaseList.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\PurchasePageRetail.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\ReportsPage.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\Resources\Skins\RoundedButton.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\Resources\Skins\BaseSkin.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\Resources\Skins\BlackSkin.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\Resources\Skins\BlueSkin.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\Resources\Skins\GreenSkin.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SalePage.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SalePageList.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SaleProducts.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SAMSLogin.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\Templates\barcode222.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\VoucherPrint.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\VourcherPage.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\VourcherPage1.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\Window1.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\BillPrint.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\AccountsPage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\BarcodeReportPage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SalesReport.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\OutStandingReport.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\ReturnBillPrint.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\GSTReports.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\ReturnSalePageRetail1GST.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\ReturnSalePageListRetail.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SalePageRetail1GST.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\PurchasePageRetailGST.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SalePageRetail1.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SalePageListRetail.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\PurchaseListRetail.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\MainWindowRetail.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\PurchasePage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SalePageRetail.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\UsersPage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SAMSAdminLogin.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SAMSAdminPage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\DaybookReport.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\StockReport.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\LedgerReport.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\MainWindow.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\ProductGroupPage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\ProductsPage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\PurchaseList.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\PurchasePageRetail.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\ReportsPage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SalePage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SalePageList.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SaleProducts.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SAMSLogin.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\VoucherPrint.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\VourcherPage.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\VourcherPage1.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\Window1.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\BillPrint.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\App.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SAMSClient_Content.g.cs
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.cache
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SAMSClient_MarkupCompile.lref
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\MainWindowRetail.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\MainWindow.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SAMSClient.g.resources
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SAMSClient.Properties.Resources.resources
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SAMSClient.csproj.GenerateResource.cache
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SAMSClient.csproj.CoreCompileInputs.cache
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SAMSClient.csproj.Up2Date
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SAMSClient.exe
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\SAMSClient.pdb
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\Templates\BillReportDP - Copy.baml
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSClient\obj\x86\Debug\Templates\BillReportDP1 - Copy.baml

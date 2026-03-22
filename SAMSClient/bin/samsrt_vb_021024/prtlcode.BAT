@@ -1,0 +1,1 @@
+COPY barcode.prn \\MyPC\CP-2140E 

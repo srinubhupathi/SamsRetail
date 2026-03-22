@@ -1,0 +1,200 @@
+﻿<Window  x:Class="SAMSClient.PurchasePage"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+         xml:lang="en-GB"
+        Title="Purchase" Height="700" Width="900" WindowStartupLocation="CenterScreen" WindowState="Maximized" Loaded="Window_Loaded" ShowInTaskbar="False" Topmost="False">
+    <Window.Resources >
+        <Style x:Key="styleInfoText" TargetType="TextBlock">
+            <Setter Property="TextBlock.FontWeight" Value="Bold" />
+            <Setter Property="TextBlock.Foreground" Value="Red" />            
+            <Setter Property="TextBlock.TextTrimming" Value="CharacterEllipsis" />            
+            </Style>
+    </Window.Resources>
+    <Grid Style="{DynamicResource styleBackground}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Rectangle Grid.Row="0" Fill="white" RadiusX="14" RadiusY="14" Margin="10" Stroke="sc#1.000000, 0.250141, 0.333404, 0.884413" StrokeDashArray="2"/>
+        <Grid Grid.Row="1">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="50"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <!-- BANNER -->
+            <Grid Height="45" Style="{DynamicResource styleBanner}"  Margin="16,16,16,0" Grid.Row="0">
+
+                <TextBlock 
+        FontSize="25" 
+        Padding="5,0,5,0" 
+        Text="Purhase Entry" 
+        VerticalAlignment="Center" HorizontalAlignment="Center"  Height="40" Margin="0,0,0,0" />
+            </Grid>
+
+            <Grid Grid.Row="1" Margin="5,0,5,5" >
+                <Rectangle Grid.Row="2" Style="{DynamicResource styleHomeContent}" RadiusX="14" RadiusY="14" Margin="10" Stroke="sc#1.000000, 0.250141, 0.333404, 0.884413" StrokeDashArray="0"/>
+
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="230"/>
+                        <RowDefinition Height="160"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <Rectangle Style="{DynamicResource styleHomeContent}"  Grid.Row="0" Margin="20" Stroke="#FF03031A" StrokeDashArray="1" StrokeThickness="1" />
+                    <Grid Grid.Row="0" HorizontalAlignment="Center" ShowGridLines="False" Margin="20">
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="50"/>
+                            <RowDefinition Height="50"/>
+                            <RowDefinition Height="50"/>
+                            <RowDefinition Height="50*"/>
+                            
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="150"/>
+                            <ColumnDefinition Width="300"/>
+                            <ColumnDefinition Width="150"/>
+                            <ColumnDefinition Width="300"/>
+                            <ColumnDefinition Width="150*"/>
+                        </Grid.ColumnDefinitions>
+
+
+                        <TextBlock Name="lblProductCategory" Text="Product Category:" Grid.Row="0" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
+                        <TextBlock Name="lblDate" Text="Entry Date:" Grid.Row="1" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
+                        <TextBlock Name="lblVendor" Text="Vendor:" Grid.Row="2" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontWeight="Bold" FontSize="12" />
+                        <TextBlock Name="lblInvoice" Text="Invoice Number:" Grid.Row="3" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontWeight="Bold" FontSize="12" />
+                            
+                        <StackPanel Grid.Row="0" Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                        <ComboBox Height="23" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Name="cmbProductCategory" Width="200"  DisplayMemberPath="SectionName"  SelectedValuePath="SectionID" SelectionChanged="cmbProductCategory_SelectionChanged" FontWeight="Bold" FontSize="12" TabIndex="1" />
+                            <CheckBox Content="OB" Height="16"  HorizontalAlignment="Left" VerticalAlignment="Center" Margin="10,10,0,0" Name="chkOB" />
+                        </StackPanel>
+                        <DatePicker Name="dtpTransactionDate" Grid.Row="1" Grid.Column="1" Width="200" Height="25" Margin="10,0,0,0" HorizontalAlignment="Left" FontWeight="Bold" FontSize="12" TabIndex="2" />
+                        <ComboBox Height="23" Grid.Row="2" Grid.Column="1" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Name="cmbVendors" Width="280" DisplayMemberPath="LedgerName" SelectedValuePath="LedgerID" IsEditable="True" FontWeight="Bold" FontSize="12" TabIndex="3" />
+                        <TextBox Height="23"  Grid.Row="3" Grid.Column="1" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Name="txtInvoiceNumber"  Width="200" MaxLength="50" FontWeight="Bold" FontSize="12" TabIndex="4" />
+
+                        
+                        <TextBlock Name="lblInvoiceDate" Text="Invoice Date:" Grid.Row="0" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontWeight="Bold" FontSize="12" />                        
+                        <TextBlock Name="lblTaxAmount" Text="Tax Amount:" Grid.Row="1" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontWeight="Bold" FontSize="12" />
+                        <TextBlock Name="lblFH" Visibility="Hidden"   Text="Frieght and Hamali:" Grid.Row="2" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontWeight="Bold" FontSize="12" />
+                        <TextBlock Name="lblInvoiceAmount" Text="Invoice Amount:" Grid.Row="3" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontWeight="Bold" FontSize="12" />
+
+                        <DatePicker Name="dtpInvoiceDate" Grid.Row="0" Grid.Column="3" Width="200" Height="25" Margin="10,0,0,0" HorizontalAlignment="Left" FontWeight="Bold" FontSize="12" TabIndex="5" />
+                        <TextBox Name="txtTotTaxAmount" IsReadOnly="True"   Height="23"  Grid.Row="1" Grid.Column="3" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Width="200" MaxLength="50" FontWeight="Bold" FontSize="12" />
+                        <TextBox Name="txtFH" Visibility="Hidden"   Height="23"  Grid.Row="2" Grid.Column="3" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Width="200" MaxLength="50"  TextChanged="txtFH_TextChanged" FontWeight="Bold" FontSize="12" TabIndex="6" />
+                        <TextBox Name="txtInvoiceAmount" IsReadOnly="True"   Height="23"  Grid.Row="3" Grid.Column="3" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Width="200" MaxLength="50" FontWeight="Bold" FontSize="12" />
+
+                        <Grid  Grid.Column ="4" Grid.RowSpan ="4" HorizontalAlignment="Center"  VerticalAlignment="Center" >
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="40"></RowDefinition>
+                                <RowDefinition Height="40"></RowDefinition>
+                                <RowDefinition Height="120"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Button Name="btnSave" Margin="12,12,0,0"  VerticalAlignment="Center"  Background="#83FFFFFF"  Grid.Row  ="0"  Height="30" Width="120" Click="btnSave_Click" FontSize="14" FontWeight="Bold" TabIndex="18">Save</Button>
+                            <Button Name="btnClear" Margin="12,0,0,0"  VerticalAlignment="Center" Background="#83FFFFFF"  Grid.Row  ="1"  Height="30" Width="120" Click="btnClear_Click" FontWeight="Bold" FontSize="14" TabIndex="19">Clear</Button>
+                            
+                            <Grid Grid.Row="2">
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="30"></RowDefinition>
+                                    <RowDefinition Height="30"></RowDefinition>
+                                    <RowDefinition Height="60"></RowDefinition>
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="130"/>
+                                    <ColumnDefinition Width="50*"/>
+                                </Grid.ColumnDefinitions>
+                                <TextBlock Height="23" Grid.Column="0" Grid.Row="0" Name="lblCount" Margin="5" Text="Item Copies:" FontSize="12" FontWeight="Bold" />
+                                <TextBox Height="23" Grid.Column="1" Grid.Row="0" Name="txtCount"  Background="#83FFFFFF"  Text="5" Width="50" Margin="5" FontSize="12" FontWeight="Bold"  />
+                                <TextBlock Height="23" Grid.Column="0" Grid.Row="1"  Name="lblCount1" Margin="5" Text="Last Print Position:" FontSize="12" FontWeight="Bold" />
+                                <TextBox Height="23" Grid.Column="1" Grid.Row="1"  Name="txtLastCount"  Background="#83FFFFFF"  Text="0" Width="50" Margin="5" FontSize="12" FontWeight="Bold"  />
+                                <Button Grid.ColumnSpan ="2" Grid.Column="0" Grid.Row="2" Content="Generate Barcodes" HorizontalAlignment="Center" Background="#83FFFFFF"  Height="30" Name="btnBarcode" Width="140"  FontSize="14" FontWeight="Bold" Click="btnBarcode_Click" />
+                            </Grid>
+                        </Grid>
+                        <TextBox Visibility="Hidden" Grid.Row="4" Height="23" HorizontalAlignment="Left" Margin="61,39,0,0" Name="txtProductID" VerticalAlignment="Top" Width="120" Grid.Column="3" />
+                        
+                    </Grid>
+                    <Rectangle Style="{DynamicResource styleHomeContent}"  Grid.Row="1" Margin="20,0,20,0" Stroke="#FF03031A" StrokeDashArray="1" StrokeThickness="1" />
+                    <Grid Grid.Row="1"  HorizontalAlignment="Center" >
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="30" />
+                            <RowDefinition Height="30"/>
+                            <RowDefinition Height="30" />
+                            <RowDefinition Height="30"/>
+                            <RowDefinition Height="30"/>
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions >
+                            <ColumnDefinition Width="300"/>
+                            <ColumnDefinition Width="200"/>
+                            <ColumnDefinition Width="200"/>
+                            <ColumnDefinition Width="200"/>
+                            <ColumnDefinition Width="200"/>
+
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Name="lblProduct" Text="Product " Grid.Row="0" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Center"  Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
+                        <TextBlock Name="lblBatchNumber" Text="Model" Grid.Row="0" Grid.Column="1" VerticalAlignment="Center" HorizontalAlignment="Center"  Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />                        
+                        <TextBlock Name="lblPurchasePrice" Text="Purchase Price" Grid.Row="2" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Center"  Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
+                        <TextBlock Name="lblQty" Text="Quantity" Grid.Row="0" Grid.Column="3" VerticalAlignment="Center" HorizontalAlignment="Center"  Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
+
+                        <ComboBox Name="cmbProduct" Height="23" Grid.Row="1" Grid.Column="0" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Width="280"  DisplayMemberPath="ProductName"  SelectedValuePath="ProductID" IsEditable="True" FontSize="12" FontWeight="Bold" TabIndex="7" SelectionChanged="cmbProduct_SelectionChanged" />
+                        <TextBox Name="txtModel" Height="23"  Grid.Row="1" Grid.Column="1" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0"   Width="180" MaxLength="50" FontSize="12" FontWeight="Bold" TabIndex="8" />
+                        <TextBox Name="txtPrucahsePrice" Height="23"  Grid.Row="3" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center"  Margin="10,0,0,0"   Width="180" MaxLength="50" TabIndex="11" TextChanged="txtPrucahsePrice_TextChanged" LostFocus="txtPrucahsePrice_LostFocus" />
+                        <TextBox Name="txtQuantity" Height="23"  Grid.Row="1" Grid.Column="3" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0"   Width="180" MaxLength="50" FontSize="12" FontWeight="Bold" TabIndex="10" />                        
+                        
+                        <TextBlock Name="lblSalePrice" Text="Sale price" Grid.Row="2" Grid.Column="1" VerticalAlignment="Center" HorizontalAlignment="Center"  Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
+                        <TextBlock Name="lblSize" Text="Color" Grid.Row="0" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Center"  Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
+                        <TextBlock Name="lblTax" Text="Tax" Grid.Row="2" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Center"  Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
+                        <TextBlock Name="lblBarcode" Text="Bar Code" Grid.Row="2" Grid.Column="3" VerticalAlignment="Center" HorizontalAlignment="Center"  Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
+                        
+                        <TextBox Name="txtSalePrice" Height="23"  Grid.Row="3" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center"  Margin="10,0,0,0"   Width="180" MaxLength="50" TabIndex="12" TextChanged="txtSalePrice_TextChanged" LostFocus="txtSalePrice_LostFocus" />
+                        <TextBox Name="txtSize" Height="23"  Grid.Row="1" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center"  Margin="10,0,0,0"   Width="180" MaxLength="50" FontSize="12" FontWeight="Bold" TabIndex="9" />
+                        <TextBox Name="txtTax" Height="23" Grid.Row="3" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center"  Margin="10,0,0,0"   Width="80" MaxLength="50" TabIndex="13" />
+                        <TextBlock Name="lblTax1" Visibility="Hidden"  Text="/" Grid.Row="3" Grid.Column="2" VerticalAlignment="Center"  Margin="95,0,0,0" />
+                        <TextBox Name="txtTaxAmount" Visibility="Hidden"  Height="23"  Grid.Row="3" Grid.Column="2" HorizontalAlignment="Right"  VerticalAlignment="Center"  Margin="10,0,0,0"   Width="100" MaxLength="50" TabIndex="4" />
+                        <TextBox Name="txtBarcode" Height="23"  Grid.Row="3" Grid.Column="3" HorizontalAlignment="Center" VerticalAlignment="Center"  Margin="10,0,0,0"   Width="180" MaxLength="50" FontSize="12" FontWeight="Bold" TabIndex="15" />
+                        
+                    <Grid Grid.Row="4" Grid.ColumnSpan="4" HorizontalAlignment="Right">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="150"/>
+                                <ColumnDefinition Width="150"/>
+                            </Grid.ColumnDefinitions>
+                            <Button Name="btnAdd"   Background="#83FFFFFF"  Grid.Column ="0"  VerticalAlignment="Center" Height="30" Width="120" Click="btnAdd_Click" FontSize="12" FontWeight="Bold" TabIndex="16">_Add</Button>
+                            <Button Name="btnDelete"   Background="#83FFFFFF"  Grid.Column ="1" VerticalAlignment="Center" Height="30" Width="120" Click="btnDelete_Click" FontSize="12" FontWeight="Bold" TabIndex="17">Delete</Button>
+                        </Grid>
+                        <TextBox Grid.Row="4" Visibility="Hidden" Height="29" HorizontalAlignment="Left" Margin="149,5,0,0" Name="txtPurchaseDetailsID" VerticalAlignment="Top" Width="126" />
+                    </Grid>
+                    
+                    <Grid Grid.Row="2">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+
+                            <DataGrid Margin="20,10,20,0" Name="attGrid" MinHeight="200" Height="Auto" Width="Auto" AutoGenerateColumns="False" AreRowDetailsFrozen="False" VerticalAlignment="Top" CanUserAddRows="False" CanUserDeleteRows="True" Grid.ColumnSpan="2" RowBackground="#FFD3DEDE" AlternatingRowBackground="#FFFFFCFC" SelectionChanged="attGrid_SelectionChanged" SelectedValuePath="Sno" FontSize="12">
+                                <DataGrid.Columns>
+                                <DataGridTextColumn IsReadOnly="True" Visibility="Hidden"  Header="Id" Binding="{Binding Path=PurchaseDetailsID}" />
+                                <DataGridTextColumn IsReadOnly="True" Visibility="Hidden"  Header="Id" Binding="{Binding Path=ProductID}" />
+                                <DataGridTextColumn IsReadOnly="True"  Header="S.No" Width="50" Binding="{Binding Path=Sno}" />
+                                <DataGridTextColumn  IsReadOnly="True" Header="Name" Width="200" Binding="{Binding Path=ProductName}" />
+                                    <DataGridTextColumn  IsReadOnly="True" Header="Model" Width="150" Binding="{Binding Path=BatchNumber}" />
+                                    <DataGridTextColumn  IsReadOnly="True" Header="Group" Width="130" Binding="{Binding Path=GroupName}" />
+                                    <DataGridTextColumn IsReadOnly="True"   Header="Purchase price" Width="100" Binding="{Binding Path=PurchasePrice}" />
+                                    <DataGridTextColumn IsReadOnly="True"   Header="Quantity" Width="70" Binding="{Binding Path=Quantity}" />
+                                    <DataGridTextColumn IsReadOnly="True"   Header="Sale Price" Width="80" Binding="{Binding Path=SalePrice}" />
+                                    <DataGridTextColumn  IsReadOnly="True"   Header="Color" Width="80" Binding="{Binding Path=Size}" />
+                                    <DataGridTextColumn  IsReadOnly="True"  Header="Tax" Width="50" Binding="{Binding Path=Tax}" />
+                                    <DataGridTextColumn  IsReadOnly="True"  Header="Tax Amount" Width="80" Binding="{Binding Path=TaxAmount}" />
+                                    <DataGridTextColumn  IsReadOnly="True"  Header="Amount" Width="80" Binding="{Binding Path=Amount}" />
+
+                                <DataGridTextColumn  IsReadOnly="True"  Header="Bar Code" Width="120" Binding="{Binding Path=BarCode}" />
+
+                                </DataGrid.Columns>
+                            </DataGrid>
+                   </Grid>
+
+                </Grid>
+
+            </Grid>
+
+        </Grid>
+
+    </Grid>
+</Window>

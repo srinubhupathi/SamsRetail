@@ -1,0 +1,1053 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="SAMSModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/02/edm/ssdl">
+  <EntityType Name="Businesses">
+    <Key>
+      <PropertyRef Name="BusinessID" />
+    </Key>
+    <Property Name="BusinessID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="BusinessName" Type="varchar" MaxLength="200" Nullable="false" />
+    <Property Name="Description" Type="varchar" MaxLength="500" />
+    <Property Name="ManagerName" Type="varchar" MaxLength="100" />
+    <Property Name="Address1" Type="varchar" MaxLength="200" />
+    <Property Name="Address2" Type="varchar" MaxLength="200" />
+    <Property Name="Place" Type="varchar" MaxLength="100" />
+    <Property Name="District" Type="varchar" MaxLength="100" />
+    <Property Name="State" Type="varchar" MaxLength="100" />
+    <Property Name="Country" Type="varchar" MaxLength="100" />
+    <Property Name="ParentID" Type="int" />
+    <Property Name="Phone1" Type="varchar" MaxLength="100" />
+    <Property Name="Phone2" Type="varchar" MaxLength="100" />
+    <Property Name="Email" Type="varchar" MaxLength="100" />
+    <Property Name="PAN" Type="varchar" MaxLength="50" />
+    <Property Name="TAN" Type="varchar" MaxLength="50" />
+    <Property Name="TIN" Type="varchar" MaxLength="50" />
+    <Property Name="STAX" Type="varchar" MaxLength="50" />
+    <Property Name="CST" Type="varchar" MaxLength="50" />
+    <Property Name="Other1" Type="varchar" MaxLength="100" />
+    <Property Name="Other2" Type="varchar" MaxLength="100" />
+    <Property Name="Status" Type="bit" />
+  </EntityType>
+  <EntityType Name="BusinessSections">
+    <Key>
+      <PropertyRef Name="BusinessSectionID" />
+    </Key>
+    <Property Name="BusinessSectionID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="BusinessID" Type="int" Nullable="false" />
+    <Property Name="SectionID" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="JobCardDetails">
+    <Key>
+      <PropertyRef Name="JobCardDetailsID" />
+    </Key>
+    <Property Name="JobCardDetailsID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="JobCardID" Type="int" />
+    <Property Name="DetailsEntryDate" Type="date" />
+    <Property Name="Notes" Type="varchar" MaxLength="1000" />
+    <Property Name="EnteredBy" Type="varchar" MaxLength="100" />
+  </EntityType>
+  <EntityType Name="JobCards">
+    <Key>
+      <PropertyRef Name="JobCardID" />
+    </Key>
+    <Property Name="JobCardID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="BusinessID" Type="int" />
+    <Property Name="TransactionDate" Type="date" />
+    <Property Name="ServiceNumber" Type="int" />
+    <Property Name="ItemName" Type="varchar" MaxLength="200" />
+    <Property Name="ItemDetails" Type="varchar" MaxLength="1000" />
+    <Property Name="ComplaintDescription" Type="varchar" MaxLength="1000" />
+    <Property Name="ActualAmount" Type="float" />
+    <Property Name="AdvanceAmount" Type="float" />
+    <Property Name="Status" Type="varchar" MaxLength="50" />
+    <Property Name="CreatedBy" Type="varchar" MaxLength="50" />
+    <Property Name="ModifiedDate" Type="date" />
+    <Property Name="ServiceCode" Type="varchar" MaxLength="50" />
+    <Property Name="CustomerName" Type="varchar" MaxLength="100" />
+    <Property Name="Address" Type="varchar" MaxLength="200" />
+    <Property Name="Place" Type="varchar" MaxLength="100" />
+    <Property Name="Phone" Type="varchar" MaxLength="100" />
+    <Property Name="Email" Type="varchar" MaxLength="100" />
+    <Property Name="CompletionDate" Type="date" />
+    <Property Name="ManualJobCardNo" Type="varchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="LedgerGroups">
+    <Key>
+      <PropertyRef Name="LedgerGroupID" />
+    </Key>
+    <Property Name="LedgerGroupID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="GroupName" Type="varchar" MaxLength="100" Nullable="false" />
+    <Property Name="GroupType" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="Status" Type="bit" />
+  </EntityType>
+  <EntityType Name="LedgerJournals">
+    <Key>
+      <PropertyRef Name="LedgerJournalID" />
+    </Key>
+    <Property Name="LedgerJournalID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="BusinessID" Type="int" Nullable="false" />
+    <Property Name="TransactionDate" Type="date" Nullable="false" />
+    <Property Name="LedgerID" Type="int" Nullable="false" />
+    <Property Name="DrAmount" Type="float" Nullable="false" />
+    <Property Name="CrAmount" Type="float" Nullable="false" />
+    <Property Name="Narration" Type="varchar" MaxLength="250" />
+    <Property Name="ChequeNo" Type="varchar" MaxLength="100" />
+    <Property Name="EntryType" Type="varchar" MaxLength="50" />
+    <Property Name="ReferenceID" Type="int" />
+  </EntityType>
+  <EntityType Name="Ledgers">
+    <Key>
+      <PropertyRef Name="LedgerID" />
+    </Key>
+    <Property Name="LedgerID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="LedgerName" Type="varchar" MaxLength="200" Nullable="false" />
+    <Property Name="LedgerGroupID" Type="int" Nullable="false" />
+    <Property Name="Track" Type="varchar" MaxLength="50" />
+    <Property Name="FullName" Type="varchar" MaxLength="100" />
+    <Property Name="Address" Type="varchar" MaxLength="250" />
+    <Property Name="Place" Type="varchar" MaxLength="100" />
+    <Property Name="State" Type="varchar" MaxLength="50" />
+    <Property Name="Country" Type="varchar" MaxLength="50" />
+    <Property Name="Pin" Type="varchar" MaxLength="20" />
+    <Property Name="Phone1" Type="varchar" MaxLength="50" />
+    <Property Name="Phone2" Type="varchar" MaxLength="50" />
+    <Property Name="Email" Type="varchar" MaxLength="100" />
+    <Property Name="PAN" Type="varchar" MaxLength="50" />
+    <Property Name="TAN" Type="varchar" MaxLength="50" />
+    <Property Name="TIN" Type="varchar" MaxLength="50" />
+    <Property Name="STax" Type="varchar" MaxLength="50" />
+    <Property Name="CST" Type="varchar" MaxLength="50" />
+    <Property Name="Other1" Type="varchar" MaxLength="50" />
+    <Property Name="Other2" Type="varchar" MaxLength="50" />
+    <Property Name="OpenningBalance" Type="float" />
+    <Property Name="OpenningBalanceType" Type="int" />
+    <Property Name="MasterBusinessID" Type="int" />
+    <Property Name="Status" Type="bit" />
+    <Property Name="CreatedDate" Type="date" />
+    <Property Name="ModifiedDate" Type="date" />
+    <Property Name="GSTIN" Type="varchar" MaxLength="50" />
+    <Property Name="Adhar" Type="varchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="Measurements">
+    <Key>
+      <PropertyRef Name="MeasurementID" />
+    </Key>
+    <Property Name="MeasurementID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="MeasurementName" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="MeasurementValue" Type="float" />
+    <Property Name="MeasurementMasterValue" Type="float" />
+    <Property Name="Priority" Type="int" />
+  </EntityType>
+  <EntityType Name="OBStockItems">
+    <Key>
+      <PropertyRef Name="OBPurchaseDetailsID" />
+    </Key>
+    <Property Name="OBPurchaseDetailsID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ProductID" Type="int" Nullable="false" />
+    <Property Name="BusinessID" Type="int" Nullable="false" />
+    <Property Name="PurchasePrice" Type="float" />
+    <Property Name="Quantity" Type="float" />
+    <Property Name="BatchNumber" Type="varchar" MaxLength="50" />
+    <Property Name="Size" Type="varchar" MaxLength="50" />
+    <Property Name="MfgDate" Type="varchar" MaxLength="50" />
+    <Property Name="ExpDate" Type="varchar" MaxLength="50" />
+    <Property Name="TransactionDate" Type="date" />
+    <Property Name="SalePrice" Type="float" />
+  </EntityType>
+  <EntityType Name="ProductGroups">
+    <Key>
+      <PropertyRef Name="ProductGroupID" />
+    </Key>
+    <Property Name="ProductGroupID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="GroupName" Type="varchar" MaxLength="100" Nullable="false" />
+    <Property Name="Description" Type="varchar" MaxLength="200" />
+    <Property Name="ParentID" Type="int" />
+    <Property Name="SectionID" Type="int" />
+  </EntityType>
+  <EntityType Name="Products">
+    <Key>
+      <PropertyRef Name="ProductID" />
+    </Key>
+    <Property Name="ProductID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ProductName" Type="varchar" MaxLength="200" Nullable="false" />
+    <Property Name="Description" Type="varchar" MaxLength="500" />
+    <Property Name="ProductGroupID" Type="int" />
+    <Property Name="SectionID" Type="int" />
+    <Property Name="MeasurementID" Type="int" />
+    <Property Name="Accessories" Type="varchar" MaxLength="1000" />
+    <Property Name="ImagePath" Type="varchar" MaxLength="200" />
+    <Property Name="Status" Type="bit" />
+    <Property Name="ProductCode" Type="varchar" MaxLength="50" />
+    <Property Name="ProductTax" Type="float" />
+    <Property Name="HSN" Type="varchar" MaxLength="100" />
+    <Property Name="IGST" Type="float" />
+    <Property Name="CGST" Type="float" />
+    <Property Name="SGST" Type="float" />
+    <Property Name="Percentage" Type="float" />
+    <Property Name="OtherData1" Type="varchar" MaxLength="100" />
+    <Property Name="OtherValue1" Type="float" />
+  </EntityType>
+  <EntityType Name="ProductTaxMappings">
+    <Key>
+      <PropertyRef Name="ProductTaxMappingID" />
+    </Key>
+    <Property Name="ProductTaxMappingID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ProductID" Type="int" Nullable="false" />
+    <Property Name="TaxID" Type="int" Nullable="false" />
+    <Property Name="StartDate" Type="date" />
+    <Property Name="EndDate" Type="date" />
+    <Property Name="Status" Type="bit" />
+  </EntityType>
+  <EntityType Name="PurchaseDetails">
+    <Key>
+      <PropertyRef Name="PurchaseDetailsID" />
+    </Key>
+    <Property Name="PurchaseDetailsID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="PurchaseID" Type="int" Nullable="false" />
+    <Property Name="ProductID" Type="int" Nullable="false" />
+    <Property Name="PurchasePrice" Type="float" Nullable="false" />
+    <Property Name="Quantity" Type="float" />
+    <Property Name="Size" Type="varchar" MaxLength="50" />
+    <Property Name="SerialNumber" Type="varchar" MaxLength="100" />
+    <Property Name="IDNumber" Type="varchar" MaxLength="100" />
+    <Property Name="BatchNumber" Type="varchar" MaxLength="50" />
+    <Property Name="MfgDate" Type="varchar" MaxLength="50" />
+    <Property Name="ExpDate" Type="varchar" MaxLength="50" />
+    <Property Name="Tax" Type="float" />
+    <Property Name="TaxAmount" Type="float" />
+    <Property Name="SalePrice" Type="float" />
+    <Property Name="BarCode" Type="varchar" MaxLength="100" />
+    <Property Name="MRP" Type="float" />
+    <Property Name="IGST" Type="float" />
+    <Property Name="CGST" Type="float" />
+    <Property Name="SGST" Type="float" />
+    <Property Name="IGSTValue" Type="float" />
+    <Property Name="CGSTValue" Type="float" />
+    <Property Name="SGSTValue" Type="float" />
+    <Property Name="CESS" Type="float" />
+    <Property Name="CESSValue" Type="float" />
+    <Property Name="Amount" Type="float" />
+  </EntityType>
+  <EntityType Name="Purchases">
+    <Key>
+      <PropertyRef Name="PurchaseID" />
+    </Key>
+    <Property Name="PurchaseID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="BusinessID" Type="int" Nullable="false" />
+    <Property Name="SectionID" Type="int" Nullable="false" />
+    <Property Name="TransactionDate" Type="date" Nullable="false" />
+    <Property Name="InvoiceNumber" Type="varchar" MaxLength="50" />
+    <Property Name="InvoiceDate" Type="date" />
+    <Property Name="DCNumber" Type="varchar" MaxLength="50" />
+    <Property Name="DCDate" Type="varchar" MaxLength="50" />
+    <Property Name="DCAmount" Type="float" />
+    <Property Name="InvoiceAmount" Type="float" />
+    <Property Name="VendorID" Type="int" />
+    <Property Name="VendorName" Type="varchar" MaxLength="100" />
+    <Property Name="Address" Type="varchar" MaxLength="250" />
+    <Property Name="Place" Type="varchar" MaxLength="100" />
+    <Property Name="FreightandHamali" Type="float" />
+    <Property Name="TaxAmount" Type="float" />
+    <Property Name="OtherCharges1" Type="float" />
+    <Property Name="OtherCharges2" Type="float" />
+    <Property Name="NetAmount" Type="float" />
+    <Property Name="PurchaseCategory" Type="varchar" MaxLength="10" />
+    <Property Name="IGSTValue" Type="float" />
+    <Property Name="CGSTValue" Type="float" />
+    <Property Name="SGSTValue" Type="float" />
+    <Property Name="CESSValue" Type="float" />
+  </EntityType>
+  <EntityType Name="ReturnSaleDetails">
+    <Key>
+      <PropertyRef Name="SaleDetailsID" />
+    </Key>
+    <Property Name="SaleDetailsID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SaleID" Type="int" Nullable="false" />
+    <Property Name="ProductID" Type="int" Nullable="false" />
+    <Property Name="SalePrice" Type="float" Nullable="false" />
+    <Property Name="Quantity" Type="float" Nullable="false" />
+    <Property Name="Discount" Type="float" />
+    <Property Name="DiscountAmount" Type="float" />
+    <Property Name="NetAmount" Type="float" />
+    <Property Name="SerialNumber" Type="varchar" MaxLength="200" />
+    <Property Name="IDNumber" Type="varchar" MaxLength="100" />
+    <Property Name="BatchNumber" Type="varchar" MaxLength="50" />
+    <Property Name="MfgDate" Type="varchar" MaxLength="20" />
+    <Property Name="ExpDate" Type="varchar" MaxLength="50" />
+    <Property Name="Tax" Type="float" />
+    <Property Name="TaxAmount" Type="float" />
+    <Property Name="Size" Type="varchar" MaxLength="50" />
+    <Property Name="MRP" Type="float" />
+    <Property Name="ProductName" Type="varchar" MaxLength="200" />
+    <Property Name="IGST" Type="float" />
+    <Property Name="CGST" Type="float" />
+    <Property Name="SGST" Type="float" />
+    <Property Name="IGSTValue" Type="float" />
+    <Property Name="CGSTValue" Type="float" />
+    <Property Name="SGSTValue" Type="float" />
+    <Property Name="CESS" Type="float" />
+    <Property Name="CESSValue" Type="float" />
+    <Property Name="Amount" Type="float" />
+    <Property Name="PurchasePrice" Type="float" />
+  </EntityType>
+  <EntityType Name="ReturnSales">
+    <Key>
+      <PropertyRef Name="SalesID" />
+    </Key>
+    <Property Name="SalesID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="BusinessID" Type="int" Nullable="false" />
+    <Property Name="SectionID" Type="int" Nullable="false" />
+    <Property Name="TransactionDate" Type="datetime" />
+    <Property Name="BillNumber" Type="int" Nullable="false" />
+    <Property Name="BillNumberPrefix" Type="varchar" MaxLength="20" />
+    <Property Name="ManualBillNumber" Type="varchar" MaxLength="20" />
+    <Property Name="CustomerID" Type="int" />
+    <Property Name="CustomerName" Type="varchar" MaxLength="100" />
+    <Property Name="Address" Type="varchar" MaxLength="200" />
+    <Property Name="Place" Type="varchar" MaxLength="100" />
+    <Property Name="BillAmount" Type="float" />
+    <Property Name="TaxAmount" Type="float" />
+    <Property Name="Discount" Type="float" />
+    <Property Name="DiscountAmount" Type="float" />
+    <Property Name="FrieghtandHamali" Type="float" />
+    <Property Name="OtherCharges1" Type="float" />
+    <Property Name="OtherCharges2" Type="float" />
+    <Property Name="NetAmount" Type="float" />
+    <Property Name="SaleCategory" Type="varchar" MaxLength="10" />
+    <Property Name="BillType" Type="int" Nullable="false" />
+    <Property Name="Phone" Type="varchar" MaxLength="100" />
+    <Property Name="IGSTValue" Type="float" />
+    <Property Name="CGSTValue" Type="float" />
+    <Property Name="SGSTValue" Type="float" />
+    <Property Name="CESSValue" Type="float" />
+  </EntityType>
+  <EntityType Name="SaleDetails">
+    <Key>
+      <PropertyRef Name="SaleDetailsID" />
+    </Key>
+    <Property Name="SaleDetailsID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SaleID" Type="int" Nullable="false" />
+    <Property Name="ProductID" Type="int" Nullable="false" />
+    <Property Name="SalePrice" Type="float" Nullable="false" />
+    <Property Name="Quantity" Type="float" Nullable="false" />
+    <Property Name="Discount" Type="float" />
+    <Property Name="DiscountAmount" Type="float" />
+    <Property Name="NetAmount" Type="float" />
+    <Property Name="SerialNumber" Type="varchar" MaxLength="200" />
+    <Property Name="IDNumber" Type="varchar" MaxLength="100" />
+    <Property Name="BatchNumber" Type="varchar" MaxLength="50" />
+    <Property Name="MfgDate" Type="varchar" MaxLength="20" />
+    <Property Name="ExpDate" Type="varchar" MaxLength="50" />
+    <Property Name="Tax" Type="float" />
+    <Property Name="TaxAmount" Type="float" />
+    <Property Name="Size" Type="varchar" MaxLength="50" />
+    <Property Name="MRP" Type="float" />
+    <Property Name="ProductName" Type="varchar" MaxLength="200" />
+    <Property Name="IGST" Type="float" />
+    <Property Name="CGST" Type="float" />
+    <Property Name="SGST" Type="float" />
+    <Property Name="IGSTValue" Type="float" />
+    <Property Name="CGSTValue" Type="float" />
+    <Property Name="SGSTValue" Type="float" />
+    <Property Name="CESS" Type="float" />
+    <Property Name="CESSValue" Type="float" />
+    <Property Name="Amount" Type="float" />
+    <Property Name="PurchasePrice" Type="float" />
+  </EntityType>
+  <EntityType Name="SaleDetailTrackings">
+    <Key>
+      <PropertyRef Name="SaleDetailTrackingID" />
+    </Key>
+    <Property Name="SaleDetailTrackingID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SaleDetailsID" Type="int" Nullable="false" />
+    <Property Name="PurchaseDetailsID" Type="int" Nullable="false" />
+    <Property Name="Quantity" Type="float" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Sales">
+    <Key>
+      <PropertyRef Name="SalesID" />
+    </Key>
+    <Property Name="SalesID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="BusinessID" Type="int" Nullable="false" />
+    <Property Name="SectionID" Type="int" Nullable="false" />
+    <Property Name="TransactionDate" Type="datetime" />
+    <Property Name="BillNumber" Type="int" Nullable="false" />
+    <Property Name="BillNumberPrefix" Type="varchar" MaxLength="20" />
+    <Property Name="ManualBillNumber" Type="varchar" MaxLength="20" />
+    <Property Name="CustomerID" Type="int" />
+    <Property Name="CustomerName" Type="varchar" MaxLength="100" />
+    <Property Name="Address" Type="varchar" MaxLength="200" />
+    <Property Name="Place" Type="varchar" MaxLength="100" />
+    <Property Name="BillAmount" Type="float" />
+    <Property Name="TaxAmount" Type="float" />
+    <Property Name="Discount" Type="float" />
+    <Property Name="DiscountAmount" Type="float" />
+    <Property Name="FrieghtandHamali" Type="float" />
+    <Property Name="OtherCharges1" Type="float" />
+    <Property Name="OtherCharges2" Type="float" />
+    <Property Name="NetAmount" Type="float" />
+    <Property Name="SaleCategory" Type="varchar" MaxLength="10" />
+    <Property Name="BillType" Type="int" Nullable="false" />
+    <Property Name="Phone" Type="varchar" MaxLength="100" />
+    <Property Name="IGSTValue" Type="float" />
+    <Property Name="CGSTValue" Type="float" />
+    <Property Name="SGSTValue" Type="float" />
+    <Property Name="CESSValue" Type="float" />
+  </EntityType>
+  <EntityType Name="SAMSConfigurations">
+    <Key>
+      <PropertyRef Name="ConfigKeyID" />
+    </Key>
+    <Property Name="ConfigKeyID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="KeyName" Type="varchar" MaxLength="100" Nullable="false" />
+    <Property Name="KeyValue" Type="varchar" MaxLength="200" Nullable="false" />
+  </EntityType>
+  <EntityType Name="SAMSUsers">
+    <Key>
+      <PropertyRef Name="UserID" />
+    </Key>
+    <Property Name="UserID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="UserName" Type="varchar" MaxLength="100" Nullable="false" />
+    <Property Name="Password" Type="varchar" MaxLength="100" Nullable="false" />
+    <Property Name="Status" Type="bit" Nullable="false" />
+    <Property Name="UserLevel" Type="varchar" MaxLength="100" />
+  </EntityType>
+  <EntityType Name="Sections">
+    <Key>
+      <PropertyRef Name="SectionID" />
+    </Key>
+    <Property Name="SectionID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SectionName" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="Description" Type="varchar" MaxLength="100" />
+    <Property Name="Status" Type="bit" Nullable="false" />
+    <Property Name="Priority" Type="int" />
+    <Property Name="BillPrefix" Type="varchar" MaxLength="20" />
+  </EntityType>
+  <EntityType Name="ServiceStatusCodes">
+    <Key>
+      <PropertyRef Name="ServiceStatusID" />
+    </Key>
+    <Property Name="ServiceStatusID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ServiceStatus" Type="varchar" MaxLength="100" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Taxes">
+    <Key>
+      <PropertyRef Name="TaxID" />
+    </Key>
+    <Property Name="TaxID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TaxValue" Type="float" />
+    <Property Name="Priority" Type="int" />
+    <Property Name="Status" Type="bit" />
+  </EntityType>
+  <EntityType Name="TempDataValues">
+    <Key>
+      <PropertyRef Name="TempKeyID" />
+    </Key>
+    <Property Name="TempKeyID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="TempDataKey" Type="varchar" MaxLength="100" />
+    <Property Name="TempDataValue" Type="varchar" MaxLength="200" />
+  </EntityType>
+  <EntityType Name="Vouchers">
+    <Key>
+      <PropertyRef Name="VoucherID" />
+    </Key>
+    <Property Name="VoucherID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="VoucherType" Type="int" Nullable="false" />
+    <Property Name="VoucherNo" Type="int" Nullable="false" />
+    <Property Name="ManualVoucherNo" Type="varchar" MaxLength="50" />
+    <Property Name="VoucherDate" Type="date" />
+    <Property Name="FromLedger" Type="int" />
+    <Property Name="ToLedger" Type="int" />
+    <Property Name="Amount" Type="float" />
+    <Property Name="ChqNo" Type="varchar" MaxLength="50" />
+    <Property Name="Narration" Type="varchar" MaxLength="300" />
+    <Property Name="BusinessID" Type="int" />
+  </EntityType>
+  <Association Name="FK_BusinessSections_Businesses">
+    <End Role="Businesses" Type="Self.Businesses" Multiplicity="1" />
+    <End Role="BusinessSections" Type="Self.BusinessSections" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Businesses">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="BusinessSections">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_BusinessSections_Sections">
+    <End Role="Sections" Type="Self.Sections" Multiplicity="1" />
+    <End Role="BusinessSections" Type="Self.BusinessSections" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Sections">
+        <PropertyRef Name="SectionID" />
+      </Principal>
+      <Dependent Role="BusinessSections">
+        <PropertyRef Name="SectionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_JobCardDetails_JobCards">
+    <End Role="JobCards" Type="Self.JobCards" Multiplicity="0..1" />
+    <End Role="JobCardDetails" Type="Self.JobCardDetails" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="JobCards">
+        <PropertyRef Name="JobCardID" />
+      </Principal>
+      <Dependent Role="JobCardDetails">
+        <PropertyRef Name="JobCardID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_JobCards_Businesses">
+    <End Role="Businesses" Type="Self.Businesses" Multiplicity="0..1" />
+    <End Role="JobCards" Type="Self.JobCards" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Businesses">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="JobCards">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_LedgerJournals_Businesses">
+    <End Role="Businesses" Type="Self.Businesses" Multiplicity="1" />
+    <End Role="LedgerJournals" Type="Self.LedgerJournals" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Businesses">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="LedgerJournals">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_LedgerJournals_Ledgers">
+    <End Role="Ledgers" Type="Self.Ledgers" Multiplicity="1" />
+    <End Role="LedgerJournals" Type="Self.LedgerJournals" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ledgers">
+        <PropertyRef Name="LedgerID" />
+      </Principal>
+      <Dependent Role="LedgerJournals">
+        <PropertyRef Name="LedgerID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Ledgers_LedgerGroups">
+    <End Role="LedgerGroups" Type="Self.LedgerGroups" Multiplicity="1" />
+    <End Role="Ledgers" Type="Self.Ledgers" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="LedgerGroups">
+        <PropertyRef Name="LedgerGroupID" />
+      </Principal>
+      <Dependent Role="Ledgers">
+        <PropertyRef Name="LedgerGroupID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_OBStockItems_Businesses">
+    <End Role="Businesses" Type="Self.Businesses" Multiplicity="1" />
+    <End Role="OBStockItems" Type="Self.OBStockItems" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Businesses">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="OBStockItems">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_OBStockItems_Products">
+    <End Role="Products" Type="Self.Products" Multiplicity="1" />
+    <End Role="OBStockItems" Type="Self.OBStockItems" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Products">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="OBStockItems">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ProductGroups_Sections">
+    <End Role="Sections" Type="Self.Sections" Multiplicity="0..1" />
+    <End Role="ProductGroups" Type="Self.ProductGroups" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Sections">
+        <PropertyRef Name="SectionID" />
+      </Principal>
+      <Dependent Role="ProductGroups">
+        <PropertyRef Name="SectionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Products_Measurements">
+    <End Role="Measurements" Type="Self.Measurements" Multiplicity="0..1" />
+    <End Role="Products" Type="Self.Products" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Measurements">
+        <PropertyRef Name="MeasurementID" />
+      </Principal>
+      <Dependent Role="Products">
+        <PropertyRef Name="MeasurementID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Products_ProductGroups">
+    <End Role="ProductGroups" Type="Self.ProductGroups" Multiplicity="0..1" />
+    <End Role="Products" Type="Self.Products" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ProductGroups">
+        <PropertyRef Name="ProductGroupID" />
+      </Principal>
+      <Dependent Role="Products">
+        <PropertyRef Name="ProductGroupID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Products_Sections">
+    <End Role="Sections" Type="Self.Sections" Multiplicity="0..1" />
+    <End Role="Products" Type="Self.Products" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Sections">
+        <PropertyRef Name="SectionID" />
+      </Principal>
+      <Dependent Role="Products">
+        <PropertyRef Name="SectionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ProductTaxMappings_Products">
+    <End Role="Products" Type="Self.Products" Multiplicity="1" />
+    <End Role="ProductTaxMappings" Type="Self.ProductTaxMappings" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Products">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="ProductTaxMappings">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ProductTaxMappings_Taxes">
+    <End Role="Taxes" Type="Self.Taxes" Multiplicity="1" />
+    <End Role="ProductTaxMappings" Type="Self.ProductTaxMappings" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Taxes">
+        <PropertyRef Name="TaxID" />
+      </Principal>
+      <Dependent Role="ProductTaxMappings">
+        <PropertyRef Name="TaxID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_PurchaseDetails_Products">
+    <End Role="Products" Type="Self.Products" Multiplicity="1" />
+    <End Role="PurchaseDetails" Type="Self.PurchaseDetails" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Products">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="PurchaseDetails">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_PurchaseDetails_Products1">
+    <End Role="Products" Type="Self.Products" Multiplicity="1" />
+    <End Role="PurchaseDetails" Type="Self.PurchaseDetails" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Products">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="PurchaseDetails">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_PurchaseDetails_Purchases">
+    <End Role="Purchases" Type="Self.Purchases" Multiplicity="1" />
+    <End Role="PurchaseDetails" Type="Self.PurchaseDetails" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Purchases">
+        <PropertyRef Name="PurchaseID" />
+      </Principal>
+      <Dependent Role="PurchaseDetails">
+        <PropertyRef Name="PurchaseID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Purchases_Businesses">
+    <End Role="Businesses" Type="Self.Businesses" Multiplicity="1" />
+    <End Role="Purchases" Type="Self.Purchases" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Businesses">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="Purchases">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Purchases_Ledgers">
+    <End Role="Ledgers" Type="Self.Ledgers" Multiplicity="0..1" />
+    <End Role="Purchases" Type="Self.Purchases" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ledgers">
+        <PropertyRef Name="LedgerID" />
+      </Principal>
+      <Dependent Role="Purchases">
+        <PropertyRef Name="VendorID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Purchases_Sections">
+    <End Role="Sections" Type="Self.Sections" Multiplicity="1" />
+    <End Role="Purchases" Type="Self.Purchases" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Sections">
+        <PropertyRef Name="SectionID" />
+      </Principal>
+      <Dependent Role="Purchases">
+        <PropertyRef Name="SectionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_REturnSaleDetails_Products">
+    <End Role="Products" Type="Self.Products" Multiplicity="1" />
+    <End Role="ReturnSaleDetails" Type="Self.ReturnSaleDetails" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Products">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="ReturnSaleDetails">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ReturnSaleDetails_Sales">
+    <End Role="ReturnSales" Type="Self.ReturnSales" Multiplicity="1" />
+    <End Role="ReturnSaleDetails" Type="Self.ReturnSaleDetails" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ReturnSales">
+        <PropertyRef Name="SalesID" />
+      </Principal>
+      <Dependent Role="ReturnSaleDetails">
+        <PropertyRef Name="SaleID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ReturnSales_Businesses">
+    <End Role="Businesses" Type="Self.Businesses" Multiplicity="1" />
+    <End Role="ReturnSales" Type="Self.ReturnSales" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Businesses">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="ReturnSales">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_REturnSales_Ledgers">
+    <End Role="Ledgers" Type="Self.Ledgers" Multiplicity="0..1" />
+    <End Role="ReturnSales" Type="Self.ReturnSales" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ledgers">
+        <PropertyRef Name="LedgerID" />
+      </Principal>
+      <Dependent Role="ReturnSales">
+        <PropertyRef Name="CustomerID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_REturnSales_Sections">
+    <End Role="Sections" Type="Self.Sections" Multiplicity="1" />
+    <End Role="ReturnSales" Type="Self.ReturnSales" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Sections">
+        <PropertyRef Name="SectionID" />
+      </Principal>
+      <Dependent Role="ReturnSales">
+        <PropertyRef Name="SectionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SaleDetails_Products">
+    <End Role="Products" Type="Self.Products" Multiplicity="1" />
+    <End Role="SaleDetails" Type="Self.SaleDetails" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Products">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="SaleDetails">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SaleDetails_Sales">
+    <End Role="Sales" Type="Self.Sales" Multiplicity="1" />
+    <End Role="SaleDetails" Type="Self.SaleDetails" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Sales">
+        <PropertyRef Name="SalesID" />
+      </Principal>
+      <Dependent Role="SaleDetails">
+        <PropertyRef Name="SaleID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SaleDetailTrackings_PurchaseDetails">
+    <End Role="PurchaseDetails" Type="Self.PurchaseDetails" Multiplicity="1" />
+    <End Role="SaleDetailTrackings" Type="Self.SaleDetailTrackings" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PurchaseDetails">
+        <PropertyRef Name="PurchaseDetailsID" />
+      </Principal>
+      <Dependent Role="SaleDetailTrackings">
+        <PropertyRef Name="PurchaseDetailsID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SaleDetailTrackings_SaleDetails">
+    <End Role="SaleDetails" Type="Self.SaleDetails" Multiplicity="1" />
+    <End Role="SaleDetailTrackings" Type="Self.SaleDetailTrackings" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SaleDetails">
+        <PropertyRef Name="SaleDetailsID" />
+      </Principal>
+      <Dependent Role="SaleDetailTrackings">
+        <PropertyRef Name="SaleDetailsID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Sales_Businesses">
+    <End Role="Businesses" Type="Self.Businesses" Multiplicity="1" />
+    <End Role="Sales" Type="Self.Sales" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Businesses">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="Sales">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Sales_Ledgers">
+    <End Role="Ledgers" Type="Self.Ledgers" Multiplicity="0..1" />
+    <End Role="Sales" Type="Self.Sales" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ledgers">
+        <PropertyRef Name="LedgerID" />
+      </Principal>
+      <Dependent Role="Sales">
+        <PropertyRef Name="CustomerID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Sales_Sections">
+    <End Role="Sections" Type="Self.Sections" Multiplicity="1" />
+    <End Role="Sales" Type="Self.Sales" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Sections">
+        <PropertyRef Name="SectionID" />
+      </Principal>
+      <Dependent Role="Sales">
+        <PropertyRef Name="SectionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Vouchers_Ledgers">
+    <End Role="Ledgers" Type="Self.Ledgers" Multiplicity="0..1" />
+    <End Role="Vouchers" Type="Self.Vouchers" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ledgers">
+        <PropertyRef Name="LedgerID" />
+      </Principal>
+      <Dependent Role="Vouchers">
+        <PropertyRef Name="FromLedger" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Vouchers_Ledgers1">
+    <End Role="Ledgers" Type="Self.Ledgers" Multiplicity="0..1" />
+    <End Role="Vouchers" Type="Self.Vouchers" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ledgers">
+        <PropertyRef Name="LedgerID" />
+      </Principal>
+      <Dependent Role="Vouchers">
+        <PropertyRef Name="ToLedger" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="SAMSModelStoreContainer">
+    <EntitySet Name="Businesses" EntityType="Self.Businesses" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="BusinessSections" EntityType="Self.BusinessSections" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="JobCardDetails" EntityType="Self.JobCardDetails" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="JobCards" EntityType="Self.JobCards" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="LedgerGroups" EntityType="Self.LedgerGroups" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="LedgerJournals" EntityType="Self.LedgerJournals" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Ledgers" EntityType="Self.Ledgers" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Measurements" EntityType="Self.Measurements" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="OBStockItems" EntityType="Self.OBStockItems" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ProductGroups" EntityType="Self.ProductGroups" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Products" EntityType="Self.Products" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ProductTaxMappings" EntityType="Self.ProductTaxMappings" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="PurchaseDetails" EntityType="Self.PurchaseDetails" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Purchases" EntityType="Self.Purchases" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ReturnSaleDetails" EntityType="Self.ReturnSaleDetails" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ReturnSales" EntityType="Self.ReturnSales" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="SaleDetails" EntityType="Self.SaleDetails" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="SaleDetailTrackings" EntityType="Self.SaleDetailTrackings" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Sales" EntityType="Self.Sales" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="SAMSConfigurations" EntityType="Self.SAMSConfigurations" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="SAMSUsers" EntityType="Self.SAMSUsers" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Sections" EntityType="Self.Sections" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ServiceStatusCodes" EntityType="Self.ServiceStatusCodes" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Taxes" EntityType="Self.Taxes" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TempDataValues" EntityType="Self.TempDataValues" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Vouchers" EntityType="Self.Vouchers" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_BusinessSections_Businesses" Association="Self.FK_BusinessSections_Businesses">
+      <End Role="Businesses" EntitySet="Businesses" />
+      <End Role="BusinessSections" EntitySet="BusinessSections" />
+    </AssociationSet>
+    <AssociationSet Name="FK_BusinessSections_Sections" Association="Self.FK_BusinessSections_Sections">
+      <End Role="Sections" EntitySet="Sections" />
+      <End Role="BusinessSections" EntitySet="BusinessSections" />
+    </AssociationSet>
+    <AssociationSet Name="FK_JobCardDetails_JobCards" Association="Self.FK_JobCardDetails_JobCards">
+      <End Role="JobCards" EntitySet="JobCards" />
+      <End Role="JobCardDetails" EntitySet="JobCardDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_JobCards_Businesses" Association="Self.FK_JobCards_Businesses">
+      <End Role="Businesses" EntitySet="Businesses" />
+      <End Role="JobCards" EntitySet="JobCards" />
+    </AssociationSet>
+    <AssociationSet Name="FK_LedgerJournals_Businesses" Association="Self.FK_LedgerJournals_Businesses">
+      <End Role="Businesses" EntitySet="Businesses" />
+      <End Role="LedgerJournals" EntitySet="LedgerJournals" />
+    </AssociationSet>
+    <AssociationSet Name="FK_LedgerJournals_Ledgers" Association="Self.FK_LedgerJournals_Ledgers">
+      <End Role="Ledgers" EntitySet="Ledgers" />
+      <End Role="LedgerJournals" EntitySet="LedgerJournals" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Ledgers_LedgerGroups" Association="Self.FK_Ledgers_LedgerGroups">
+      <End Role="LedgerGroups" EntitySet="LedgerGroups" />
+      <End Role="Ledgers" EntitySet="Ledgers" />
+    </AssociationSet>
+    <AssociationSet Name="FK_OBStockItems_Businesses" Association="Self.FK_OBStockItems_Businesses">
+      <End Role="Businesses" EntitySet="Businesses" />
+      <End Role="OBStockItems" EntitySet="OBStockItems" />
+    </AssociationSet>
+    <AssociationSet Name="FK_OBStockItems_Products" Association="Self.FK_OBStockItems_Products">
+      <End Role="Products" EntitySet="Products" />
+      <End Role="OBStockItems" EntitySet="OBStockItems" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ProductGroups_Sections" Association="Self.FK_ProductGroups_Sections">
+      <End Role="Sections" EntitySet="Sections" />
+      <End Role="ProductGroups" EntitySet="ProductGroups" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Products_Measurements" Association="Self.FK_Products_Measurements">
+      <End Role="Measurements" EntitySet="Measurements" />
+      <End Role="Products" EntitySet="Products" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Products_ProductGroups" Association="Self.FK_Products_ProductGroups">
+      <End Role="ProductGroups" EntitySet="ProductGroups" />
+      <End Role="Products" EntitySet="Products" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Products_Sections" Association="Self.FK_Products_Sections">
+      <End Role="Sections" EntitySet="Sections" />
+      <End Role="Products" EntitySet="Products" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ProductTaxMappings_Products" Association="Self.FK_ProductTaxMappings_Products">
+      <End Role="Products" EntitySet="Products" />
+      <End Role="ProductTaxMappings" EntitySet="ProductTaxMappings" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ProductTaxMappings_Taxes" Association="Self.FK_ProductTaxMappings_Taxes">
+      <End Role="Taxes" EntitySet="Taxes" />
+      <End Role="ProductTaxMappings" EntitySet="ProductTaxMappings" />
+    </AssociationSet>
+    <AssociationSet Name="FK_PurchaseDetails_Products" Association="Self.FK_PurchaseDetails_Products">
+      <End Role="Products" EntitySet="Products" />
+      <End Role="PurchaseDetails" EntitySet="PurchaseDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_PurchaseDetails_Products1" Association="Self.FK_PurchaseDetails_Products1">
+      <End Role="Products" EntitySet="Products" />
+      <End Role="PurchaseDetails" EntitySet="PurchaseDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_PurchaseDetails_Purchases" Association="Self.FK_PurchaseDetails_Purchases">
+      <End Role="Purchases" EntitySet="Purchases" />
+      <End Role="PurchaseDetails" EntitySet="PurchaseDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Purchases_Businesses" Association="Self.FK_Purchases_Businesses">
+      <End Role="Businesses" EntitySet="Businesses" />
+      <End Role="Purchases" EntitySet="Purchases" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Purchases_Ledgers" Association="Self.FK_Purchases_Ledgers">
+      <End Role="Ledgers" EntitySet="Ledgers" />
+      <End Role="Purchases" EntitySet="Purchases" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Purchases_Sections" Association="Self.FK_Purchases_Sections">
+      <End Role="Sections" EntitySet="Sections" />
+      <End Role="Purchases" EntitySet="Purchases" />
+    </AssociationSet>
+    <AssociationSet Name="FK_REturnSaleDetails_Products" Association="Self.FK_REturnSaleDetails_Products">
+      <End Role="Products" EntitySet="Products" />
+      <End Role="ReturnSaleDetails" EntitySet="ReturnSaleDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ReturnSaleDetails_Sales" Association="Self.FK_ReturnSaleDetails_Sales">
+      <End Role="ReturnSales" EntitySet="ReturnSales" />
+      <End Role="ReturnSaleDetails" EntitySet="ReturnSaleDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ReturnSales_Businesses" Association="Self.FK_ReturnSales_Businesses">
+      <End Role="Businesses" EntitySet="Businesses" />
+      <End Role="ReturnSales" EntitySet="ReturnSales" />
+    </AssociationSet>
+    <AssociationSet Name="FK_REturnSales_Ledgers" Association="Self.FK_REturnSales_Ledgers">
+      <End Role="Ledgers" EntitySet="Ledgers" />
+      <End Role="ReturnSales" EntitySet="ReturnSales" />
+    </AssociationSet>
+    <AssociationSet Name="FK_REturnSales_Sections" Association="Self.FK_REturnSales_Sections">
+      <End Role="Sections" EntitySet="Sections" />
+      <End Role="ReturnSales" EntitySet="ReturnSales" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SaleDetails_Products" Association="Self.FK_SaleDetails_Products">
+      <End Role="Products" EntitySet="Products" />
+      <End Role="SaleDetails" EntitySet="SaleDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SaleDetails_Sales" Association="Self.FK_SaleDetails_Sales">
+      <End Role="Sales" EntitySet="Sales" />
+      <End Role="SaleDetails" EntitySet="SaleDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SaleDetailTrackings_PurchaseDetails" Association="Self.FK_SaleDetailTrackings_PurchaseDetails">
+      <End Role="PurchaseDetails" EntitySet="PurchaseDetails" />
+      <End Role="SaleDetailTrackings" EntitySet="SaleDetailTrackings" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SaleDetailTrackings_SaleDetails" Association="Self.FK_SaleDetailTrackings_SaleDetails">
+      <End Role="SaleDetails" EntitySet="SaleDetails" />
+      <End Role="SaleDetailTrackings" EntitySet="SaleDetailTrackings" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Sales_Businesses" Association="Self.FK_Sales_Businesses">
+      <End Role="Businesses" EntitySet="Businesses" />
+      <End Role="Sales" EntitySet="Sales" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Sales_Ledgers" Association="Self.FK_Sales_Ledgers">
+      <End Role="Ledgers" EntitySet="Ledgers" />
+      <End Role="Sales" EntitySet="Sales" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Sales_Sections" Association="Self.FK_Sales_Sections">
+      <End Role="Sections" EntitySet="Sections" />
+      <End Role="Sales" EntitySet="Sales" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Vouchers_Ledgers" Association="Self.FK_Vouchers_Ledgers">
+      <End Role="Ledgers" EntitySet="Ledgers" />
+      <End Role="Vouchers" EntitySet="Vouchers" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Vouchers_Ledgers1" Association="Self.FK_Vouchers_Ledgers1">
+      <End Role="Ledgers" EntitySet="Ledgers" />
+      <End Role="Vouchers" EntitySet="Vouchers" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

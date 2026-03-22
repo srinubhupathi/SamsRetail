@@ -1,0 +1,32 @@
+<xpml><page quantity='0' pitch='25.0 mm'></xpml>
+SIZE 99.10 mm, 25 mm
+GAP 3 mm, 0 mm
+SET RIBBON ON
+DIRECTION 0,0
+REFERENCE 0,0
+OFFSET 0 mm
+SET PEEL OFF
+SET CUTTER OFF
+SET PARTIAL_CUTTER OFF
+<xpml></page></xpml><xpml><page quantity='1' pitch='25.0 mm'></xpml>
+SET TEAR ON
+CLS
+BARCODE 765,125,"128M",25,0,180,1,2,"!104abc tshil400"
+CODEPAGE 1252
+TEXT 765,94,"0",180,8,8,"abc tshil400"
+TEXT 581,59,"0",180,7,7,"M.R.P:"
+TEXT 765,184,"0",180,13,7,"HANGERS"
+TEXT 524,59,"0",180,13,8,"400"
+TEXT 765,156,"0",180,10,5,"abc tshirt"
+TEXT 550,35,"0",180,16,12,"350"
+TEXT 700,29,"0",180,9,7,"Sale Price"
+TEXT 375,184,"0",180,13,7,"HANGERS"
+TEXT 375,156,"0",180,10,5,"abc tshirt"
+BARCODE  375,131,"128M",31,0,180,1,2,"!104abc tshil400"
+TEXT 375,94,"0",180,8,8,"abc tshil400"
+TEXT 277,59,"0",180,7,7,"M.R.P:"
+TEXT 220,59,"0",180,13,8,"400"
+TEXT 250,29,"0",180,9,7,"Sale Price"
+TEXT 140,35,"0",180,16,12,"350"
+PRINT 1,1
+<xpml></page></xpml><xpml><end/></xpml>

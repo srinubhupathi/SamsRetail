@@ -1,0 +1,75 @@
+E:\Srinu\packages\SAMS WPF Application\SAMSData\bin\Release\SAMSData.dll.config
+E:\Srinu\packages\SAMS WPF Application\SAMSData\bin\Release\SAMSData.dll
+E:\Srinu\packages\SAMS WPF Application\SAMSData\bin\Release\SAMSData.pdb
+E:\Srinu\packages\SAMS WPF Application\SAMSData\obj\Release\ResolveAssemblyReference.cache
+E:\Srinu\packages\SAMS WPF Application\SAMSData\obj\Release\SAMSData.dll
+E:\Srinu\packages\SAMS WPF Application\SAMSData\obj\Release\SAMSData.pdb
+E:\Srinu\packages\SAMS Retail Application\SAMSData\bin\Release\SAMSData.dll.config
+E:\Srinu\packages\SAMS Retail Application\SAMSData\bin\Release\SAMSData.dll
+E:\Srinu\packages\SAMS Retail Application\SAMSData\bin\Release\SAMSData.pdb
+E:\Srinu\packages\SAMS Retail Application\SAMSData\obj\Release\ResolveAssemblyReference.cache
+E:\Srinu\packages\SAMS Retail Application\SAMSData\obj\Release\SAMSData.dll
+E:\Srinu\packages\SAMS Retail Application\SAMSData\obj\Release\SAMSData.pdb
+E:\Srinu\packages\SAMS Generic Application\SAMSData\bin\Release\SAMSData.dll.config
+E:\Srinu\packages\SAMS Generic Application\SAMSData\bin\Release\SAMSData.dll
+E:\Srinu\packages\SAMS Generic Application\SAMSData\bin\Release\SAMSData.pdb
+E:\Srinu\packages\SAMS Generic Application\SAMSData\obj\Release\ResolveAssemblyReference.cache
+E:\Srinu\packages\SAMS Generic Application\SAMSData\obj\Release\SAMSData.dll
+E:\Srinu\packages\SAMS Generic Application\SAMSData\obj\Release\SAMSData.pdb
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSData\bin\Release\SAMSData.dll.config
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSData\bin\Release\SAMSData.dll
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSData\bin\Release\SAMSData.pdb
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSData\obj\Release\ResolveAssemblyReference.cache
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSData\obj\Release\SAMSData.dll
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSData\obj\Release\SAMSData.pdb
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSData\bin\Release\SAMSData.dll.config
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSData\bin\Release\SAMSData.dll
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSData\bin\Release\SAMSData.pdb
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSData\obj\Release\ResolveAssemblyReference.cache
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSData\obj\Release\SAMSData.dll
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSData\obj\Release\SAMSData.pdb
+D:\srinu\packages\SAMS Generic Application_19thDec\SAMSData\bin\Release\SAMSData.dll.config
+D:\srinu\packages\SAMS Generic Application_19thDec\SAMSData\bin\Release\SAMSData.dll
+D:\srinu\packages\SAMS Generic Application_19thDec\SAMSData\bin\Release\SAMSData.pdb
+D:\srinu\packages\SAMS Generic Application_19thDec\SAMSData\obj\Release\ResolveAssemblyReference.cache
+D:\srinu\packages\SAMS Generic Application_19thDec\SAMSData\obj\Release\SAMSData.dll
+D:\srinu\packages\SAMS Generic Application_19thDec\SAMSData\obj\Release\SAMSData.pdb
+D:\WorkSAMS Packages\SAMS_Monica\SAMSData\bin\Release\SAMSData.dll.config
+D:\WorkSAMS Packages\SAMS_Monica\SAMSData\bin\Release\SAMSData.dll
+D:\WorkSAMS Packages\SAMS_Monica\SAMSData\bin\Release\SAMSData.pdb
+D:\WorkSAMS Packages\SAMS_Monica\SAMSData\obj\Release\SAMSData.dll
+D:\WorkSAMS Packages\SAMS_Monica\SAMSData\obj\Release\SAMSData.pdb
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSData\bin\Release\SAMSData.dll.config
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSData\bin\Release\SAMSData.dll
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSData\bin\Release\SAMSData.pdb
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSData\obj\Release\SAMSData.dll
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSData\obj\Release\SAMSData.pdb
+E:\Srinu\31stjuly\SAMS_Monica_SF\SAMSData\bin\Release\SAMSData.dll.config
+E:\Srinu\31stjuly\SAMS_Monica_SF\SAMSData\bin\Release\SAMSData.dll
+E:\Srinu\31stjuly\SAMS_Monica_SF\SAMSData\bin\Release\SAMSData.pdb
+E:\Srinu\31stjuly\SAMS_Monica_SF\SAMSData\obj\Release\SAMSData.dll
+E:\Srinu\31stjuly\SAMS_Monica_SF\SAMSData\obj\Release\SAMSData.pdb
+D:\WorkSAMSNew\31stjuly\SAMS_Monica_SF\SAMSData\bin\Release\SAMSData.dll.config
+D:\WorkSAMSNew\31stjuly\SAMS_Monica_SF\SAMSData\bin\Release\SAMSData.dll
+D:\WorkSAMSNew\31stjuly\SAMS_Monica_SF\SAMSData\bin\Release\SAMSData.pdb
+D:\WorkSAMSNew\31stjuly\SAMS_Monica_SF\SAMSData\obj\Release\SAMSData.dll
+D:\WorkSAMSNew\31stjuly\SAMS_Monica_SF\SAMSData\obj\Release\SAMSData.pdb
+E:\WorksmsNew\SAMS_Monica_SF\SAMSData\bin\Release\SAMSData.dll.config
+E:\WorksmsNew\SAMS_Monica_SF\SAMSData\bin\Release\SAMSData.dll
+E:\WorksmsNew\SAMS_Monica_SF\SAMSData\bin\Release\SAMSData.pdb
+E:\WorksmsNew\SAMS_Monica_SF\SAMSData\obj\Release\SAMSData.csproj.CoreCompileInputs.cache
+E:\WorksmsNew\SAMS_Monica_SF\SAMSData\obj\Release\SAMSData.dll
+E:\WorksmsNew\SAMS_Monica_SF\SAMSData\obj\Release\SAMSData.pdb
+E:\ActivePackages\SAMS_Monica_SF\SAMSData\bin\Release\SAMSData.dll.config
+E:\ActivePackages\SAMS_Monica_SF\SAMSData\bin\Release\SAMSData.dll
+E:\ActivePackages\SAMS_Monica_SF\SAMSData\bin\Release\SAMSData.pdb
+E:\ActivePackages\SAMS_Monica_SF\SAMSData\obj\Release\SAMSData.csproj.CoreCompileInputs.cache
+E:\ActivePackages\SAMS_Monica_SF\SAMSData\obj\Release\SAMSData.dll
+E:\ActivePackages\SAMS_Monica_SF\SAMSData\obj\Release\SAMSData.pdb
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSData\bin\Release\SAMSData.dll.config
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSData\bin\Release\SAMSData.dll
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSData\bin\Release\SAMSData.pdb
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSData\obj\Release\SAMSData.csproj.AssemblyReference.cache
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSData\obj\Release\SAMSData.csproj.CoreCompileInputs.cache
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSData\obj\Release\SAMSData.dll
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSData\obj\Release\SAMSData.pdb

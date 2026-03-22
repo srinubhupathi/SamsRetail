@@ -1,0 +1,114 @@
+﻿<FlowDocument xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+              xmlns:xrd="clr-namespace:CodeReason.Reports.Document;assembly=CodeReason.Reports"
+              xmlns:xrbc="clr-namespace:CodeReason.Reports.Document.Barcode;assembly=CodeReason.Reports"
+              PageHeight="29.7cm" PageWidth="21cm" ColumnWidth="21cm">
+    <xrd:ReportProperties>
+        <xrd:ReportProperties.ReportName>BarcodeReport</xrd:ReportProperties.ReportName>
+        <xrd:ReportProperties.ReportTitle>Barcode Report</xrd:ReportProperties.ReportTitle>
+    </xrd:ReportProperties>
+
+    <Section Padding="10,0,10,10" FontSize="12" BreakPageBefore="True" FontFamily="Arial">
+        <Table CellSpacing="0" BorderBrush="Black" BorderThickness="0.00cm">
+            <Table.Columns>
+                <TableColumn Width="1.2*" />
+                <TableColumn Width="1.2*" />
+                <TableColumn Width="1.2*" />
+                <TableColumn Width="1.2*" />
+                <TableColumn Width="1.2*" />
+            </Table.Columns>
+
+            <TableRowGroup  >
+                <xrd:TableRowForDataTable TableName="BCData" >
+                    <TableCell  TextAlignment="Center" Padding="0,22,15,10">
+                        <Paragraph TextAlignment="Center" FontSize="6" >
+                          
+                        </Paragraph>
+                        <Paragraph TextAlignment="Center" FontSize="11" >
+                            <xrd:InlineTableCellValue  PropertyName="Column1Text" />
+                        </Paragraph>
+                        <Paragraph TextAlignment="Center"  >
+                            <xrbc:TableCellBarcodeC128 PropertyName="Column1" Width="3cm" Height="0.5cm" BarcodeSubType="B" ShowText="False" />                                                  
+                        </Paragraph>
+                        <Paragraph TextAlignment="Center" FontSize="10" >
+                            <Bold>                <xrd:InlineTableCellValue  PropertyName="Column1Text1" />
+                            </Bold>
+                        </Paragraph>
+                        
+                    </TableCell>
+                    <TableCell  TextAlignment="Center" Padding="15,22,15,10">
+                        <Paragraph TextAlignment="Center" FontSize="6" >
+                           
+                        </Paragraph>
+                        <Paragraph TextAlignment="Center" FontSize="11" >
+                            <xrd:InlineTableCellValue  PropertyName="Column2Text" />
+                        </Paragraph>
+                        <Paragraph TextAlignment="Center"  >
+                            <xrbc:TableCellBarcodeC128 PropertyName="Column2" Width="3cm" Height="0.5cm" BarcodeSubType="B" ShowText="False" />                            
+                        </Paragraph>
+                        <Paragraph TextAlignment="Center" FontSize="10" >
+                            <Bold>
+                                <xrd:InlineTableCellValue  PropertyName="Column2Text1" />
+                                </Bold>
+                        </Paragraph>
+                       
+                    </TableCell>
+                    <TableCell TextAlignment="Center" Padding="20,22,15,10">
+                        <Paragraph TextAlignment="Center" FontSize="6" >
+                           
+                        </Paragraph>
+                        <Paragraph TextAlignment="Center" FontSize="11" >
+                            <xrd:InlineTableCellValue  PropertyName="Column3Text" />
+                        </Paragraph>
+                        <Paragraph TextAlignment="Center"  >
+                            <xrbc:TableCellBarcodeC128 PropertyName="Column3" Width="3cm" Height="0.5cm" BarcodeSubType="B" ShowText="False" />                            
+                        </Paragraph>
+                        <Paragraph TextAlignment="Center" FontSize="10" >
+                            <Bold>
+                                <xrd:InlineTableCellValue  PropertyName="Column3Text1" />
+                                </Bold>
+                        </Paragraph>
+                       
+                    </TableCell >
+
+                    <TableCell  TextAlignment="Center" Padding="27,22,15,8">
+                        <Paragraph TextAlignment="Center" FontSize="6" >
+                          
+                        </Paragraph>
+                        <Paragraph TextAlignment="Center" FontSize="11" >
+                            <xrd:InlineTableCellValue  PropertyName="Column4Text" />
+                        </Paragraph>
+                        <Paragraph TextAlignment="Center"  >
+                            <xrbc:TableCellBarcodeC128 PropertyName="Column4" Width="3cm" Height="0.5cm" BarcodeSubType="B" ShowText="False" />                            
+                        </Paragraph>
+                            <Paragraph TextAlignment="Center" FontSize="10" >
+                            <Bold>
+                                <xrd:InlineTableCellValue  PropertyName="Column4Text1" />
+                            </Bold>
+                        </Paragraph>
+                       
+                    </TableCell>
+
+                    <TableCell  TextAlignment="Center" Padding="32,22,15,8">
+                        <Paragraph TextAlignment="Center" FontSize="6" >
+                         
+                        </Paragraph>
+                        <Paragraph TextAlignment="Center" FontSize="11" >
+                            <xrd:InlineTableCellValue  PropertyName="Column5Text" />
+                        </Paragraph>
+                        <Paragraph TextAlignment="Center"  >
+                            <xrbc:TableCellBarcodeC128 PropertyName="Column5" Width="3cm" Height="0.5cm" BarcodeSubType="B" ShowText="False" />                            
+                        </Paragraph>
+                        <Paragraph TextAlignment="Center" FontSize="10" >
+                            <Bold>
+                                <xrd:InlineTableCellValue  PropertyName="Column5Text1" />
+                                </Bold>
+                        </Paragraph>
+                        
+                    </TableCell>
+                </xrd:TableRowForDataTable>
+            </TableRowGroup>
+        </Table>
+    </Section>
+</FlowDocument>
+

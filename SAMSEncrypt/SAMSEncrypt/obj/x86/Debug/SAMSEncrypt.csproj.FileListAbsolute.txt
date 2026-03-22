@@ -1,0 +1,13 @@
+E:\Srinu\packages\SAMS WPF Application\SAMSEncrypt\SAMSEncrypt\bin\Debug\SAMSEncrypt.exe
+E:\Srinu\packages\SAMS WPF Application\SAMSEncrypt\SAMSEncrypt\bin\Debug\SAMSEncrypt.pdb
+E:\Srinu\packages\SAMS WPF Application\SAMSEncrypt\SAMSEncrypt\obj\x86\Debug\ResolveAssemblyReference.cache
+E:\Srinu\packages\SAMS WPF Application\SAMSEncrypt\SAMSEncrypt\obj\x86\Debug\MainWindow.baml
+E:\Srinu\packages\SAMS WPF Application\SAMSEncrypt\SAMSEncrypt\obj\x86\Debug\MainWindow.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSEncrypt\SAMSEncrypt\obj\x86\Debug\App.g.cs
+E:\Srinu\packages\SAMS WPF Application\SAMSEncrypt\SAMSEncrypt\obj\x86\Debug\SAMSEncrypt_MarkupCompile.cache
+E:\Srinu\packages\SAMS WPF Application\SAMSEncrypt\SAMSEncrypt\obj\x86\Debug\SAMSEncrypt.g.resources
+E:\Srinu\packages\SAMS WPF Application\SAMSEncrypt\SAMSEncrypt\obj\x86\Debug\SAMSEncrypt.Properties.Resources.resources
+E:\Srinu\packages\SAMS WPF Application\SAMSEncrypt\SAMSEncrypt\obj\x86\Debug\GenerateResource.read.1.tlog
+E:\Srinu\packages\SAMS WPF Application\SAMSEncrypt\SAMSEncrypt\obj\x86\Debug\GenerateResource.write.1.tlog
+E:\Srinu\packages\SAMS WPF Application\SAMSEncrypt\SAMSEncrypt\obj\x86\Debug\SAMSEncrypt.exe
+E:\Srinu\packages\SAMS WPF Application\SAMSEncrypt\SAMSEncrypt\obj\x86\Debug\SAMSEncrypt.pdb

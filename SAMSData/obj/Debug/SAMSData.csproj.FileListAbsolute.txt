@@ -1,0 +1,79 @@
+E:\Srinu\packages\SAMS WPF Application\SAMSData\bin\Debug\SAMSData.dll.config
+E:\Srinu\packages\SAMS WPF Application\SAMSData\bin\Debug\SAMSData.dll
+E:\Srinu\packages\SAMS WPF Application\SAMSData\bin\Debug\SAMSData.pdb
+E:\Srinu\packages\SAMS WPF Application\SAMSData\obj\Debug\ResolveAssemblyReference.cache
+E:\Srinu\packages\SAMS WPF Application\SAMSData\obj\Debug\SAMSData.dll
+E:\Srinu\packages\SAMS WPF Application\SAMSData\obj\Debug\SAMSData.pdb
+E:\Srinu\SAMS\SAMS WPF Application\SAMSData\bin\Debug\SAMSData.dll.config
+E:\Srinu\SAMS\SAMS WPF Application\SAMSData\bin\Debug\SAMSData.dll
+E:\Srinu\SAMS\SAMS WPF Application\SAMSData\bin\Debug\SAMSData.pdb
+E:\Srinu\SAMS\SAMS WPF Application\SAMSData\obj\Debug\ResolveAssemblyReference.cache
+E:\Srinu\SAMS\SAMS WPF Application\SAMSData\obj\Debug\SAMSData.dll
+E:\Srinu\SAMS\SAMS WPF Application\SAMSData\obj\Debug\SAMSData.pdb
+E:\Srinu\packages\SAMS Retail Application\SAMSData\bin\Debug\SAMSData.dll.config
+E:\Srinu\packages\SAMS Retail Application\SAMSData\bin\Debug\SAMSData.dll
+E:\Srinu\packages\SAMS Retail Application\SAMSData\bin\Debug\SAMSData.pdb
+E:\Srinu\packages\SAMS Retail Application\SAMSData\obj\Debug\ResolveAssemblyReference.cache
+E:\Srinu\packages\SAMS Retail Application\SAMSData\obj\Debug\SAMSData.dll
+E:\Srinu\packages\SAMS Retail Application\SAMSData\obj\Debug\SAMSData.pdb
+E:\Srinu\packages\SAMS Generic Application\SAMSData\bin\Debug\SAMSData.dll.config
+E:\Srinu\packages\SAMS Generic Application\SAMSData\bin\Debug\SAMSData.dll
+E:\Srinu\packages\SAMS Generic Application\SAMSData\bin\Debug\SAMSData.pdb
+E:\Srinu\packages\SAMS Generic Application\SAMSData\obj\Debug\ResolveAssemblyReference.cache
+E:\Srinu\packages\SAMS Generic Application\SAMSData\obj\Debug\SAMSData.dll
+E:\Srinu\packages\SAMS Generic Application\SAMSData\obj\Debug\SAMSData.pdb
+E:\Srinu\SAMS Generic Application_30thNov\SAMSData\bin\Debug\SAMSData.dll.config
+E:\Srinu\SAMS Generic Application_30thNov\SAMSData\bin\Debug\SAMSData.dll
+E:\Srinu\SAMS Generic Application_30thNov\SAMSData\bin\Debug\SAMSData.pdb
+E:\Srinu\SAMS Generic Application_30thNov\SAMSData\obj\Debug\ResolveAssemblyReference.cache
+E:\Srinu\SAMS Generic Application_30thNov\SAMSData\obj\Debug\SAMSData.dll
+E:\Srinu\SAMS Generic Application_30thNov\SAMSData\obj\Debug\SAMSData.pdb
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSData\bin\Debug\SAMSData.dll.config
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSData\bin\Debug\SAMSData.dll
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSData\bin\Debug\SAMSData.pdb
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSData\obj\Debug\ResolveAssemblyReference.cache
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSData\obj\Debug\SAMSData.dll
+E:\Srinu\SAMS Generic Application_3rdDec\SAMSData\obj\Debug\SAMSData.pdb
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSData\bin\Debug\SAMSData.dll.config
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSData\bin\Debug\SAMSData.dll
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSData\bin\Debug\SAMSData.pdb
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSData\obj\Debug\ResolveAssemblyReference.cache
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSData\obj\Debug\SAMSData.dll
+E:\Srinu\packages\SAMS Generic Application_12thDec\SAMSData\obj\Debug\SAMSData.pdb
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSData\bin\Debug\SAMSData.dll.config
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSData\bin\Debug\SAMSData.dll
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSData\bin\Debug\SAMSData.pdb
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSData\obj\Debug\ResolveAssemblyReference.cache
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSData\obj\Debug\SAMSData.dll
+E:\Srinu\packages\SAMS Generic Application_19thDec\SAMSData\obj\Debug\SAMSData.pdb
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSData\bin\Debug\SAMSData.dll.config
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSData\bin\Debug\SAMSData.dll
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSData\bin\Debug\SAMSData.pdb
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSData\obj\Debug\SAMSData.dll
+D:\WorkSAMS Packages\SAMS_Monica_SF\SAMSData\obj\Debug\SAMSData.pdb
+E:\WorksmsNew\SAMS_Monica_SF\SAMSData\bin\Debug\SAMSData.dll.config
+E:\WorksmsNew\SAMS_Monica_SF\SAMSData\bin\Debug\SAMSData.dll
+E:\WorksmsNew\SAMS_Monica_SF\SAMSData\bin\Debug\SAMSData.pdb
+E:\WorksmsNew\SAMS_Monica_SF\SAMSData\obj\Debug\SAMSData.csproj.CoreCompileInputs.cache
+E:\WorksmsNew\SAMS_Monica_SF\SAMSData\obj\Debug\SAMSData.dll
+E:\WorksmsNew\SAMS_Monica_SF\SAMSData\obj\Debug\SAMSData.pdb
+E:\ActivePackages\SAMS_Monica_SF\SAMSData\bin\Debug\SAMSData.dll.config
+E:\ActivePackages\SAMS_Monica_SF\SAMSData\bin\Debug\SAMSData.dll
+E:\ActivePackages\SAMS_Monica_SF\SAMSData\bin\Debug\SAMSData.pdb
+E:\ActivePackages\SAMS_Monica_SF\SAMSData\obj\Debug\SAMSData.csproj.CoreCompileInputs.cache
+E:\ActivePackages\SAMS_Monica_SF\SAMSData\obj\Debug\SAMSData.dll
+E:\ActivePackages\SAMS_Monica_SF\SAMSData\obj\Debug\SAMSData.pdb
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSData\bin\Debug\SAMSData.dll.config
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSData\bin\Debug\SAMSData.dll
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSData\bin\Debug\SAMSData.pdb
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSData\obj\Debug\SAMSData.csproj.AssemblyReference.cache
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSData\obj\Debug\SAMSData.csproj.CoreCompileInputs.cache
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSData\obj\Debug\SAMSData.dll
+E:\Srinu\SAMSPackages\SAMS_Monica_SF\SAMSData\obj\Debug\SAMSData.pdb
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSData\bin\Debug\SAMSData.dll.config
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSData\bin\Debug\SAMSData.dll
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSData\bin\Debug\SAMSData.pdb
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSData\obj\Debug\SAMSData.csproj.AssemblyReference.cache
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSData\obj\Debug\SAMSData.csproj.CoreCompileInputs.cache
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSData\obj\Debug\SAMSData.dll
+E:\Srinu\SAMSPackages\SAMS_Vaibav_RS\SAMSData\obj\Debug\SAMSData.pdb

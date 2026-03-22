@@ -1,0 +1,724 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="SAMSData" Alias="Self" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+  <EntityContainer Name="SAMSEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Businesses" EntityType="SAMSData.Business" />
+    <EntitySet Name="BusinessSections" EntityType="SAMSData.BusinessSection" />
+    <EntitySet Name="LedgerGroups" EntityType="SAMSData.LedgerGroup" />
+    <EntitySet Name="LedgerJournals" EntityType="SAMSData.LedgerJournal" />
+    <EntitySet Name="Ledgers" EntityType="SAMSData.Ledger" />
+    <EntitySet Name="Measurements" EntityType="SAMSData.Measurement" />
+    <EntitySet Name="ProductGroups" EntityType="SAMSData.ProductGroup" />
+    <EntitySet Name="Products" EntityType="SAMSData.Product" />
+    <EntitySet Name="ProductTaxMappings" EntityType="SAMSData.ProductTaxMapping" />
+    <EntitySet Name="PurchaseDetails" EntityType="SAMSData.PurchaseDetail" />
+    <EntitySet Name="Purchases" EntityType="SAMSData.Purchase" />
+    <EntitySet Name="SaleDetails" EntityType="SAMSData.SaleDetail" />
+    <EntitySet Name="SaleDetailTrackings" EntityType="SAMSData.SaleDetailTracking" />
+    <EntitySet Name="Sales" EntityType="SAMSData.Sale" />
+    <EntitySet Name="SAMSUsers" EntityType="SAMSData.SAMSUser" />
+    <EntitySet Name="Sections" EntityType="SAMSData.Section" />
+    <EntitySet Name="sysdiagrams" EntityType="SAMSData.sysdiagram" />
+    <EntitySet Name="Taxes" EntityType="SAMSData.Tax" />
+    <AssociationSet Name="FK_BusinessSections_Businesses" Association="SAMSData.FK_BusinessSections_Businesses">
+      <End Role="Businesses" EntitySet="Businesses" />
+      <End Role="BusinessSections" EntitySet="BusinessSections" />
+    </AssociationSet>
+    <AssociationSet Name="FK_LedgerJournals_Businesses" Association="SAMSData.FK_LedgerJournals_Businesses">
+      <End Role="Businesses" EntitySet="Businesses" />
+      <End Role="LedgerJournals" EntitySet="LedgerJournals" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Purchases_Businesses" Association="SAMSData.FK_Purchases_Businesses">
+      <End Role="Businesses" EntitySet="Businesses" />
+      <End Role="Purchases" EntitySet="Purchases" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Sales_Businesses" Association="SAMSData.FK_Sales_Businesses">
+      <End Role="Businesses" EntitySet="Businesses" />
+      <End Role="Sales" EntitySet="Sales" />
+    </AssociationSet>
+    <AssociationSet Name="FK_BusinessSections_Sections" Association="SAMSData.FK_BusinessSections_Sections">
+      <End Role="Sections" EntitySet="Sections" />
+      <End Role="BusinessSections" EntitySet="BusinessSections" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Ledgers_LedgerGroups" Association="SAMSData.FK_Ledgers_LedgerGroups">
+      <End Role="LedgerGroups" EntitySet="LedgerGroups" />
+      <End Role="Ledgers" EntitySet="Ledgers" />
+    </AssociationSet>
+    <AssociationSet Name="FK_LedgerJournals_Ledgers" Association="SAMSData.FK_LedgerJournals_Ledgers">
+      <End Role="Ledgers" EntitySet="Ledgers" />
+      <End Role="LedgerJournals" EntitySet="LedgerJournals" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Purchases_Ledgers" Association="SAMSData.FK_Purchases_Ledgers">
+      <End Role="Ledgers" EntitySet="Ledgers" />
+      <End Role="Purchases" EntitySet="Purchases" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Sales_Ledgers" Association="SAMSData.FK_Sales_Ledgers">
+      <End Role="Ledgers" EntitySet="Ledgers" />
+      <End Role="Sales" EntitySet="Sales" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Products_Measurements" Association="SAMSData.FK_Products_Measurements">
+      <End Role="Measurements" EntitySet="Measurements" />
+      <End Role="Products" EntitySet="Products" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ProductGroups_Sections" Association="SAMSData.FK_ProductGroups_Sections">
+      <End Role="Sections" EntitySet="Sections" />
+      <End Role="ProductGroups" EntitySet="ProductGroups" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Products_ProductGroups" Association="SAMSData.FK_Products_ProductGroups">
+      <End Role="ProductGroups" EntitySet="ProductGroups" />
+      <End Role="Products" EntitySet="Products" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Products_Sections" Association="SAMSData.FK_Products_Sections">
+      <End Role="Sections" EntitySet="Sections" />
+      <End Role="Products" EntitySet="Products" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ProductTaxMappings_Products" Association="SAMSData.FK_ProductTaxMappings_Products">
+      <End Role="Products" EntitySet="Products" />
+      <End Role="ProductTaxMappings" EntitySet="ProductTaxMappings" />
+    </AssociationSet>
+    <AssociationSet Name="FK_PurchaseDetails_Products" Association="SAMSData.FK_PurchaseDetails_Products">
+      <End Role="Products" EntitySet="Products" />
+      <End Role="PurchaseDetails" EntitySet="PurchaseDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_PurchaseDetails_Products1" Association="SAMSData.FK_PurchaseDetails_Products1">
+      <End Role="Products" EntitySet="Products" />
+      <End Role="PurchaseDetails" EntitySet="PurchaseDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SaleDetails_Products" Association="SAMSData.FK_SaleDetails_Products">
+      <End Role="Products" EntitySet="Products" />
+      <End Role="SaleDetails" EntitySet="SaleDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ProductTaxMappings_Taxes" Association="SAMSData.FK_ProductTaxMappings_Taxes">
+      <End Role="Taxes" EntitySet="Taxes" />
+      <End Role="ProductTaxMappings" EntitySet="ProductTaxMappings" />
+    </AssociationSet>
+    <AssociationSet Name="FK_PurchaseDetails_Purchases" Association="SAMSData.FK_PurchaseDetails_Purchases">
+      <End Role="Purchases" EntitySet="Purchases" />
+      <End Role="PurchaseDetails" EntitySet="PurchaseDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SaleDetailTrackings_PurchaseDetails" Association="SAMSData.FK_SaleDetailTrackings_PurchaseDetails">
+      <End Role="PurchaseDetails" EntitySet="PurchaseDetails" />
+      <End Role="SaleDetailTrackings" EntitySet="SaleDetailTrackings" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Purchases_Sections" Association="SAMSData.FK_Purchases_Sections">
+      <End Role="Sections" EntitySet="Sections" />
+      <End Role="Purchases" EntitySet="Purchases" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SaleDetails_Sales" Association="SAMSData.FK_SaleDetails_Sales">
+      <End Role="Sales" EntitySet="Sales" />
+      <End Role="SaleDetails" EntitySet="SaleDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SaleDetailTrackings_SaleDetails" Association="SAMSData.FK_SaleDetailTrackings_SaleDetails">
+      <End Role="SaleDetails" EntitySet="SaleDetails" />
+      <End Role="SaleDetailTrackings" EntitySet="SaleDetailTrackings" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Sales_Sections" Association="SAMSData.FK_Sales_Sections">
+      <End Role="Sections" EntitySet="Sections" />
+      <End Role="Sales" EntitySet="Sales" />
+    </AssociationSet>
+  </EntityContainer>
+  <EntityType Name="Business">
+    <Key>
+      <PropertyRef Name="BusinessID" />
+    </Key>
+    <Property Name="BusinessID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="BusinessName" Type="String" Nullable="false" MaxLength="200" Unicode="false" FixedLength="false" />
+    <Property Name="Description" Type="String" MaxLength="500" Unicode="false" FixedLength="false" />
+    <Property Name="ManagerName" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="Address1" Type="String" MaxLength="200" Unicode="false" FixedLength="false" />
+    <Property Name="Address2" Type="String" MaxLength="200" Unicode="false" FixedLength="false" />
+    <Property Name="Place" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="District" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="State" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="Country" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="ParentID" Type="Int32" />
+    <Property Name="Phone1" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="Phone2" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="Email" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="PAN" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="TAN" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="TIN" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="STAX" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="CST" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="Other1" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="Other2" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="Status" Type="Boolean" />
+    <NavigationProperty Name="BusinessSections" Relationship="SAMSData.FK_BusinessSections_Businesses" FromRole="Businesses" ToRole="BusinessSections" />
+    <NavigationProperty Name="LedgerJournals" Relationship="SAMSData.FK_LedgerJournals_Businesses" FromRole="Businesses" ToRole="LedgerJournals" />
+    <NavigationProperty Name="Purchases" Relationship="SAMSData.FK_Purchases_Businesses" FromRole="Businesses" ToRole="Purchases" />
+    <NavigationProperty Name="Sales" Relationship="SAMSData.FK_Sales_Businesses" FromRole="Businesses" ToRole="Sales" />
+  </EntityType>
+  <EntityType Name="BusinessSection">
+    <Key>
+      <PropertyRef Name="BusinessSectionID" />
+    </Key>
+    <Property Name="BusinessSectionID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="BusinessID" Type="Int32" Nullable="false" />
+    <Property Name="SectionID" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Business" Relationship="SAMSData.FK_BusinessSections_Businesses" FromRole="BusinessSections" ToRole="Businesses" />
+    <NavigationProperty Name="Section" Relationship="SAMSData.FK_BusinessSections_Sections" FromRole="BusinessSections" ToRole="Sections" />
+  </EntityType>
+  <EntityType Name="LedgerGroup">
+    <Key>
+      <PropertyRef Name="LedgerGroupID" />
+    </Key>
+    <Property Name="LedgerGroupID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="GroupName" Type="String" Nullable="false" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="GroupType" Type="String" Nullable="false" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="Status" Type="Boolean" />
+    <NavigationProperty Name="Ledgers" Relationship="SAMSData.FK_Ledgers_LedgerGroups" FromRole="LedgerGroups" ToRole="Ledgers" />
+  </EntityType>
+  <EntityType Name="LedgerJournal">
+    <Key>
+      <PropertyRef Name="LedgerJournalID" />
+    </Key>
+    <Property Name="LedgerJournalID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="BusinessID" Type="Int32" Nullable="false" />
+    <Property Name="TransactionDate" Type="DateTime" Nullable="false" />
+    <Property Name="LedgerID" Type="Int32" Nullable="false" />
+    <Property Name="DrAmount" Type="Double" Nullable="false" />
+    <Property Name="CrAmount" Type="Double" Nullable="false" />
+    <Property Name="Narration" Type="String" MaxLength="250" Unicode="false" FixedLength="false" />
+    <Property Name="ChequeNo" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="EntryType" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="ReferenceID" Type="Int32" />
+    <NavigationProperty Name="Business" Relationship="SAMSData.FK_LedgerJournals_Businesses" FromRole="LedgerJournals" ToRole="Businesses" />
+    <NavigationProperty Name="Ledger" Relationship="SAMSData.FK_LedgerJournals_Ledgers" FromRole="LedgerJournals" ToRole="Ledgers" />
+  </EntityType>
+  <EntityType Name="Ledger">
+    <Key>
+      <PropertyRef Name="LedgerID" />
+    </Key>
+    <Property Name="LedgerID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="LedgerName" Type="String" Nullable="false" MaxLength="200" Unicode="false" FixedLength="false" />
+    <Property Name="LedgerGroupID" Type="Int32" Nullable="false" />
+    <Property Name="Track" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="FullName" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="Address" Type="String" MaxLength="250" Unicode="false" FixedLength="false" />
+    <Property Name="Place" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="State" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="Country" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="Pin" Type="String" MaxLength="20" Unicode="false" FixedLength="false" />
+    <Property Name="Phone1" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="Phone2" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="Email" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="PAN" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="TAN" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="TIN" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="STax" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="CST" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="Other1" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="Other2" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="OpenningBalance" Type="Double" />
+    <Property Name="OpenningBalanceType" Type="Int32" />
+    <Property Name="MasterBusinessID" Type="Int32" />
+    <NavigationProperty Name="LedgerGroup" Relationship="SAMSData.FK_Ledgers_LedgerGroups" FromRole="Ledgers" ToRole="LedgerGroups" />
+    <NavigationProperty Name="LedgerJournals" Relationship="SAMSData.FK_LedgerJournals_Ledgers" FromRole="Ledgers" ToRole="LedgerJournals" />
+    <NavigationProperty Name="Purchases" Relationship="SAMSData.FK_Purchases_Ledgers" FromRole="Ledgers" ToRole="Purchases" />
+    <NavigationProperty Name="Sales" Relationship="SAMSData.FK_Sales_Ledgers" FromRole="Ledgers" ToRole="Sales" />
+  </EntityType>
+  <EntityType Name="Measurement">
+    <Key>
+      <PropertyRef Name="MeasurementID" />
+    </Key>
+    <Property Name="MeasurementID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="MeasurementName" Type="String" Nullable="false" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="MeasurementValue" Type="Double" />
+    <Property Name="MeasurementMasterValue" Type="Double" />
+    <Property Name="Priority" Type="Int32" />
+    <NavigationProperty Name="Products" Relationship="SAMSData.FK_Products_Measurements" FromRole="Measurements" ToRole="Products" />
+  </EntityType>
+  <EntityType Name="ProductGroup">
+    <Key>
+      <PropertyRef Name="ProductGroupID" />
+    </Key>
+    <Property Name="ProductGroupID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="GroupName" Type="String" Nullable="false" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="Description" Type="String" MaxLength="200" Unicode="false" FixedLength="false" />
+    <Property Name="ParentID" Type="Int32" />
+    <Property Name="SectionID" Type="Int32" />
+    <NavigationProperty Name="Section" Relationship="SAMSData.FK_ProductGroups_Sections" FromRole="ProductGroups" ToRole="Sections" />
+    <NavigationProperty Name="Products" Relationship="SAMSData.FK_Products_ProductGroups" FromRole="ProductGroups" ToRole="Products" />
+  </EntityType>
+  <EntityType Name="Product">
+    <Key>
+      <PropertyRef Name="ProductID" />
+    </Key>
+    <Property Name="ProductID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ProductName" Type="String" Nullable="false" MaxLength="200" Unicode="false" FixedLength="false" />
+    <Property Name="Description" Type="String" MaxLength="500" Unicode="false" FixedLength="false" />
+    <Property Name="ProductGroupID" Type="Int32" />
+    <Property Name="SectionID" Type="Int32" />
+    <Property Name="MeasurementID" Type="Int32" />
+    <Property Name="Accessories" Type="String" MaxLength="1000" Unicode="false" FixedLength="false" />
+    <Property Name="ImagePath" Type="String" MaxLength="200" Unicode="false" FixedLength="false" />
+    <Property Name="Status" Type="Boolean" />
+    <Property Name="ProductCode" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <NavigationProperty Name="Measurement" Relationship="SAMSData.FK_Products_Measurements" FromRole="Products" ToRole="Measurements" />
+    <NavigationProperty Name="ProductGroup" Relationship="SAMSData.FK_Products_ProductGroups" FromRole="Products" ToRole="ProductGroups" />
+    <NavigationProperty Name="Section" Relationship="SAMSData.FK_Products_Sections" FromRole="Products" ToRole="Sections" />
+    <NavigationProperty Name="ProductTaxMappings" Relationship="SAMSData.FK_ProductTaxMappings_Products" FromRole="Products" ToRole="ProductTaxMappings" />
+    <NavigationProperty Name="PurchaseDetails" Relationship="SAMSData.FK_PurchaseDetails_Products" FromRole="Products" ToRole="PurchaseDetails" />
+    <NavigationProperty Name="PurchaseDetails1" Relationship="SAMSData.FK_PurchaseDetails_Products1" FromRole="Products" ToRole="PurchaseDetails" />
+    <NavigationProperty Name="SaleDetails" Relationship="SAMSData.FK_SaleDetails_Products" FromRole="Products" ToRole="SaleDetails" />
+  </EntityType>
+  <EntityType Name="ProductTaxMapping">
+    <Key>
+      <PropertyRef Name="ProductTaxMappingID" />
+    </Key>
+    <Property Name="ProductTaxMappingID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ProductID" Type="Int32" Nullable="false" />
+    <Property Name="TaxID" Type="Int32" Nullable="false" />
+    <Property Name="StartDate" Type="DateTime" />
+    <Property Name="EndDate" Type="DateTime" />
+    <Property Name="Status" Type="Boolean" />
+    <NavigationProperty Name="Product" Relationship="SAMSData.FK_ProductTaxMappings_Products" FromRole="ProductTaxMappings" ToRole="Products" />
+    <NavigationProperty Name="Tax" Relationship="SAMSData.FK_ProductTaxMappings_Taxes" FromRole="ProductTaxMappings" ToRole="Taxes" />
+  </EntityType>
+  <EntityType Name="PurchaseDetail">
+    <Key>
+      <PropertyRef Name="PurchaseDetailsID" />
+    </Key>
+    <Property Name="PurchaseDetailsID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="PurchaseID" Type="Int32" Nullable="false" />
+    <Property Name="ProductID" Type="Int32" Nullable="false" />
+    <Property Name="PurchasePrice" Type="Double" Nullable="false" />
+    <Property Name="Quantity" Type="Double" />
+    <Property Name="Size" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="SerialNumber" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="IDNumber" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="BatchNumber" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="MfgDate" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="ExpDate" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="Tax" Type="Double" />
+    <Property Name="TaxAmount" Type="Double" />
+    <Property Name="SalePrice" Type="Double" />
+    <Property Name="BarCode" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <NavigationProperty Name="Product" Relationship="SAMSData.FK_PurchaseDetails_Products" FromRole="PurchaseDetails" ToRole="Products" />
+    <NavigationProperty Name="Product1" Relationship="SAMSData.FK_PurchaseDetails_Products1" FromRole="PurchaseDetails" ToRole="Products" />
+    <NavigationProperty Name="Purchase" Relationship="SAMSData.FK_PurchaseDetails_Purchases" FromRole="PurchaseDetails" ToRole="Purchases" />
+    <NavigationProperty Name="SaleDetailTrackings" Relationship="SAMSData.FK_SaleDetailTrackings_PurchaseDetails" FromRole="PurchaseDetails" ToRole="SaleDetailTrackings" />
+  </EntityType>
+  <EntityType Name="Purchase">
+    <Key>
+      <PropertyRef Name="PurchaseID" />
+    </Key>
+    <Property Name="PurchaseID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="BusinessID" Type="Int32" Nullable="false" />
+    <Property Name="SectionID" Type="Int32" Nullable="false" />
+    <Property Name="TransactionDate" Type="DateTime" Nullable="false" />
+    <Property Name="InvoiceNumber" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="InvoiceDate" Type="DateTime" />
+    <Property Name="DCNumber" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="DCDate" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="DCAmount" Type="Double" />
+    <Property Name="InvoiceAmount" Type="Double" />
+    <Property Name="VendorID" Type="Int32" />
+    <Property Name="VendorName" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="Address" Type="String" MaxLength="250" Unicode="false" FixedLength="false" />
+    <Property Name="Place" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="FreightandHamali" Type="Double" />
+    <Property Name="TaxAmount" Type="Double" />
+    <Property Name="OtherCharges1" Type="Double" />
+    <Property Name="OtherCharges2" Type="Double" />
+    <Property Name="NetAmount" Type="Double" />
+    <Property Name="PurchaseCategory" Type="String" MaxLength="10" Unicode="false" FixedLength="false" />
+    <NavigationProperty Name="Business" Relationship="SAMSData.FK_Purchases_Businesses" FromRole="Purchases" ToRole="Businesses" />
+    <NavigationProperty Name="Ledger" Relationship="SAMSData.FK_Purchases_Ledgers" FromRole="Purchases" ToRole="Ledgers" />
+    <NavigationProperty Name="PurchaseDetails" Relationship="SAMSData.FK_PurchaseDetails_Purchases" FromRole="Purchases" ToRole="PurchaseDetails" />
+    <NavigationProperty Name="Section" Relationship="SAMSData.FK_Purchases_Sections" FromRole="Purchases" ToRole="Sections" />
+  </EntityType>
+  <EntityType Name="SaleDetail">
+    <Key>
+      <PropertyRef Name="SaleDetailsID" />
+    </Key>
+    <Property Name="SaleDetailsID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="SaleID" Type="Int32" Nullable="false" />
+    <Property Name="ProductID" Type="Int32" Nullable="false" />
+    <Property Name="SalePrice" Type="Double" Nullable="false" />
+    <Property Name="Quantity" Type="Double" Nullable="false" />
+    <Property Name="Discount" Type="Double" />
+    <Property Name="DiscountAmount" Type="Double" />
+    <Property Name="NetAmount" Type="Double" />
+    <Property Name="SerialNumber" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="IDNumber" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="BatchNumber" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="MfgDate" Type="String" MaxLength="20" Unicode="false" FixedLength="false" />
+    <Property Name="ExpDate" Type="String" MaxLength="50" Unicode="false" FixedLength="false" />
+    <NavigationProperty Name="Product" Relationship="SAMSData.FK_SaleDetails_Products" FromRole="SaleDetails" ToRole="Products" />
+    <NavigationProperty Name="Sale" Relationship="SAMSData.FK_SaleDetails_Sales" FromRole="SaleDetails" ToRole="Sales" />
+    <NavigationProperty Name="SaleDetailTrackings" Relationship="SAMSData.FK_SaleDetailTrackings_SaleDetails" FromRole="SaleDetails" ToRole="SaleDetailTrackings" />
+  </EntityType>
+  <EntityType Name="SaleDetailTracking">
+    <Key>
+      <PropertyRef Name="SaleDetailTrackingID" />
+    </Key>
+    <Property Name="SaleDetailTrackingID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="SaleDetailsID" Type="Int32" Nullable="false" />
+    <Property Name="PurchaseDetailsID" Type="Int32" Nullable="false" />
+    <Property Name="Quantity" Type="Double" Nullable="false" />
+    <NavigationProperty Name="PurchaseDetail" Relationship="SAMSData.FK_SaleDetailTrackings_PurchaseDetails" FromRole="SaleDetailTrackings" ToRole="PurchaseDetails" />
+    <NavigationProperty Name="SaleDetail" Relationship="SAMSData.FK_SaleDetailTrackings_SaleDetails" FromRole="SaleDetailTrackings" ToRole="SaleDetails" />
+  </EntityType>
+  <EntityType Name="Sale">
+    <Key>
+      <PropertyRef Name="SalesID" />
+    </Key>
+    <Property Name="SalesID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="BusinessID" Type="Int32" Nullable="false" />
+    <Property Name="SectionID" Type="Int32" Nullable="false" />
+    <Property Name="TransactionDate" Type="DateTime" Nullable="false" />
+    <Property Name="BillNumber" Type="Int32" Nullable="false" />
+    <Property Name="BillNumberPrefix" Type="String" MaxLength="20" Unicode="false" FixedLength="false" />
+    <Property Name="ManualBillNumber" Type="String" MaxLength="20" Unicode="false" FixedLength="false" />
+    <Property Name="CustomerID" Type="Int32" />
+    <Property Name="CustomerName" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="Address" Type="String" MaxLength="200" Unicode="false" FixedLength="false" />
+    <Property Name="Place" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="BillAmount" Type="Double" />
+    <Property Name="TaxAmount" Type="Double" />
+    <Property Name="Discount" Type="Double" />
+    <Property Name="DiscountAmount" Type="Double" />
+    <Property Name="FrieghtandHamali" Type="Double" />
+    <Property Name="OtherCharges1" Type="Double" />
+    <Property Name="OtherCharges2" Type="Double" />
+    <Property Name="NetAmount" Type="Double" />
+    <Property Name="SaleCategory" Type="String" MaxLength="10" Unicode="false" FixedLength="false" />
+    <NavigationProperty Name="Business" Relationship="SAMSData.FK_Sales_Businesses" FromRole="Sales" ToRole="Businesses" />
+    <NavigationProperty Name="Ledger" Relationship="SAMSData.FK_Sales_Ledgers" FromRole="Sales" ToRole="Ledgers" />
+    <NavigationProperty Name="SaleDetails" Relationship="SAMSData.FK_SaleDetails_Sales" FromRole="Sales" ToRole="SaleDetails" />
+    <NavigationProperty Name="Section" Relationship="SAMSData.FK_Sales_Sections" FromRole="Sales" ToRole="Sections" />
+  </EntityType>
+  <EntityType Name="SAMSUser">
+    <Key>
+      <PropertyRef Name="UserID" />
+    </Key>
+    <Property Name="UserID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserName" Type="String" Nullable="false" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="Password" Type="String" Nullable="false" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="Status" Type="Boolean" Nullable="false" />
+    <Property Name="UserLevel" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+  </EntityType>
+  <EntityType Name="Section">
+    <Key>
+      <PropertyRef Name="SectionID" />
+    </Key>
+    <Property Name="SectionID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="SectionName" Type="String" Nullable="false" MaxLength="50" Unicode="false" FixedLength="false" />
+    <Property Name="Description" Type="String" MaxLength="100" Unicode="false" FixedLength="false" />
+    <Property Name="Status" Type="Boolean" Nullable="false" />
+    <Property Name="Priority" Type="Int32" />
+    <NavigationProperty Name="BusinessSections" Relationship="SAMSData.FK_BusinessSections_Sections" FromRole="Sections" ToRole="BusinessSections" />
+    <NavigationProperty Name="ProductGroups" Relationship="SAMSData.FK_ProductGroups_Sections" FromRole="Sections" ToRole="ProductGroups" />
+    <NavigationProperty Name="Products" Relationship="SAMSData.FK_Products_Sections" FromRole="Sections" ToRole="Products" />
+    <NavigationProperty Name="Purchases" Relationship="SAMSData.FK_Purchases_Sections" FromRole="Sections" ToRole="Purchases" />
+    <NavigationProperty Name="Sales" Relationship="SAMSData.FK_Sales_Sections" FromRole="Sections" ToRole="Sales" />
+  </EntityType>
+  <EntityType Name="sysdiagram">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="String" Nullable="false" MaxLength="128" Unicode="true" FixedLength="false" />
+    <Property Name="principal_id" Type="Int32" Nullable="false" />
+    <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="version" Type="Int32" />
+    <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
+  </EntityType>
+  <EntityType Name="Tax">
+    <Key>
+      <PropertyRef Name="TaxID" />
+    </Key>
+    <Property Name="TaxID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Tax1" Type="Double" />
+    <Property Name="Priority" Type="Int32" />
+    <Property Name="Status" Type="Boolean" />
+    <NavigationProperty Name="ProductTaxMappings" Relationship="SAMSData.FK_ProductTaxMappings_Taxes" FromRole="Taxes" ToRole="ProductTaxMappings" />
+  </EntityType>
+  <Association Name="FK_BusinessSections_Businesses">
+    <End Role="Businesses" Type="SAMSData.Business" Multiplicity="1" />
+    <End Role="BusinessSections" Type="SAMSData.BusinessSection" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Businesses">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="BusinessSections">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_LedgerJournals_Businesses">
+    <End Role="Businesses" Type="SAMSData.Business" Multiplicity="1" />
+    <End Role="LedgerJournals" Type="SAMSData.LedgerJournal" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Businesses">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="LedgerJournals">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Purchases_Businesses">
+    <End Role="Businesses" Type="SAMSData.Business" Multiplicity="1" />
+    <End Role="Purchases" Type="SAMSData.Purchase" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Businesses">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="Purchases">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Sales_Businesses">
+    <End Role="Businesses" Type="SAMSData.Business" Multiplicity="1" />
+    <End Role="Sales" Type="SAMSData.Sale" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Businesses">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="Sales">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_BusinessSections_Sections">
+    <End Role="Sections" Type="SAMSData.Section" Multiplicity="1" />
+    <End Role="BusinessSections" Type="SAMSData.BusinessSection" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Sections">
+        <PropertyRef Name="SectionID" />
+      </Principal>
+      <Dependent Role="BusinessSections">
+        <PropertyRef Name="SectionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Ledgers_LedgerGroups">
+    <End Role="LedgerGroups" Type="SAMSData.LedgerGroup" Multiplicity="1" />
+    <End Role="Ledgers" Type="SAMSData.Ledger" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="LedgerGroups">
+        <PropertyRef Name="LedgerGroupID" />
+      </Principal>
+      <Dependent Role="Ledgers">
+        <PropertyRef Name="LedgerGroupID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_LedgerJournals_Ledgers">
+    <End Role="Ledgers" Type="SAMSData.Ledger" Multiplicity="1" />
+    <End Role="LedgerJournals" Type="SAMSData.LedgerJournal" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ledgers">
+        <PropertyRef Name="LedgerID" />
+      </Principal>
+      <Dependent Role="LedgerJournals">
+        <PropertyRef Name="LedgerID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Purchases_Ledgers">
+    <End Role="Ledgers" Type="SAMSData.Ledger" Multiplicity="0..1" />
+    <End Role="Purchases" Type="SAMSData.Purchase" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ledgers">
+        <PropertyRef Name="LedgerID" />
+      </Principal>
+      <Dependent Role="Purchases">
+        <PropertyRef Name="VendorID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Sales_Ledgers">
+    <End Role="Ledgers" Type="SAMSData.Ledger" Multiplicity="0..1" />
+    <End Role="Sales" Type="SAMSData.Sale" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ledgers">
+        <PropertyRef Name="LedgerID" />
+      </Principal>
+      <Dependent Role="Sales">
+        <PropertyRef Name="CustomerID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Products_Measurements">
+    <End Role="Measurements" Type="SAMSData.Measurement" Multiplicity="0..1" />
+    <End Role="Products" Type="SAMSData.Product" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Measurements">
+        <PropertyRef Name="MeasurementID" />
+      </Principal>
+      <Dependent Role="Products">
+        <PropertyRef Name="MeasurementID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ProductGroups_Sections">
+    <End Role="Sections" Type="SAMSData.Section" Multiplicity="0..1" />
+    <End Role="ProductGroups" Type="SAMSData.ProductGroup" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Sections">
+        <PropertyRef Name="SectionID" />
+      </Principal>
+      <Dependent Role="ProductGroups">
+        <PropertyRef Name="SectionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Products_ProductGroups">
+    <End Role="ProductGroups" Type="SAMSData.ProductGroup" Multiplicity="0..1" />
+    <End Role="Products" Type="SAMSData.Product" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ProductGroups">
+        <PropertyRef Name="ProductGroupID" />
+      </Principal>
+      <Dependent Role="Products">
+        <PropertyRef Name="ProductGroupID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Products_Sections">
+    <End Role="Sections" Type="SAMSData.Section" Multiplicity="0..1" />
+    <End Role="Products" Type="SAMSData.Product" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Sections">
+        <PropertyRef Name="SectionID" />
+      </Principal>
+      <Dependent Role="Products">
+        <PropertyRef Name="SectionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ProductTaxMappings_Products">
+    <End Role="Products" Type="SAMSData.Product" Multiplicity="1" />
+    <End Role="ProductTaxMappings" Type="SAMSData.ProductTaxMapping" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Products">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="ProductTaxMappings">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_PurchaseDetails_Products">
+    <End Role="Products" Type="SAMSData.Product" Multiplicity="1" />
+    <End Role="PurchaseDetails" Type="SAMSData.PurchaseDetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Products">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="PurchaseDetails">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_PurchaseDetails_Products1">
+    <End Role="Products" Type="SAMSData.Product" Multiplicity="1" />
+    <End Role="PurchaseDetails" Type="SAMSData.PurchaseDetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Products">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="PurchaseDetails">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SaleDetails_Products">
+    <End Role="Products" Type="SAMSData.Product" Multiplicity="1" />
+    <End Role="SaleDetails" Type="SAMSData.SaleDetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Products">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="SaleDetails">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ProductTaxMappings_Taxes">
+    <End Role="Taxes" Type="SAMSData.Tax" Multiplicity="1" />
+    <End Role="ProductTaxMappings" Type="SAMSData.ProductTaxMapping" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Taxes">
+        <PropertyRef Name="TaxID" />
+      </Principal>
+      <Dependent Role="ProductTaxMappings">
+        <PropertyRef Name="TaxID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_PurchaseDetails_Purchases">
+    <End Role="Purchases" Type="SAMSData.Purchase" Multiplicity="1" />
+    <End Role="PurchaseDetails" Type="SAMSData.PurchaseDetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Purchases">
+        <PropertyRef Name="PurchaseID" />
+      </Principal>
+      <Dependent Role="PurchaseDetails">
+        <PropertyRef Name="PurchaseID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SaleDetailTrackings_PurchaseDetails">
+    <End Role="PurchaseDetails" Type="SAMSData.PurchaseDetail" Multiplicity="1" />
+    <End Role="SaleDetailTrackings" Type="SAMSData.SaleDetailTracking" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PurchaseDetails">
+        <PropertyRef Name="PurchaseDetailsID" />
+      </Principal>
+      <Dependent Role="SaleDetailTrackings">
+        <PropertyRef Name="PurchaseDetailsID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Purchases_Sections">
+    <End Role="Sections" Type="SAMSData.Section" Multiplicity="1" />
+    <End Role="Purchases" Type="SAMSData.Purchase" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Sections">
+        <PropertyRef Name="SectionID" />
+      </Principal>
+      <Dependent Role="Purchases">
+        <PropertyRef Name="SectionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SaleDetails_Sales">
+    <End Role="Sales" Type="SAMSData.Sale" Multiplicity="1" />
+    <End Role="SaleDetails" Type="SAMSData.SaleDetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Sales">
+        <PropertyRef Name="SalesID" />
+      </Principal>
+      <Dependent Role="SaleDetails">
+        <PropertyRef Name="SaleID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SaleDetailTrackings_SaleDetails">
+    <End Role="SaleDetails" Type="SAMSData.SaleDetail" Multiplicity="1" />
+    <End Role="SaleDetailTrackings" Type="SAMSData.SaleDetailTracking" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SaleDetails">
+        <PropertyRef Name="SaleDetailsID" />
+      </Principal>
+      <Dependent Role="SaleDetailTrackings">
+        <PropertyRef Name="SaleDetailsID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Sales_Sections">
+    <End Role="Sections" Type="SAMSData.Section" Multiplicity="1" />
+    <End Role="Sales" Type="SAMSData.Sale" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Sections">
+        <PropertyRef Name="SectionID" />
+      </Principal>
+      <Dependent Role="Sales">
+        <PropertyRef Name="SectionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+</Schema>

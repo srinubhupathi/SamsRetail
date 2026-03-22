@@ -1,0 +1,1123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="SAMSModel" Alias="Self" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+  <EntityContainer Name="SAMSEntities">
+    <EntitySet Name="Businesses" EntityType="SAMSModel.Business" />
+    <EntitySet Name="BusinessSections" EntityType="SAMSModel.BusinessSection" />
+    <EntitySet Name="LedgerGroups" EntityType="SAMSModel.LedgerGroup" />
+    <EntitySet Name="LedgerJournals" EntityType="SAMSModel.LedgerJournal" />
+    <EntitySet Name="Ledgers" EntityType="SAMSModel.Ledger" />
+    <EntitySet Name="Measurements" EntityType="SAMSModel.Measurement" />
+    <EntitySet Name="ProductGroups" EntityType="SAMSModel.ProductGroup" />
+    <EntitySet Name="Products" EntityType="SAMSModel.Product" />
+    <EntitySet Name="ProductTaxMappings" EntityType="SAMSModel.ProductTaxMapping" />
+    <EntitySet Name="PurchaseDetails" EntityType="SAMSModel.PurchaseDetail" />
+    <EntitySet Name="Purchases" EntityType="SAMSModel.Purchase" />
+    <EntitySet Name="SaleDetails" EntityType="SAMSModel.SaleDetail" />
+    <EntitySet Name="SaleDetailTrackings" EntityType="SAMSModel.SaleDetailTracking" />
+    <EntitySet Name="Sales" EntityType="SAMSModel.Sale" />
+    <EntitySet Name="SAMSUsers" EntityType="SAMSModel.SAMSUser" />
+    <EntitySet Name="Sections" EntityType="SAMSModel.Section" />
+    <EntitySet Name="Taxes" EntityType="SAMSModel.Tax" />
+    <AssociationSet Name="FK_BusinessSections_Businesses" Association="SAMSModel.FK_BusinessSections_Businesses">
+      <End Role="Business" EntitySet="Businesses" />
+      <End Role="BusinessSection" EntitySet="BusinessSections" />
+    </AssociationSet>
+    <AssociationSet Name="FK_LedgerJournals_Businesses" Association="SAMSModel.FK_LedgerJournals_Businesses">
+      <End Role="Business" EntitySet="Businesses" />
+      <End Role="LedgerJournal" EntitySet="LedgerJournals" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Purchases_Businesses" Association="SAMSModel.FK_Purchases_Businesses">
+      <End Role="Business" EntitySet="Businesses" />
+      <End Role="Purchase" EntitySet="Purchases" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Sales_Businesses" Association="SAMSModel.FK_Sales_Businesses">
+      <End Role="Business" EntitySet="Businesses" />
+      <End Role="Sale" EntitySet="Sales" />
+    </AssociationSet>
+    <AssociationSet Name="FK_BusinessSections_Sections" Association="SAMSModel.FK_BusinessSections_Sections">
+      <End Role="Section" EntitySet="Sections" />
+      <End Role="BusinessSection" EntitySet="BusinessSections" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Ledgers_LedgerGroups" Association="SAMSModel.FK_Ledgers_LedgerGroups">
+      <End Role="LedgerGroup" EntitySet="LedgerGroups" />
+      <End Role="Ledger" EntitySet="Ledgers" />
+    </AssociationSet>
+    <AssociationSet Name="FK_LedgerJournals_Ledgers" Association="SAMSModel.FK_LedgerJournals_Ledgers">
+      <End Role="Ledger" EntitySet="Ledgers" />
+      <End Role="LedgerJournal" EntitySet="LedgerJournals" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Purchases_Ledgers" Association="SAMSModel.FK_Purchases_Ledgers">
+      <End Role="Ledger" EntitySet="Ledgers" />
+      <End Role="Purchase" EntitySet="Purchases" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Sales_Ledgers" Association="SAMSModel.FK_Sales_Ledgers">
+      <End Role="Ledger" EntitySet="Ledgers" />
+      <End Role="Sale" EntitySet="Sales" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Products_Measurements" Association="SAMSModel.FK_Products_Measurements">
+      <End Role="Measurement" EntitySet="Measurements" />
+      <End Role="Product" EntitySet="Products" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ProductGroups_Sections" Association="SAMSModel.FK_ProductGroups_Sections">
+      <End Role="Section" EntitySet="Sections" />
+      <End Role="ProductGroup" EntitySet="ProductGroups" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Products_ProductGroups" Association="SAMSModel.FK_Products_ProductGroups">
+      <End Role="ProductGroup" EntitySet="ProductGroups" />
+      <End Role="Product" EntitySet="Products" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Products_Sections" Association="SAMSModel.FK_Products_Sections">
+      <End Role="Section" EntitySet="Sections" />
+      <End Role="Product" EntitySet="Products" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ProductTaxMappings_Products" Association="SAMSModel.FK_ProductTaxMappings_Products">
+      <End Role="Product" EntitySet="Products" />
+      <End Role="ProductTaxMapping" EntitySet="ProductTaxMappings" />
+    </AssociationSet>
+    <AssociationSet Name="FK_PurchaseDetails_Products" Association="SAMSModel.FK_PurchaseDetails_Products">
+      <End Role="Product" EntitySet="Products" />
+      <End Role="PurchaseDetail" EntitySet="PurchaseDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_PurchaseDetails_Products1" Association="SAMSModel.FK_PurchaseDetails_Products1">
+      <End Role="Product" EntitySet="Products" />
+      <End Role="PurchaseDetail" EntitySet="PurchaseDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SaleDetails_Products" Association="SAMSModel.FK_SaleDetails_Products">
+      <End Role="Product" EntitySet="Products" />
+      <End Role="SaleDetail" EntitySet="SaleDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ProductTaxMappings_Taxes" Association="SAMSModel.FK_ProductTaxMappings_Taxes">
+      <End Role="Tax" EntitySet="Taxes" />
+      <End Role="ProductTaxMapping" EntitySet="ProductTaxMappings" />
+    </AssociationSet>
+    <AssociationSet Name="FK_PurchaseDetails_Purchases" Association="SAMSModel.FK_PurchaseDetails_Purchases">
+      <End Role="Purchase" EntitySet="Purchases" />
+      <End Role="PurchaseDetail" EntitySet="PurchaseDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SaleDetailTrackings_PurchaseDetails" Association="SAMSModel.FK_SaleDetailTrackings_PurchaseDetails">
+      <End Role="PurchaseDetail" EntitySet="PurchaseDetails" />
+      <End Role="SaleDetailTracking" EntitySet="SaleDetailTrackings" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Purchases_Sections" Association="SAMSModel.FK_Purchases_Sections">
+      <End Role="Section" EntitySet="Sections" />
+      <End Role="Purchase" EntitySet="Purchases" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SaleDetails_Sales" Association="SAMSModel.FK_SaleDetails_Sales">
+      <End Role="Sale" EntitySet="Sales" />
+      <End Role="SaleDetail" EntitySet="SaleDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_SaleDetailTrackings_SaleDetails" Association="SAMSModel.FK_SaleDetailTrackings_SaleDetails">
+      <End Role="SaleDetail" EntitySet="SaleDetails" />
+      <End Role="SaleDetailTracking" EntitySet="SaleDetailTrackings" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Sales_Sections" Association="SAMSModel.FK_Sales_Sections">
+      <End Role="Section" EntitySet="Sections" />
+      <End Role="Sale" EntitySet="Sales" />
+    </AssociationSet>
+    <EntitySet Name="Vouchers" EntityType="SAMSModel.Voucher" />
+    <AssociationSet Name="FK_Vouchers_Ledgers" Association="SAMSModel.FK_Vouchers_Ledgers">
+      <End Role="Ledger" EntitySet="Ledgers" />
+      <End Role="Voucher" EntitySet="Vouchers" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Vouchers_Ledgers1" Association="SAMSModel.FK_Vouchers_Ledgers1">
+      <End Role="Ledger" EntitySet="Ledgers" />
+      <End Role="Voucher" EntitySet="Vouchers" />
+    </AssociationSet>
+    <EntitySet Name="SAMSConfigurations" EntityType="SAMSModel.SAMSConfiguration" />
+    <EntitySet Name="TempDataValues" EntityType="SAMSModel.TempDataValue" />
+    <EntitySet Name="OBStockItems" EntityType="SAMSModel.OBStockItem" />
+    <AssociationSet Name="FK_OBStockItems_Businesses" Association="SAMSModel.FK_OBStockItems_Businesses">
+      <End Role="Business" EntitySet="Businesses" />
+      <End Role="OBStockItem" EntitySet="OBStockItems" />
+    </AssociationSet>
+    <AssociationSet Name="FK_OBStockItems_Products" Association="SAMSModel.FK_OBStockItems_Products">
+      <End Role="Product" EntitySet="Products" />
+      <End Role="OBStockItem" EntitySet="OBStockItems" />
+    </AssociationSet>
+    <EntitySet Name="ServiceStatusCodes" EntityType="SAMSModel.ServiceStatusCode" />
+    <EntitySet Name="ReturnSaleDetails" EntityType="SAMSModel.ReturnSaleDetail" />
+    <EntitySet Name="ReturnSales" EntityType="SAMSModel.ReturnSale" />
+    <EntitySet Name="JobCardDetails" EntityType="SAMSModel.JobCardDetail" />
+    <EntitySet Name="JobCards" EntityType="SAMSModel.JobCard" />
+    <AssociationSet Name="FK_JobCards_Businesses" Association="SAMSModel.FK_JobCards_Businesses">
+      <End Role="Business" EntitySet="Businesses" />
+      <End Role="JobCard" EntitySet="JobCards" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ReturnSales_Businesses" Association="SAMSModel.FK_ReturnSales_Businesses">
+      <End Role="Business" EntitySet="Businesses" />
+      <End Role="ReturnSale" EntitySet="ReturnSales" />
+    </AssociationSet>
+    <AssociationSet Name="FK_JobCardDetails_JobCards" Association="SAMSModel.FK_JobCardDetails_JobCards">
+      <End Role="JobCard" EntitySet="JobCards" />
+      <End Role="JobCardDetail" EntitySet="JobCardDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_REturnSales_Ledgers" Association="SAMSModel.FK_REturnSales_Ledgers">
+      <End Role="Ledger" EntitySet="Ledgers" />
+      <End Role="ReturnSale" EntitySet="ReturnSales" />
+    </AssociationSet>
+    <AssociationSet Name="FK_REturnSaleDetails_Products" Association="SAMSModel.FK_REturnSaleDetails_Products">
+      <End Role="Product" EntitySet="Products" />
+      <End Role="ReturnSaleDetail" EntitySet="ReturnSaleDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ReturnSaleDetails_Sales" Association="SAMSModel.FK_ReturnSaleDetails_Sales">
+      <End Role="ReturnSale" EntitySet="ReturnSales" />
+      <End Role="ReturnSaleDetail" EntitySet="ReturnSaleDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK_REturnSales_Sections" Association="SAMSModel.FK_REturnSales_Sections">
+      <End Role="Section" EntitySet="Sections" />
+      <End Role="ReturnSale" EntitySet="ReturnSales" />
+    </AssociationSet>
+  </EntityContainer>
+  <EntityType Name="Business">
+    <Key>
+      <PropertyRef Name="BusinessID" />
+    </Key>
+    <Property Type="Int32" Name="BusinessID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="String" Name="BusinessName" Nullable="false" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Description" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="ManagerName" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Address1" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Address2" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Place" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="District" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="State" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Country" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="Int32" Name="ParentID" />
+    <Property Type="String" Name="Phone1" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Phone2" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Email" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="PAN" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="TAN" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="TIN" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="STAX" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="CST" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Other1" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Other2" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="Boolean" Name="Status" />
+    <NavigationProperty Name="BusinessSections" Relationship="SAMSModel.FK_BusinessSections_Businesses" FromRole="Business" ToRole="BusinessSection" />
+    <NavigationProperty Name="LedgerJournals" Relationship="SAMSModel.FK_LedgerJournals_Businesses" FromRole="Business" ToRole="LedgerJournal" />
+    <NavigationProperty Name="Purchases" Relationship="SAMSModel.FK_Purchases_Businesses" FromRole="Business" ToRole="Purchase" />
+    <NavigationProperty Name="Sales" Relationship="SAMSModel.FK_Sales_Businesses" FromRole="Business" ToRole="Sale" />
+    <NavigationProperty Name="OBStockItems" Relationship="SAMSModel.FK_OBStockItems_Businesses" FromRole="Business" ToRole="OBStockItem" />
+    <NavigationProperty Name="JobCards" Relationship="SAMSModel.FK_JobCards_Businesses" FromRole="Business" ToRole="JobCard" />
+    <NavigationProperty Name="ReturnSales" Relationship="SAMSModel.FK_ReturnSales_Businesses" FromRole="Business" ToRole="ReturnSale" />
+  </EntityType>
+  <EntityType Name="BusinessSection">
+    <Key>
+      <PropertyRef Name="BusinessSectionID" />
+    </Key>
+    <Property Type="Int32" Name="BusinessSectionID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="Int32" Name="BusinessID" Nullable="false" />
+    <Property Type="Int32" Name="SectionID" Nullable="false" />
+    <NavigationProperty Name="Business" Relationship="SAMSModel.FK_BusinessSections_Businesses" FromRole="BusinessSection" ToRole="Business" />
+    <NavigationProperty Name="Section" Relationship="SAMSModel.FK_BusinessSections_Sections" FromRole="BusinessSection" ToRole="Section" />
+  </EntityType>
+  <EntityType Name="LedgerGroup">
+    <Key>
+      <PropertyRef Name="LedgerGroupID" />
+    </Key>
+    <Property Type="Int32" Name="LedgerGroupID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="String" Name="GroupName" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="GroupType" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="Boolean" Name="Status" />
+    <NavigationProperty Name="Ledgers" Relationship="SAMSModel.FK_Ledgers_LedgerGroups" FromRole="LedgerGroup" ToRole="Ledger" />
+  </EntityType>
+  <EntityType Name="LedgerJournal">
+    <Key>
+      <PropertyRef Name="LedgerJournalID" />
+    </Key>
+    <Property Type="Int32" Name="LedgerJournalID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="Int32" Name="BusinessID" Nullable="false" />
+    <Property Type="DateTime" Name="TransactionDate" Nullable="false" Precision="0" />
+    <Property Type="Int32" Name="LedgerID" Nullable="false" />
+    <Property Type="Double" Name="DrAmount" Nullable="false" />
+    <Property Type="Double" Name="CrAmount" Nullable="false" />
+    <Property Type="String" Name="Narration" MaxLength="250" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="ChequeNo" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="EntryType" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="Int32" Name="ReferenceID" />
+    <NavigationProperty Name="Business" Relationship="SAMSModel.FK_LedgerJournals_Businesses" FromRole="LedgerJournal" ToRole="Business" />
+    <NavigationProperty Name="Ledger" Relationship="SAMSModel.FK_LedgerJournals_Ledgers" FromRole="LedgerJournal" ToRole="Ledger" />
+  </EntityType>
+  <EntityType Name="Ledger">
+    <Key>
+      <PropertyRef Name="LedgerID" />
+    </Key>
+    <Property Type="Int32" Name="LedgerID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="String" Name="LedgerName" Nullable="false" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="Int32" Name="LedgerGroupID" Nullable="false" />
+    <Property Type="String" Name="Track" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="FullName" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Address" MaxLength="250" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Place" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="State" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Country" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Pin" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Phone1" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Phone2" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Email" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="PAN" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="TAN" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="TIN" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="STax" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="CST" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Other1" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Other2" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="Double" Name="OpenningBalance" />
+    <Property Type="Int32" Name="OpenningBalanceType" />
+    <Property Type="Int32" Name="MasterBusinessID" />
+    <NavigationProperty Name="LedgerGroup" Relationship="SAMSModel.FK_Ledgers_LedgerGroups" FromRole="Ledger" ToRole="LedgerGroup" />
+    <NavigationProperty Name="LedgerJournals" Relationship="SAMSModel.FK_LedgerJournals_Ledgers" FromRole="Ledger" ToRole="LedgerJournal" />
+    <NavigationProperty Name="Purchases" Relationship="SAMSModel.FK_Purchases_Ledgers" FromRole="Ledger" ToRole="Purchase" />
+    <NavigationProperty Name="Sales" Relationship="SAMSModel.FK_Sales_Ledgers" FromRole="Ledger" ToRole="Sale" />
+    <Property Type="Boolean" Name="Status" />
+    <Property Type="DateTime" Name="CreatedDate" Precision="0" />
+    <Property Type="DateTime" Name="ModifiedDate" Precision="0" />
+    <NavigationProperty Name="Vouchers" Relationship="SAMSModel.FK_Vouchers_Ledgers" FromRole="Ledger" ToRole="Voucher" />
+    <NavigationProperty Name="Vouchers1" Relationship="SAMSModel.FK_Vouchers_Ledgers1" FromRole="Ledger" ToRole="Voucher" />
+    <Property Type="String" Name="GSTIN" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Adhar" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="ReturnSales" Relationship="SAMSModel.FK_REturnSales_Ledgers" FromRole="Ledger" ToRole="ReturnSale" />
+  </EntityType>
+  <EntityType Name="Measurement">
+    <Key>
+      <PropertyRef Name="MeasurementID" />
+    </Key>
+    <Property Type="Int32" Name="MeasurementID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="String" Name="MeasurementName" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="Double" Name="MeasurementValue" />
+    <Property Type="Double" Name="MeasurementMasterValue" />
+    <Property Type="Int32" Name="Priority" />
+    <NavigationProperty Name="Products" Relationship="SAMSModel.FK_Products_Measurements" FromRole="Measurement" ToRole="Product" />
+  </EntityType>
+  <EntityType Name="ProductGroup">
+    <Key>
+      <PropertyRef Name="ProductGroupID" />
+    </Key>
+    <Property Type="Int32" Name="ProductGroupID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="String" Name="GroupName" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Description" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="Int32" Name="ParentID" />
+    <Property Type="Int32" Name="SectionID" />
+    <NavigationProperty Name="Section" Relationship="SAMSModel.FK_ProductGroups_Sections" FromRole="ProductGroup" ToRole="Section" />
+    <NavigationProperty Name="Products" Relationship="SAMSModel.FK_Products_ProductGroups" FromRole="ProductGroup" ToRole="Product" />
+  </EntityType>
+  <EntityType Name="Product">
+    <Key>
+      <PropertyRef Name="ProductID" />
+    </Key>
+    <Property Type="Int32" Name="ProductID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="String" Name="ProductName" Nullable="false" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Description" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Type="Int32" Name="ProductGroupID" />
+    <Property Type="Int32" Name="SectionID" />
+    <Property Type="Int32" Name="MeasurementID" />
+    <Property Type="String" Name="Accessories" MaxLength="1000" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="ImagePath" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="Boolean" Name="Status" />
+    <Property Type="String" Name="ProductCode" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Measurement" Relationship="SAMSModel.FK_Products_Measurements" FromRole="Product" ToRole="Measurement" />
+    <NavigationProperty Name="ProductGroup" Relationship="SAMSModel.FK_Products_ProductGroups" FromRole="Product" ToRole="ProductGroup" />
+    <NavigationProperty Name="Section" Relationship="SAMSModel.FK_Products_Sections" FromRole="Product" ToRole="Section" />
+    <NavigationProperty Name="ProductTaxMappings" Relationship="SAMSModel.FK_ProductTaxMappings_Products" FromRole="Product" ToRole="ProductTaxMapping" />
+    <NavigationProperty Name="PurchaseDetails" Relationship="SAMSModel.FK_PurchaseDetails_Products" FromRole="Product" ToRole="PurchaseDetail" />
+    <NavigationProperty Name="PurchaseDetails1" Relationship="SAMSModel.FK_PurchaseDetails_Products1" FromRole="Product" ToRole="PurchaseDetail" />
+    <NavigationProperty Name="SaleDetails" Relationship="SAMSModel.FK_SaleDetails_Products" FromRole="Product" ToRole="SaleDetail" />
+    <NavigationProperty Name="OBStockItems" Relationship="SAMSModel.FK_OBStockItems_Products" FromRole="Product" ToRole="OBStockItem" />
+    <Property Type="Double" Name="ProductTax" />
+    <Property Type="String" Name="HSN" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="Double" Name="IGST" />
+    <Property Type="Double" Name="CGST" />
+    <Property Type="Double" Name="SGST" />
+    <Property Type="Double" Name="Percentage" />
+    <Property Type="String" Name="OtherData1" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="Double" Name="OtherValue1" />
+    <NavigationProperty Name="ReturnSaleDetails" Relationship="SAMSModel.FK_REturnSaleDetails_Products" FromRole="Product" ToRole="ReturnSaleDetail" />
+  </EntityType>
+  <EntityType Name="ProductTaxMapping">
+    <Key>
+      <PropertyRef Name="ProductTaxMappingID" />
+    </Key>
+    <Property Type="Int32" Name="ProductTaxMappingID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="Int32" Name="ProductID" Nullable="false" />
+    <Property Type="Int32" Name="TaxID" Nullable="false" />
+    <Property Type="DateTime" Name="StartDate" Precision="0" />
+    <Property Type="DateTime" Name="EndDate" Precision="0" />
+    <Property Type="Boolean" Name="Status" />
+    <NavigationProperty Name="Product" Relationship="SAMSModel.FK_ProductTaxMappings_Products" FromRole="ProductTaxMapping" ToRole="Product" />
+    <NavigationProperty Name="Tax" Relationship="SAMSModel.FK_ProductTaxMappings_Taxes" FromRole="ProductTaxMapping" ToRole="Tax" />
+  </EntityType>
+  <EntityType Name="PurchaseDetail">
+    <Key>
+      <PropertyRef Name="PurchaseDetailsID" />
+    </Key>
+    <Property Type="Int32" Name="PurchaseDetailsID" Nullable="false" />
+    <Property Type="Int32" Name="PurchaseID" Nullable="false" />
+    <Property Type="Int32" Name="ProductID" Nullable="false" />
+    <Property Type="Double" Name="PurchasePrice" Nullable="false" />
+    <Property Type="Double" Name="Quantity" />
+    <Property Type="String" Name="Size" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="SerialNumber" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="IDNumber" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="BatchNumber" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="MfgDate" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="ExpDate" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="Double" Name="Tax" />
+    <Property Type="Double" Name="TaxAmount" />
+    <Property Type="Double" Name="SalePrice" />
+    <Property Type="String" Name="BarCode" MaxLength="100" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Product" Relationship="SAMSModel.FK_PurchaseDetails_Products" FromRole="PurchaseDetail" ToRole="Product" />
+    <NavigationProperty Name="Product1" Relationship="SAMSModel.FK_PurchaseDetails_Products1" FromRole="PurchaseDetail" ToRole="Product" />
+    <NavigationProperty Name="Purchase" Relationship="SAMSModel.FK_PurchaseDetails_Purchases" FromRole="PurchaseDetail" ToRole="Purchase" />
+    <NavigationProperty Name="SaleDetailTrackings" Relationship="SAMSModel.FK_SaleDetailTrackings_PurchaseDetails" FromRole="PurchaseDetail" ToRole="SaleDetailTracking" />
+    <Property Type="Double" Name="MRP" />
+    <Property Type="Double" Name="IGST" />
+    <Property Type="Double" Name="CGST" />
+    <Property Type="Double" Name="SGST" />
+    <Property Type="Double" Name="IGSTValue" />
+    <Property Type="Double" Name="CGSTValue" />
+    <Property Type="Double" Name="SGSTValue" />
+    <Property Type="Double" Name="CESS" />
+    <Property Type="Double" Name="CESSValue" />
+    <Property Type="Double" Name="Amount" />
+  </EntityType>
+  <EntityType Name="Purchase">
+    <Key>
+      <PropertyRef Name="PurchaseID" />
+    </Key>
+    <Property Type="Int32" Name="PurchaseID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="Int32" Name="BusinessID" Nullable="false" />
+    <Property Type="Int32" Name="SectionID" Nullable="false" />
+    <Property Type="DateTime" Name="TransactionDate" Nullable="false" Precision="0" />
+    <Property Type="String" Name="InvoiceNumber" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="InvoiceDate" Precision="0" />
+    <Property Type="String" Name="DCNumber" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="DCDate" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="Double" Name="DCAmount" />
+    <Property Type="Double" Name="InvoiceAmount" />
+    <Property Type="Int32" Name="VendorID" />
+    <Property Type="String" Name="VendorName" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Address" MaxLength="250" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Place" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="Double" Name="FreightandHamali" />
+    <Property Type="Double" Name="TaxAmount" />
+    <Property Type="Double" Name="OtherCharges1" />
+    <Property Type="Double" Name="OtherCharges2" />
+    <Property Type="Double" Name="NetAmount" />
+    <Property Type="String" Name="PurchaseCategory" MaxLength="10" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Business" Relationship="SAMSModel.FK_Purchases_Businesses" FromRole="Purchase" ToRole="Business" />
+    <NavigationProperty Name="Ledger" Relationship="SAMSModel.FK_Purchases_Ledgers" FromRole="Purchase" ToRole="Ledger" />
+    <NavigationProperty Name="PurchaseDetails" Relationship="SAMSModel.FK_PurchaseDetails_Purchases" FromRole="Purchase" ToRole="PurchaseDetail" />
+    <NavigationProperty Name="Section" Relationship="SAMSModel.FK_Purchases_Sections" FromRole="Purchase" ToRole="Section" />
+    <Property Type="Double" Name="IGSTValue" />
+    <Property Type="Double" Name="CGSTValue" />
+    <Property Type="Double" Name="SGSTValue" />
+    <Property Type="Double" Name="CESSValue" />
+  </EntityType>
+  <EntityType Name="SaleDetail">
+    <Key>
+      <PropertyRef Name="SaleDetailsID" />
+    </Key>
+    <Property Type="Int32" Name="SaleDetailsID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="Int32" Name="SaleID" Nullable="false" />
+    <Property Type="Int32" Name="ProductID" Nullable="false" />
+    <Property Type="Double" Name="SalePrice" Nullable="false" />
+    <Property Type="Double" Name="Quantity" Nullable="false" />
+    <Property Type="Double" Name="Discount" />
+    <Property Type="Double" Name="DiscountAmount" />
+    <Property Type="Double" Name="NetAmount" />
+    <Property Type="String" Name="SerialNumber" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="IDNumber" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="BatchNumber" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="MfgDate" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="ExpDate" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Product" Relationship="SAMSModel.FK_SaleDetails_Products" FromRole="SaleDetail" ToRole="Product" />
+    <NavigationProperty Name="Sale" Relationship="SAMSModel.FK_SaleDetails_Sales" FromRole="SaleDetail" ToRole="Sale" />
+    <NavigationProperty Name="SaleDetailTrackings" Relationship="SAMSModel.FK_SaleDetailTrackings_SaleDetails" FromRole="SaleDetail" ToRole="SaleDetailTracking" />
+    <Property Type="Double" Name="Tax" />
+    <Property Type="Double" Name="TaxAmount" />
+    <Property Type="String" Name="Size" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="Double" Name="MRP" />
+    <Property Type="String" Name="ProductName" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="Double" Name="IGST" />
+    <Property Type="Double" Name="CGST" />
+    <Property Type="Double" Name="SGST" />
+    <Property Type="Double" Name="IGSTValue" />
+    <Property Type="Double" Name="CGSTValue" />
+    <Property Type="Double" Name="SGSTValue" />
+    <Property Type="Double" Name="CESS" />
+    <Property Type="Double" Name="CESSValue" />
+    <Property Type="Double" Name="Amount" />
+    <Property Type="Double" Name="PurchasePrice" />
+  </EntityType>
+  <EntityType Name="SaleDetailTracking">
+    <Key>
+      <PropertyRef Name="SaleDetailTrackingID" />
+    </Key>
+    <Property Type="Int32" Name="SaleDetailTrackingID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="Int32" Name="SaleDetailsID" Nullable="false" />
+    <Property Type="Int32" Name="PurchaseDetailsID" Nullable="false" />
+    <Property Type="Double" Name="Quantity" Nullable="false" />
+    <NavigationProperty Name="PurchaseDetail" Relationship="SAMSModel.FK_SaleDetailTrackings_PurchaseDetails" FromRole="SaleDetailTracking" ToRole="PurchaseDetail" />
+    <NavigationProperty Name="SaleDetail" Relationship="SAMSModel.FK_SaleDetailTrackings_SaleDetails" FromRole="SaleDetailTracking" ToRole="SaleDetail" />
+  </EntityType>
+  <EntityType Name="Sale">
+    <Key>
+      <PropertyRef Name="SalesID" />
+    </Key>
+    <Property Type="Int32" Name="SalesID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="Int32" Name="BusinessID" Nullable="false" />
+    <Property Type="Int32" Name="SectionID" Nullable="false" />
+    <Property Type="DateTime" Name="TransactionDate" Precision="3" />
+    <Property Type="Int32" Name="BillNumber" Nullable="false" />
+    <Property Type="String" Name="BillNumberPrefix" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="ManualBillNumber" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Type="Int32" Name="CustomerID" />
+    <Property Type="String" Name="CustomerName" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Address" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Place" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="Double" Name="BillAmount" />
+    <Property Type="Double" Name="TaxAmount" />
+    <Property Type="Double" Name="Discount" />
+    <Property Type="Double" Name="DiscountAmount" />
+    <Property Type="Double" Name="FrieghtandHamali" />
+    <Property Type="Double" Name="OtherCharges1" />
+    <Property Type="Double" Name="OtherCharges2" />
+    <Property Type="Double" Name="NetAmount" />
+    <Property Type="String" Name="SaleCategory" MaxLength="10" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Business" Relationship="SAMSModel.FK_Sales_Businesses" FromRole="Sale" ToRole="Business" />
+    <NavigationProperty Name="Ledger" Relationship="SAMSModel.FK_Sales_Ledgers" FromRole="Sale" ToRole="Ledger" />
+    <NavigationProperty Name="SaleDetails" Relationship="SAMSModel.FK_SaleDetails_Sales" FromRole="Sale" ToRole="SaleDetail" />
+    <NavigationProperty Name="Section" Relationship="SAMSModel.FK_Sales_Sections" FromRole="Sale" ToRole="Section" />
+    <Property Type="Int32" Name="BillType" Nullable="false" />
+    <Property Type="String" Name="Phone" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="Double" Name="IGSTValue" />
+    <Property Type="Double" Name="CGSTValue" />
+    <Property Type="Double" Name="SGSTValue" />
+    <Property Type="Double" Name="CESSValue" />
+  </EntityType>
+  <EntityType Name="SAMSUser">
+    <Key>
+      <PropertyRef Name="UserID" />
+    </Key>
+    <Property Type="Int32" Name="UserID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="String" Name="UserName" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Password" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="Boolean" Name="Status" Nullable="false" />
+    <Property Type="String" Name="UserLevel" MaxLength="100" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="Section">
+    <Key>
+      <PropertyRef Name="SectionID" />
+    </Key>
+    <Property Type="Int32" Name="SectionID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="String" Name="SectionName" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Description" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="Boolean" Name="Status" Nullable="false" />
+    <Property Type="Int32" Name="Priority" />
+    <NavigationProperty Name="BusinessSections" Relationship="SAMSModel.FK_BusinessSections_Sections" FromRole="Section" ToRole="BusinessSection" />
+    <NavigationProperty Name="ProductGroups" Relationship="SAMSModel.FK_ProductGroups_Sections" FromRole="Section" ToRole="ProductGroup" />
+    <NavigationProperty Name="Products" Relationship="SAMSModel.FK_Products_Sections" FromRole="Section" ToRole="Product" />
+    <NavigationProperty Name="Purchases" Relationship="SAMSModel.FK_Purchases_Sections" FromRole="Section" ToRole="Purchase" />
+    <NavigationProperty Name="Sales" Relationship="SAMSModel.FK_Sales_Sections" FromRole="Section" ToRole="Sale" />
+    <Property Type="String" Name="BillPrefix" MaxLength="20" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="ReturnSales" Relationship="SAMSModel.FK_REturnSales_Sections" FromRole="Section" ToRole="ReturnSale" />
+  </EntityType>
+  <EntityType Name="Tax">
+    <Key>
+      <PropertyRef Name="TaxID" />
+    </Key>
+    <Property Type="Int32" Name="TaxID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="Int32" Name="Priority" />
+    <Property Type="Boolean" Name="Status" />
+    <NavigationProperty Name="ProductTaxMappings" Relationship="SAMSModel.FK_ProductTaxMappings_Taxes" FromRole="Tax" ToRole="ProductTaxMapping" />
+    <Property Type="Double" Name="TaxValue" />
+  </EntityType>
+  <Association Name="FK_BusinessSections_Businesses">
+    <End Type="SAMSModel.Business" Role="Business" Multiplicity="1" />
+    <End Type="SAMSModel.BusinessSection" Role="BusinessSection" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Business">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="BusinessSection">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_LedgerJournals_Businesses">
+    <End Type="SAMSModel.Business" Role="Business" Multiplicity="1" />
+    <End Type="SAMSModel.LedgerJournal" Role="LedgerJournal" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Business">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="LedgerJournal">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Purchases_Businesses">
+    <End Type="SAMSModel.Business" Role="Business" Multiplicity="1" />
+    <End Type="SAMSModel.Purchase" Role="Purchase" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Business">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="Purchase">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Sales_Businesses">
+    <End Type="SAMSModel.Business" Role="Business" Multiplicity="1" />
+    <End Type="SAMSModel.Sale" Role="Sale" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Business">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="Sale">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_BusinessSections_Sections">
+    <End Type="SAMSModel.Section" Role="Section" Multiplicity="1" />
+    <End Type="SAMSModel.BusinessSection" Role="BusinessSection" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Section">
+        <PropertyRef Name="SectionID" />
+      </Principal>
+      <Dependent Role="BusinessSection">
+        <PropertyRef Name="SectionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Ledgers_LedgerGroups">
+    <End Type="SAMSModel.LedgerGroup" Role="LedgerGroup" Multiplicity="1" />
+    <End Type="SAMSModel.Ledger" Role="Ledger" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="LedgerGroup">
+        <PropertyRef Name="LedgerGroupID" />
+      </Principal>
+      <Dependent Role="Ledger">
+        <PropertyRef Name="LedgerGroupID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_LedgerJournals_Ledgers">
+    <End Type="SAMSModel.Ledger" Role="Ledger" Multiplicity="1" />
+    <End Type="SAMSModel.LedgerJournal" Role="LedgerJournal" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ledger">
+        <PropertyRef Name="LedgerID" />
+      </Principal>
+      <Dependent Role="LedgerJournal">
+        <PropertyRef Name="LedgerID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Purchases_Ledgers">
+    <End Type="SAMSModel.Ledger" Role="Ledger" Multiplicity="0..1" />
+    <End Type="SAMSModel.Purchase" Role="Purchase" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ledger">
+        <PropertyRef Name="LedgerID" />
+      </Principal>
+      <Dependent Role="Purchase">
+        <PropertyRef Name="VendorID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Sales_Ledgers">
+    <End Type="SAMSModel.Ledger" Role="Ledger" Multiplicity="0..1" />
+    <End Type="SAMSModel.Sale" Role="Sale" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ledger">
+        <PropertyRef Name="LedgerID" />
+      </Principal>
+      <Dependent Role="Sale">
+        <PropertyRef Name="CustomerID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Products_Measurements">
+    <End Type="SAMSModel.Measurement" Role="Measurement" Multiplicity="0..1" />
+    <End Type="SAMSModel.Product" Role="Product" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Measurement">
+        <PropertyRef Name="MeasurementID" />
+      </Principal>
+      <Dependent Role="Product">
+        <PropertyRef Name="MeasurementID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ProductGroups_Sections">
+    <End Type="SAMSModel.Section" Role="Section" Multiplicity="0..1" />
+    <End Type="SAMSModel.ProductGroup" Role="ProductGroup" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Section">
+        <PropertyRef Name="SectionID" />
+      </Principal>
+      <Dependent Role="ProductGroup">
+        <PropertyRef Name="SectionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Products_ProductGroups">
+    <End Type="SAMSModel.ProductGroup" Role="ProductGroup" Multiplicity="0..1" />
+    <End Type="SAMSModel.Product" Role="Product" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ProductGroup">
+        <PropertyRef Name="ProductGroupID" />
+      </Principal>
+      <Dependent Role="Product">
+        <PropertyRef Name="ProductGroupID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Products_Sections">
+    <End Type="SAMSModel.Section" Role="Section" Multiplicity="0..1" />
+    <End Type="SAMSModel.Product" Role="Product" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Section">
+        <PropertyRef Name="SectionID" />
+      </Principal>
+      <Dependent Role="Product">
+        <PropertyRef Name="SectionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ProductTaxMappings_Products">
+    <End Type="SAMSModel.Product" Role="Product" Multiplicity="1" />
+    <End Type="SAMSModel.ProductTaxMapping" Role="ProductTaxMapping" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Product">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="ProductTaxMapping">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_PurchaseDetails_Products">
+    <End Type="SAMSModel.Product" Role="Product" Multiplicity="1" />
+    <End Type="SAMSModel.PurchaseDetail" Role="PurchaseDetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Product">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="PurchaseDetail">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_PurchaseDetails_Products1">
+    <End Type="SAMSModel.Product" Role="Product" Multiplicity="1" />
+    <End Type="SAMSModel.PurchaseDetail" Role="PurchaseDetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Product">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="PurchaseDetail">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SaleDetails_Products">
+    <End Type="SAMSModel.Product" Role="Product" Multiplicity="1" />
+    <End Type="SAMSModel.SaleDetail" Role="SaleDetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Product">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="SaleDetail">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ProductTaxMappings_Taxes">
+    <End Type="SAMSModel.Tax" Role="Tax" Multiplicity="1" />
+    <End Type="SAMSModel.ProductTaxMapping" Role="ProductTaxMapping" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Tax">
+        <PropertyRef Name="TaxID" />
+      </Principal>
+      <Dependent Role="ProductTaxMapping">
+        <PropertyRef Name="TaxID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_PurchaseDetails_Purchases">
+    <End Type="SAMSModel.Purchase" Role="Purchase" Multiplicity="1" />
+    <End Type="SAMSModel.PurchaseDetail" Role="PurchaseDetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Purchase">
+        <PropertyRef Name="PurchaseID" />
+      </Principal>
+      <Dependent Role="PurchaseDetail">
+        <PropertyRef Name="PurchaseID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SaleDetailTrackings_PurchaseDetails">
+    <End Type="SAMSModel.PurchaseDetail" Role="PurchaseDetail" Multiplicity="1" />
+    <End Type="SAMSModel.SaleDetailTracking" Role="SaleDetailTracking" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PurchaseDetail">
+        <PropertyRef Name="PurchaseDetailsID" />
+      </Principal>
+      <Dependent Role="SaleDetailTracking">
+        <PropertyRef Name="PurchaseDetailsID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Purchases_Sections">
+    <End Type="SAMSModel.Section" Role="Section" Multiplicity="1" />
+    <End Type="SAMSModel.Purchase" Role="Purchase" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Section">
+        <PropertyRef Name="SectionID" />
+      </Principal>
+      <Dependent Role="Purchase">
+        <PropertyRef Name="SectionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SaleDetails_Sales">
+    <End Type="SAMSModel.Sale" Role="Sale" Multiplicity="1" />
+    <End Type="SAMSModel.SaleDetail" Role="SaleDetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Sale">
+        <PropertyRef Name="SalesID" />
+      </Principal>
+      <Dependent Role="SaleDetail">
+        <PropertyRef Name="SaleID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_SaleDetailTrackings_SaleDetails">
+    <End Type="SAMSModel.SaleDetail" Role="SaleDetail" Multiplicity="1" />
+    <End Type="SAMSModel.SaleDetailTracking" Role="SaleDetailTracking" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="SaleDetail">
+        <PropertyRef Name="SaleDetailsID" />
+      </Principal>
+      <Dependent Role="SaleDetailTracking">
+        <PropertyRef Name="SaleDetailsID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Sales_Sections">
+    <End Type="SAMSModel.Section" Role="Section" Multiplicity="1" />
+    <End Type="SAMSModel.Sale" Role="Sale" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Section">
+        <PropertyRef Name="SectionID" />
+      </Principal>
+      <Dependent Role="Sale">
+        <PropertyRef Name="SectionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="Voucher">
+    <Key>
+      <PropertyRef Name="VoucherID" />
+    </Key>
+    <Property Type="Int32" Name="VoucherID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="Int32" Name="VoucherType" Nullable="false" />
+    <Property Type="Int32" Name="VoucherNo" Nullable="false" />
+    <Property Type="String" Name="ManualVoucherNo" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="VoucherDate" Precision="0" />
+    <Property Type="Int32" Name="FromLedger" />
+    <Property Type="Int32" Name="ToLedger" />
+    <Property Type="Double" Name="Amount" />
+    <Property Type="String" Name="ChqNo" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Narration" MaxLength="300" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Ledger" Relationship="SAMSModel.FK_Vouchers_Ledgers" FromRole="Voucher" ToRole="Ledger" />
+    <NavigationProperty Name="Ledger1" Relationship="SAMSModel.FK_Vouchers_Ledgers1" FromRole="Voucher" ToRole="Ledger" />
+    <Property Type="Int32" Name="BusinessID" />
+  </EntityType>
+  <Association Name="FK_Vouchers_Ledgers">
+    <End Type="SAMSModel.Ledger" Role="Ledger" Multiplicity="0..1" />
+    <End Type="SAMSModel.Voucher" Role="Voucher" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ledger">
+        <PropertyRef Name="LedgerID" />
+      </Principal>
+      <Dependent Role="Voucher">
+        <PropertyRef Name="FromLedger" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Vouchers_Ledgers1">
+    <End Type="SAMSModel.Ledger" Role="Ledger" Multiplicity="0..1" />
+    <End Type="SAMSModel.Voucher" Role="Voucher" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ledger">
+        <PropertyRef Name="LedgerID" />
+      </Principal>
+      <Dependent Role="Voucher">
+        <PropertyRef Name="ToLedger" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="SAMSConfiguration">
+    <Key>
+      <PropertyRef Name="ConfigKeyID" />
+    </Key>
+    <Property Type="Int32" Name="ConfigKeyID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="String" Name="KeyName" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="KeyValue" Nullable="false" MaxLength="200" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="TempDataValue">
+    <Key>
+      <PropertyRef Name="TempKeyID" />
+    </Key>
+    <Property Type="Int32" Name="TempKeyID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="String" Name="TempDataKey" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="TempDataValue1" MaxLength="200" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="OBStockItem">
+    <Key>
+      <PropertyRef Name="OBPurchaseDetailsID" />
+    </Key>
+    <Property Type="Int32" Name="OBPurchaseDetailsID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="Int32" Name="ProductID" Nullable="false" />
+    <Property Type="Int32" Name="BusinessID" Nullable="false" />
+    <Property Type="Double" Name="PurchasePrice" />
+    <Property Type="Double" Name="Quantity" />
+    <Property Type="String" Name="BatchNumber" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="Size" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="MfgDate" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="String" Name="ExpDate" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Type="DateTime" Name="TransactionDate" Precision="0" />
+    <Property Type="Double" Name="SalePrice" />
+    <NavigationProperty Name="Business" Relationship="SAMSModel.FK_OBStockItems_Businesses" FromRole="OBStockItem" ToRole="Business" />
+    <NavigationProperty Name="Product" Relationship="SAMSModel.FK_OBStockItems_Products" FromRole="OBStockItem" ToRole="Product" />
+  </EntityType>
+  <Association Name="FK_OBStockItems_Businesses">
+    <End Type="SAMSModel.Business" Role="Business" Multiplicity="1" />
+    <End Type="SAMSModel.OBStockItem" Role="OBStockItem" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Business">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="OBStockItem">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_OBStockItems_Products">
+    <End Type="SAMSModel.Product" Role="Product" Multiplicity="1" />
+    <End Type="SAMSModel.OBStockItem" Role="OBStockItem" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Product">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="OBStockItem">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="ServiceStatusCode">
+    <Key>
+      <PropertyRef Name="ServiceStatusID" />
+    </Key>
+    <Property Type="Int32" Name="ServiceStatusID" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Type="String" Name="ServiceStatus" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="ReturnSaleDetail">
+    <Key>
+      <PropertyRef Name="SaleDetailsID" />
+    </Key>
+    <Property Name="SaleDetailsID" Type="Int32" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Name="SaleID" Type="Int32" Nullable="false" />
+    <Property Name="ProductID" Type="Int32" Nullable="false" />
+    <Property Name="SalePrice" Type="Double" Nullable="false" />
+    <Property Name="Quantity" Type="Double" Nullable="false" />
+    <Property Name="Discount" Type="Double" />
+    <Property Name="DiscountAmount" Type="Double" />
+    <Property Name="NetAmount" Type="Double" />
+    <Property Name="SerialNumber" Type="String" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Name="IDNumber" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="BatchNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MfgDate" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="ExpDate" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Tax" Type="Double" />
+    <Property Name="TaxAmount" Type="Double" />
+    <Property Name="Size" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MRP" Type="Double" />
+    <Property Name="ProductName" Type="String" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Name="IGST" Type="Double" />
+    <Property Name="CGST" Type="Double" />
+    <Property Name="SGST" Type="Double" />
+    <Property Name="IGSTValue" Type="Double" />
+    <Property Name="CGSTValue" Type="Double" />
+    <Property Name="SGSTValue" Type="Double" />
+    <Property Name="CESS" Type="Double" />
+    <Property Name="CESSValue" Type="Double" />
+    <Property Name="Amount" Type="Double" />
+    <Property Name="PurchasePrice" Type="Double" />
+    <NavigationProperty Name="Product" Relationship="SAMSModel.FK_REturnSaleDetails_Products" FromRole="ReturnSaleDetail" ToRole="Product" />
+    <NavigationProperty Name="ReturnSale" Relationship="SAMSModel.FK_ReturnSaleDetails_Sales" FromRole="ReturnSaleDetail" ToRole="ReturnSale" />
+  </EntityType>
+  <EntityType Name="ReturnSale">
+    <Key>
+      <PropertyRef Name="SalesID" />
+    </Key>
+    <Property Name="SalesID" Type="Int32" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Name="BusinessID" Type="Int32" Nullable="false" />
+    <Property Name="SectionID" Type="Int32" Nullable="false" />
+    <Property Name="TransactionDate" Type="DateTime" Precision="3" />
+    <Property Name="BillNumber" Type="Int32" Nullable="false" />
+    <Property Name="BillNumberPrefix" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="ManualBillNumber" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="CustomerID" Type="Int32" />
+    <Property Name="CustomerName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Address" Type="String" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Name="Place" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="BillAmount" Type="Double" />
+    <Property Name="TaxAmount" Type="Double" />
+    <Property Name="Discount" Type="Double" />
+    <Property Name="DiscountAmount" Type="Double" />
+    <Property Name="FrieghtandHamali" Type="Double" />
+    <Property Name="OtherCharges1" Type="Double" />
+    <Property Name="OtherCharges2" Type="Double" />
+    <Property Name="NetAmount" Type="Double" />
+    <Property Name="SaleCategory" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+    <Property Name="BillType" Type="Int32" Nullable="false" />
+    <Property Name="Phone" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="IGSTValue" Type="Double" />
+    <Property Name="CGSTValue" Type="Double" />
+    <Property Name="SGSTValue" Type="Double" />
+    <Property Name="CESSValue" Type="Double" />
+    <NavigationProperty Name="Business" Relationship="SAMSModel.FK_ReturnSales_Businesses" FromRole="ReturnSale" ToRole="Business" />
+    <NavigationProperty Name="Ledger" Relationship="SAMSModel.FK_REturnSales_Ledgers" FromRole="ReturnSale" ToRole="Ledger" />
+    <NavigationProperty Name="ReturnSaleDetails" Relationship="SAMSModel.FK_ReturnSaleDetails_Sales" FromRole="ReturnSale" ToRole="ReturnSaleDetail" />
+    <NavigationProperty Name="Section" Relationship="SAMSModel.FK_REturnSales_Sections" FromRole="ReturnSale" ToRole="Section" />
+  </EntityType>
+  <EntityType Name="JobCardDetail">
+    <Key>
+      <PropertyRef Name="JobCardDetailsID" />
+    </Key>
+    <Property Name="JobCardDetailsID" Type="Int32" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Name="JobCardID" Type="Int32" />
+    <Property Name="DetailsEntryDate" Type="DateTime" Precision="0" />
+    <Property Name="Notes" Type="String" MaxLength="1000" FixedLength="false" Unicode="false" />
+    <Property Name="EnteredBy" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="JobCard" Relationship="SAMSModel.FK_JobCardDetails_JobCards" FromRole="JobCardDetail" ToRole="JobCard" />
+  </EntityType>
+  <EntityType Name="JobCard">
+    <Key>
+      <PropertyRef Name="JobCardID" />
+    </Key>
+    <Property Name="JobCardID" Type="Int32" Nullable="false" a:StoreGeneratedPattern="Identity" xmlns:a="http://schemas.microsoft.com/ado/2009/02/edm/annotation" />
+    <Property Name="BusinessID" Type="Int32" />
+    <Property Name="TransactionDate" Type="DateTime" Precision="0" />
+    <Property Name="ServiceNumber" Type="Int32" />
+    <Property Name="ItemName" Type="String" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Name="ItemDetails" Type="String" MaxLength="1000" FixedLength="false" Unicode="false" />
+    <Property Name="ComplaintDescription" Type="String" MaxLength="1000" FixedLength="false" Unicode="false" />
+    <Property Name="ActualAmount" Type="Double" />
+    <Property Name="AdvanceAmount" Type="Double" />
+    <Property Name="Status" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CreatedBy" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="ModifiedDate" Type="DateTime" Precision="0" />
+    <Property Name="ServiceCode" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CustomerName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Address" Type="String" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Name="Place" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Phone" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Email" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="CompletionDate" Type="DateTime" Precision="0" />
+    <Property Name="ManualJobCardNo" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Business" Relationship="SAMSModel.FK_JobCards_Businesses" FromRole="JobCard" ToRole="Business" />
+    <NavigationProperty Name="JobCardDetails" Relationship="SAMSModel.FK_JobCardDetails_JobCards" FromRole="JobCard" ToRole="JobCardDetail" />
+  </EntityType>
+  <Association Name="FK_JobCards_Businesses">
+    <End Type="SAMSModel.Business" Role="Business" Multiplicity="0..1" />
+    <End Type="SAMSModel.JobCard" Role="JobCard" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Business">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="JobCard">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ReturnSales_Businesses">
+    <End Type="SAMSModel.Business" Role="Business" Multiplicity="1" />
+    <End Type="SAMSModel.ReturnSale" Role="ReturnSale" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Business">
+        <PropertyRef Name="BusinessID" />
+      </Principal>
+      <Dependent Role="ReturnSale">
+        <PropertyRef Name="BusinessID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_JobCardDetails_JobCards">
+    <End Type="SAMSModel.JobCard" Role="JobCard" Multiplicity="0..1" />
+    <End Type="SAMSModel.JobCardDetail" Role="JobCardDetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="JobCard">
+        <PropertyRef Name="JobCardID" />
+      </Principal>
+      <Dependent Role="JobCardDetail">
+        <PropertyRef Name="JobCardID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_REturnSales_Ledgers">
+    <End Type="SAMSModel.Ledger" Role="Ledger" Multiplicity="0..1" />
+    <End Type="SAMSModel.ReturnSale" Role="ReturnSale" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ledger">
+        <PropertyRef Name="LedgerID" />
+      </Principal>
+      <Dependent Role="ReturnSale">
+        <PropertyRef Name="CustomerID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_REturnSaleDetails_Products">
+    <End Type="SAMSModel.Product" Role="Product" Multiplicity="1" />
+    <End Type="SAMSModel.ReturnSaleDetail" Role="ReturnSaleDetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Product">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="ReturnSaleDetail">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ReturnSaleDetails_Sales">
+    <End Type="SAMSModel.ReturnSale" Role="ReturnSale" Multiplicity="1" />
+    <End Type="SAMSModel.ReturnSaleDetail" Role="ReturnSaleDetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ReturnSale">
+        <PropertyRef Name="SalesID" />
+      </Principal>
+      <Dependent Role="ReturnSaleDetail">
+        <PropertyRef Name="SaleID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_REturnSales_Sections">
+    <End Type="SAMSModel.Section" Role="Section" Multiplicity="1" />
+    <End Type="SAMSModel.ReturnSale" Role="ReturnSale" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Section">
+        <PropertyRef Name="SectionID" />
+      </Principal>
+      <Dependent Role="ReturnSale">
+        <PropertyRef Name="SectionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+</Schema>

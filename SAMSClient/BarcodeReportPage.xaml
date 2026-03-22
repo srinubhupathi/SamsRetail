@@ -1,0 +1,8 @@
+﻿<Window x:Class="SAMSClient.BarcodeReportPage"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="BarcodeReportPage" Height="600" Width="600" Activated="Window_Activated" WindowState="Maximized">
+    <Grid>
+        <DocumentViewer Name="documentViewer" />
+    </Grid>
+</Window>

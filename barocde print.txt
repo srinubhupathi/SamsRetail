@@ -1,0 +1,3 @@
+http://www.c-sharpcorner.com/blogs/how-to-print-label-printer-prn-file-on-usb-barcode-label-printer-using-commandbatch-file1
+
+COPY C:\labeldesign\Label1.prn \\MyPC\CP-2140E 
