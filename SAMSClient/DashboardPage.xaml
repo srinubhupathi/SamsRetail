@@ -1,0 +1,514 @@
+<Page x:Class="SAMSClient.DashboardPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Dashboard"
+      Background="#F8FAFC"
+      FontFamily="Segoe UI">
+
+    <Page.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="..\Resources\Skins\ModernTheme.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Page.Resources>
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto"
+                  HorizontalScrollBarVisibility="Disabled"
+                  Padding="24,20,24,24">
+        <StackPanel>
+
+            <!-- ── Date filter bar ── -->
+            <Border Style="{StaticResource FilterPanel}" Margin="0,0,0,20">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Grid.Column="0" Text="From:"
+                               Style="{StaticResource FormLabel}"
+                               VerticalAlignment="Center"
+                               Margin="0,0,8,0"/>
+                    <DatePicker Name="dtpFrom" Grid.Column="1"
+                                Width="140" Margin="0,0,16,0"
+                                SelectedDateFormat="Short"
+                                VerticalAlignment="Center"/>
+
+                    <TextBlock Grid.Column="2" Text="To:"
+                               Style="{StaticResource FormLabel}"
+                               VerticalAlignment="Center"
+                               Margin="0,0,8,0"/>
+                    <DatePicker Name="dtpTo" Grid.Column="3"
+                                Width="140" Margin="0,0,16,0"
+                                SelectedDateFormat="Short"
+                                VerticalAlignment="Center"/>
+
+                    <Button Grid.Column="4"
+                            Content="Apply"
+                            Width="80"
+                            Click="BtnRefresh_Click"
+                            Margin="0,0,8,0"/>
+
+                    <Button Grid.Column="5"
+                            Content="Today"
+                            Width="70"
+                            Style="{StaticResource SecondaryButton}"
+                            Click="BtnToday_Click"
+                            Margin="0,0,8,0"/>
+
+                    <TextBlock Grid.Column="7" Name="lblLastRefresh"
+                               Text="Last refresh: --"
+                               FontSize="11" Foreground="#94A3B8"
+                               VerticalAlignment="Center"
+                               Margin="0,0,12,0"
+                               TextTrimming="None"/>
+
+                    <Button Grid.Column="8"
+                            Content="⟳ Refresh"
+                            Width="90"
+                            Style="{StaticResource SecondaryButton}"
+                            Click="BtnRefresh_Click"/>
+                </Grid>
+            </Border>
+
+            <!-- ── KPI Row 1 ── -->
+            <Grid Margin="0,0,0,16">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="16"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="16"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="16"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Today's Sales -->
+                <Border Grid.Column="0" Style="{StaticResource KpiCard}">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Grid.Row="0" Orientation="Horizontal"
+                                    Margin="0,0,0,12">
+                            <Border Width="40" Height="40" CornerRadius="10"
+                                    Background="#DBEAFE">
+                                <TextBlock Text="💰" FontSize="20"
+                                           HorizontalAlignment="Center"
+                                           VerticalAlignment="Center"/>
+                            </Border>
+                            <StackPanel VerticalAlignment="Center" Margin="12,0,0,0">
+                                <TextBlock Text="TODAY'S SALES"
+                                           FontSize="10" FontWeight="SemiBold"
+                                           Foreground="#94A3B8"
+                                           TextTrimming="None"/>
+                            </StackPanel>
+                        </StackPanel>
+                        <TextBlock Grid.Row="1" Name="lblTodaySales"
+                                   Text="₹0.00"
+                                   FontSize="26" FontWeight="Bold"
+                                   Foreground="#1E293B"
+                                   TextTrimming="None"/>
+                        <TextBlock Grid.Row="2" Name="lblTodaySalesCount"
+                                   Text="0 bills"
+                                   FontSize="12" Foreground="#94A3B8"
+                                   Margin="0,4,0,0"
+                                   TextTrimming="None"/>
+                        <!-- Left accent stripe -->
+                        <Rectangle Width="4" HorizontalAlignment="Left"
+                                   VerticalAlignment="Stretch"
+                                   Fill="{StaticResource KpiSalesBrush}"
+                                   RadiusX="4" RadiusY="4"
+                                   Margin="-20,0,0,0"/>
+                    </Grid>
+                </Border>
+
+                <!-- Period Sales -->
+                <Border Grid.Column="2" Style="{StaticResource KpiCard}">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Grid.Row="0" Orientation="Horizontal"
+                                    Margin="0,0,0,12">
+                            <Border Width="40" Height="40" CornerRadius="10"
+                                    Background="#EDE9FE">
+                                <TextBlock Text="📈" FontSize="20"
+                                           HorizontalAlignment="Center"
+                                           VerticalAlignment="Center"/>
+                            </Border>
+                            <StackPanel VerticalAlignment="Center" Margin="12,0,0,0">
+                                <TextBlock Text="PERIOD SALES"
+                                           FontSize="10" FontWeight="SemiBold"
+                                           Foreground="#94A3B8"
+                                           TextTrimming="None"/>
+                            </StackPanel>
+                        </StackPanel>
+                        <TextBlock Grid.Row="1" Name="lblPeriodSales"
+                                   Text="₹0.00"
+                                   FontSize="26" FontWeight="Bold"
+                                   Foreground="#1E293B"
+                                   TextTrimming="None"/>
+                        <TextBlock Grid.Row="2" Name="lblPeriodSalesCount"
+                                   Text="0 bills"
+                                   FontSize="12" Foreground="#94A3B8"
+                                   Margin="0,4,0,0"
+                                   TextTrimming="None"/>
+                        <Rectangle Width="4" HorizontalAlignment="Left"
+                                   VerticalAlignment="Stretch"
+                                   Fill="{StaticResource KpiPurchaseBrush}"
+                                   RadiusX="4" RadiusY="4"
+                                   Margin="-20,0,0,0"/>
+                    </Grid>
+                </Border>
+
+                <!-- Period Purchases -->
+                <Border Grid.Column="4" Style="{StaticResource KpiCard}">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Grid.Row="0" Orientation="Horizontal"
+                                    Margin="0,0,0,12">
+                            <Border Width="40" Height="40" CornerRadius="10"
+                                    Background="#D1FAE5">
+                                <TextBlock Text="📦" FontSize="20"
+                                           HorizontalAlignment="Center"
+                                           VerticalAlignment="Center"/>
+                            </Border>
+                            <StackPanel VerticalAlignment="Center" Margin="12,0,0,0">
+                                <TextBlock Text="PURCHASES"
+                                           FontSize="10" FontWeight="SemiBold"
+                                           Foreground="#94A3B8"
+                                           TextTrimming="None"/>
+                            </StackPanel>
+                        </StackPanel>
+                        <TextBlock Grid.Row="1" Name="lblPeriodPurchases"
+                                   Text="₹0.00"
+                                   FontSize="26" FontWeight="Bold"
+                                   Foreground="#1E293B"
+                                   TextTrimming="None"/>
+                        <TextBlock Grid.Row="2" Name="lblPurchaseCount"
+                                   Text="0 orders"
+                                   FontSize="12" Foreground="#94A3B8"
+                                   Margin="0,4,0,0"
+                                   TextTrimming="None"/>
+                        <Rectangle Width="4" HorizontalAlignment="Left"
+                                   VerticalAlignment="Stretch"
+                                   Fill="{StaticResource KpiProfitBrush}"
+                                   RadiusX="4" RadiusY="4"
+                                   Margin="-20,0,0,0"/>
+                    </Grid>
+                </Border>
+
+                <!-- Cash on Hand -->
+                <Border Grid.Column="6" Style="{StaticResource KpiCard}">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Grid.Row="0" Orientation="Horizontal"
+                                    Margin="0,0,0,12">
+                            <Border Width="40" Height="40" CornerRadius="10"
+                                    Background="#FEF3C7">
+                                <TextBlock Text="🏦" FontSize="20"
+                                           HorizontalAlignment="Center"
+                                           VerticalAlignment="Center"/>
+                            </Border>
+                            <StackPanel VerticalAlignment="Center" Margin="12,0,0,0">
+                                <TextBlock Text="CASH ON HAND"
+                                           FontSize="10" FontWeight="SemiBold"
+                                           Foreground="#94A3B8"
+                                           TextTrimming="None"/>
+                            </StackPanel>
+                        </StackPanel>
+                        <TextBlock Grid.Row="1" Name="lblCashBalance"
+                                   Text="₹0.00"
+                                   FontSize="26" FontWeight="Bold"
+                                   Foreground="#1E293B"
+                                   TextTrimming="None"/>
+                        <TextBlock Grid.Row="2" Name="lblCardAmount"
+                                   Text="Card: ₹0.00"
+                                   FontSize="12" Foreground="#94A3B8"
+                                   Margin="0,4,0,0"
+                                   TextTrimming="None"/>
+                        <Rectangle Width="4" HorizontalAlignment="Left"
+                                   VerticalAlignment="Stretch"
+                                   Fill="{StaticResource KpiCashBrush}"
+                                   RadiusX="4" RadiusY="4"
+                                   Margin="-20,0,0,0"/>
+                    </Grid>
+                </Border>
+            </Grid>
+
+            <!-- ── Middle row: Recent Sales + Payment breakdown ── -->
+            <Grid Margin="0,0,0,16">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*"/>
+                    <ColumnDefinition Width="16"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Recent Sales table -->
+                <Border Grid.Column="0" Style="{StaticResource Card}" Padding="0">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+                        <!-- Card header -->
+                        <Border Grid.Row="0" Padding="20,14" BorderBrush="#E2E8F0"
+                                BorderThickness="0,0,0,1">
+                            <Grid>
+                                <TextBlock Text="Recent Sales"
+                                           FontSize="14" FontWeight="SemiBold"
+                                           Foreground="#1E293B"
+                                           TextTrimming="None"/>
+                                <TextBlock Name="lblRecentSalesTotal"
+                                           Text=""
+                                           FontSize="12" Foreground="#64748B"
+                                           HorizontalAlignment="Right"
+                                           TextTrimming="None"/>
+                            </Grid>
+                        </Border>
+                        <!-- DataGrid -->
+                        <DataGrid Grid.Row="1"
+                                  Name="gridRecentSales"
+                                  Margin="0"
+                                  BorderThickness="0"
+                                  AutoGenerateColumns="False"
+                                  CanUserAddRows="False"
+                                  IsReadOnly="True"
+                                  MaxHeight="340">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Date" Width="90"
+                                                    Binding="{Binding TransactionDateStr}"/>
+                                <DataGridTextColumn Header="Bill #" Width="80"
+                                                    Binding="{Binding BillNo}"/>
+                                <DataGridTextColumn Header="Customer" Width="*"
+                                                    Binding="{Binding Customer}"/>
+                                <DataGridTextColumn Header="Amount" Width="90"
+                                                    Binding="{Binding Amount}">
+                                    <DataGridTextColumn.ElementStyle>
+                                        <Style TargetType="TextBlock">
+                                            <Setter Property="HorizontalAlignment" Value="Right"/>
+                                            <Setter Property="FontWeight" Value="SemiBold"/>
+                                        </Style>
+                                    </DataGridTextColumn.ElementStyle>
+                                </DataGridTextColumn>
+                                <DataGridTextColumn Header="Payment" Width="80"
+                                                    Binding="{Binding PayMode}"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </Grid>
+                </Border>
+
+                <!-- Payment breakdown -->
+                <Border Grid.Column="2" Style="{StaticResource Card}">
+                    <StackPanel>
+                        <TextBlock Text="Payment Breakdown"
+                                   FontSize="14" FontWeight="SemiBold"
+                                   Foreground="#1E293B"
+                                   Margin="0,0,0,20"
+                                   TextTrimming="None"/>
+
+                        <!-- Cash -->
+                        <StackPanel Margin="0,0,0,16">
+                            <Grid Margin="0,0,0,6">
+                                <TextBlock Text="Cash" FontSize="12"
+                                           Foreground="#64748B" TextTrimming="None"/>
+                                <TextBlock Name="lblCashPct"
+                                           Text="0%"
+                                           FontSize="12" FontWeight="SemiBold"
+                                           Foreground="#2563EB"
+                                           HorizontalAlignment="Right"
+                                           TextTrimming="None"/>
+                            </Grid>
+                            <Border Height="8" CornerRadius="4" Background="#E2E8F0">
+                                <Border x:Name="barCash" Height="8" CornerRadius="4"
+                                        HorizontalAlignment="Left" Width="0">
+                                    <Border.Background>
+                                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                                            <GradientStop Color="#2563EB" Offset="0"/>
+                                            <GradientStop Color="#7C3AED" Offset="1"/>
+                                        </LinearGradientBrush>
+                                    </Border.Background>
+                                </Border>
+                            </Border>
+                            <TextBlock Name="lblCashAmt"
+                                       Text="₹0.00"
+                                       FontSize="11" Foreground="#94A3B8"
+                                       Margin="0,4,0,0"
+                                       TextTrimming="None"/>
+                        </StackPanel>
+
+                        <!-- Card -->
+                        <StackPanel Margin="0,0,0,16">
+                            <Grid Margin="0,0,0,6">
+                                <TextBlock Text="Card / UPI" FontSize="12"
+                                           Foreground="#64748B" TextTrimming="None"/>
+                                <TextBlock Name="lblCardPct"
+                                           Text="0%"
+                                           FontSize="12" FontWeight="SemiBold"
+                                           Foreground="#10B981"
+                                           HorizontalAlignment="Right"
+                                           TextTrimming="None"/>
+                            </Grid>
+                            <Border Height="8" CornerRadius="4" Background="#E2E8F0">
+                                <Border x:Name="barCard" Height="8" CornerRadius="4"
+                                        HorizontalAlignment="Left" Width="0">
+                                    <Border.Background>
+                                        <SolidColorBrush Color="#10B981"/>
+                                    </Border.Background>
+                                </Border>
+                            </Border>
+                            <TextBlock Name="lblCardAmt"
+                                       Text="₹0.00"
+                                       FontSize="11" Foreground="#94A3B8"
+                                       Margin="0,4,0,0"
+                                       TextTrimming="None"/>
+                        </StackPanel>
+
+                        <!-- Credit -->
+                        <StackPanel Margin="0,0,0,16">
+                            <Grid Margin="0,0,0,6">
+                                <TextBlock Text="Credit" FontSize="12"
+                                           Foreground="#64748B" TextTrimming="None"/>
+                                <TextBlock Name="lblCreditPct"
+                                           Text="0%"
+                                           FontSize="12" FontWeight="SemiBold"
+                                           Foreground="#F59E0B"
+                                           HorizontalAlignment="Right"
+                                           TextTrimming="None"/>
+                            </Grid>
+                            <Border Height="8" CornerRadius="4" Background="#E2E8F0">
+                                <Border x:Name="barCredit" Height="8" CornerRadius="4"
+                                        HorizontalAlignment="Left" Width="0">
+                                    <Border.Background>
+                                        <SolidColorBrush Color="#F59E0B"/>
+                                    </Border.Background>
+                                </Border>
+                            </Border>
+                            <TextBlock Name="lblCreditAmt"
+                                       Text="₹0.00"
+                                       FontSize="11" Foreground="#94A3B8"
+                                       Margin="0,4,0,0"
+                                       TextTrimming="None"/>
+                        </StackPanel>
+
+                        <!-- Summary totals -->
+                        <Border BorderBrush="#E2E8F0" BorderThickness="0,1,0,0"
+                                Padding="0,16,0,0" Margin="0,8,0,0">
+                            <Grid>
+                                <TextBlock Text="Total Period Sales"
+                                           FontSize="12" Foreground="#64748B"
+                                           TextTrimming="None"/>
+                                <TextBlock Name="lblSummaryTotal"
+                                           Text="₹0.00"
+                                           FontSize="14" FontWeight="Bold"
+                                           Foreground="#1E293B"
+                                           HorizontalAlignment="Right"
+                                           TextTrimming="None"/>
+                            </Grid>
+                        </Border>
+                    </StackPanel>
+                </Border>
+            </Grid>
+
+            <!-- ── Bottom row: 7-day chart + Top products ── -->
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*"/>
+                    <ColumnDefinition Width="16"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- 7-day bar chart -->
+                <Border Grid.Column="0" Style="{StaticResource Card}">
+                    <StackPanel>
+                        <TextBlock Text="Sales – Last 7 Days"
+                                   FontSize="14" FontWeight="SemiBold"
+                                   Foreground="#1E293B"
+                                   Margin="0,0,0,20"
+                                   TextTrimming="None"/>
+                        <!-- Bar chart canvas -->
+                        <Grid Name="chartGrid" Height="160">
+                            <!-- Bars are added programmatically -->
+                        </Grid>
+                    </StackPanel>
+                </Border>
+
+                <!-- Top Products -->
+                <Border Grid.Column="2" Style="{StaticResource Card}" Padding="0">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+                        <Border Grid.Row="0" Padding="20,14"
+                                BorderBrush="#E2E8F0" BorderThickness="0,0,0,1">
+                            <TextBlock Text="Top Products"
+                                       FontSize="14" FontWeight="SemiBold"
+                                       Foreground="#1E293B"
+                                       TextTrimming="None"/>
+                        </Border>
+                        <ItemsControl Grid.Row="1"
+                                      Name="lstTopProducts"
+                                      Margin="0">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Padding="16,10"
+                                            BorderBrush="#F1F5F9"
+                                            BorderThickness="0,0,0,1">
+                                        <Grid>
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="Auto"/>
+                                                <RowDefinition Height="6"/>
+                                            </Grid.RowDefinitions>
+                                            <Grid Grid.Row="0" Margin="0,0,0,4">
+                                                <TextBlock Text="{Binding ProductName}"
+                                                           FontSize="12" Foreground="#1E293B"
+                                                           TextTrimming="CharacterEllipsis"
+                                                           MaxWidth="160"/>
+                                                <TextBlock Text="{Binding AmountStr}"
+                                                           FontSize="12" FontWeight="SemiBold"
+                                                           Foreground="#2563EB"
+                                                           HorizontalAlignment="Right"
+                                                           TextTrimming="None"/>
+                                            </Grid>
+                                            <Border Grid.Row="1" Height="4" CornerRadius="2"
+                                                    Background="#E2E8F0"
+                                                    Margin="0,4,0,0">
+                                                <Border Height="4" CornerRadius="2"
+                                                        HorizontalAlignment="Left"
+                                                        Width="{Binding BarWidth}"
+                                                        Background="{StaticResource PrimaryBrush}"/>
+                                            </Border>
+                                        </Grid>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </Grid>
+                </Border>
+            </Grid>
+
+        </StackPanel>
+    </ScrollViewer>
+</Page>

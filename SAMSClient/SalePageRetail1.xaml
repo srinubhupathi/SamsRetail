@@ -1,274 +1,515 @@
-﻿<Window x:Class="SAMSClient.SalePageRetail1"
+<Window x:Class="SAMSClient.SalePageRetail1"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Sales"  xml:lang="en-GB"
-        Height="700" Width="1200" WindowStartupLocation="CenterScreen" WindowState="Maximized" ShowInTaskbar="False" Topmost="False" Loaded="Window_Loaded" FontSize="12">
+        Title="Sales Entry"
+        xml:lang="en-GB"
+        Height="700" Width="1200"
+        WindowState="Maximized"
+        ShowInTaskbar="False"
+        WindowStartupLocation="CenterScreen"
+        Background="#F8FAFC"
+        FontFamily="Segoe UI"
+        Loaded="Window_Loaded">
 
     <Window.Resources>
-        <Style x:Key="MyFocusVisual">
-            <Setter Property="Control.Template">
-                <Setter.Value>
-                    <ControlTemplate>
-                        <Rectangle Margin="-2" StrokeThickness="2" Stroke="Red" StrokeDashArray="1"/>
-                    </ControlTemplate>
-                </Setter.Value>
-            </Setter>
-        </Style>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="..\Resources\Skins\ModernTheme.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+            <!-- Keep original FocusVisual key so code-behind doesn't break -->
+            <Style x:Key="MyFocusVisual">
+                <Setter Property="Control.Template">
+                    <Setter.Value>
+                        <ControlTemplate>
+                            <Rectangle Margin="-2" StrokeThickness="2"
+                                       Stroke="{StaticResource PrimaryBrush}"
+                                       StrokeDashArray="1 2"/>
+                        </ControlTemplate>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+        </ResourceDictionary>
     </Window.Resources>
-    <Grid Style="{DynamicResource styleBackground}">
+
+    <Grid>
         <Grid.RowDefinitions>
+            <!-- Page header -->
+            <RowDefinition Height="52"/>
+            <!-- Body -->
             <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
 
-        <Rectangle Grid.Row="0" Fill="white" RadiusX="14" RadiusY="14" Margin="10" Stroke="sc#1.000000, 0.250141, 0.333404, 0.884413" StrokeDashArray="2"/>
-        <Grid Grid.Row="1">
+        <!-- ── Page Header ── -->
+        <Border Grid.Row="0" Style="{StaticResource PageHeaderBorder}">
+            <Grid>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <TextBlock Text="🛒" FontSize="20" Margin="0,0,10,0"
+                               VerticalAlignment="Center"/>
+                    <TextBlock Text="Sale Entry"
+                               Style="{StaticResource PageHeaderText}"/>
+                </StackPanel>
+                <Button Content="✕"
+                        HorizontalAlignment="Right"
+                        Width="36" Height="36"
+                        Background="Transparent"
+                        BorderThickness="0"
+                        Foreground="#CCFFFFFF"
+                        FontSize="16" Cursor="Hand"
+                        Click="BtnClose_Click">
+                    <Button.Style>
+                        <Style TargetType="Button">
+                            <Setter Property="Template">
+                                <Setter.Value>
+                                    <ControlTemplate TargetType="Button">
+                                        <Border x:Name="bg" Background="{TemplateBinding Background}"
+                                                CornerRadius="6">
+                                            <ContentPresenter HorizontalAlignment="Center"
+                                                              VerticalAlignment="Center"/>
+                                        </Border>
+                                        <ControlTemplate.Triggers>
+                                            <Trigger Property="IsMouseOver" Value="True">
+                                                <Setter TargetName="bg" Property="Background" Value="#20FFFFFF"/>
+                                            </Trigger>
+                                        </ControlTemplate.Triggers>
+                                    </ControlTemplate>
+                                </Setter.Value>
+                            </Setter>
+                        </Style>
+                    </Button.Style>
+                </Button>
+            </Grid>
+        </Border>
 
+        <!-- ── Body ── -->
+        <Grid Grid.Row="1" Margin="16,12,16,12">
             <Grid.RowDefinitions>
-                <RowDefinition Height="50"/>
+                <!-- Bill header (top fields) -->
+                <RowDefinition Height="Auto"/>
+                <!-- Product entry strip -->
+                <RowDefinition Height="Auto"/>
+                <!-- Detail grid -->
                 <RowDefinition Height="*"/>
             </Grid.RowDefinitions>
-            <!-- BANNER -->
-            <Grid Height="45" Style="{DynamicResource styleBanner}"  Margin="16,16,16,0" Grid.Row="0">
 
-                <TextBlock 
-        FontSize="25" 
-        Padding="5,0,5,0" 
-        Text="Sale Entry" 
-        VerticalAlignment="Center" HorizontalAlignment="Center"  Height="40" Margin="0,0,0,0" />
-            </Grid>
+            <!-- ══════════════════════════════════════════════════════
+                 ROW 0  –  Bill Header Fields
+            ══════════════════════════════════════════════════════════ -->
+            <Border Grid.Row="0" Style="{StaticResource Card}" Margin="0,0,0,12">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="24"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="24"/>
+                        <ColumnDefinition Width="140"/>
+                    </Grid.ColumnDefinitions>
 
-            <Grid Grid.Row="1" Margin="5,0,5,5" >
-                <Rectangle Grid.Row="2" Style="{DynamicResource styleHomeContent}" RadiusX="14" RadiusY="14" Margin="10" Stroke="sc#1.000000, 0.250141, 0.333404, 0.884413" StrokeDashArray="0"/>
-
-                <Grid >
-                    <Grid.RowDefinitions>
-                        <RowDefinition Height="200"/>
-                        <RowDefinition Height="180"/>
-                        <RowDefinition Height="*"/>
-                    </Grid.RowDefinitions>
-                    <Rectangle Style="{DynamicResource styleHomeContent}"  Grid.Row="0" Margin="20" Stroke="#FF03031A" StrokeDashArray="1" StrokeThickness="1" />
-                    <Grid Grid.Row="0" HorizontalAlignment="Center" ShowGridLines="False" Margin="20" >
-
+                    <!-- Left column: Bill type + date + customer + phone -->
+                    <Grid Grid.Column="0">
                         <Grid.RowDefinitions>
-                            <RowDefinition Height="35"/>
-                            <RowDefinition Height="35"/>
-                            <RowDefinition Height="35"/>
-                            <RowDefinition Height="35"/>                          
-
-                        </Grid.RowDefinitions>
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="120"/>
-                            <ColumnDefinition Width="300"/>
-                            <ColumnDefinition Width="120"/>
-                            <ColumnDefinition Width="300"/>
-                            <ColumnDefinition Width="150*"/>
-                        </Grid.ColumnDefinitions>
-
-
-                        <TextBlock Name="lblProductCategory" Text="Product Category:" Visibility="Hidden" Grid.Row="0" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
-                        <TextBlock Name="lblDate" Text="Entry Date:" Grid.Row="1" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
-                        <TextBlock Name="lblCustomer" Text="Customer Name:" Grid.Row="2" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
-                        <TextBlock Name="lblAddress" Text="Address:" Grid.Row="3" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontSize="12" FontWeight="Bold" Visibility="Hidden" />
-                        <TextBlock Name="lblPlace" Text="Place:" Grid.Row="4" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontSize="12" FontWeight="Bold" Visibility="Hidden" />
-                        <TextBlock Name="lblPhone" Text="Phone:" Grid.Row="5" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontSize="12" FontWeight="Bold"  />
-
-                        <TextBox Height="23"  FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="txtCustomer"   Grid.Row="2" Grid.Column="1" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Width="250" MaxLength="100" TabIndex="3" />
-                        <TextBox Height="23" FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="txtAddress"   Grid.Row="3" Grid.Column="1" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Width="250" MaxLength="100" FontSize="12" FontWeight="Bold" TabIndex="4" Visibility="Hidden" />
-                        <TextBox Height="23" FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="txtplace"   Grid.Row="4" Grid.Column="1" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Width="250" MaxLength="100" FontSize="12" FontWeight="Bold" TabIndex="5" Visibility="Hidden" />
-                        <TextBox Height="23" FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="txtphone"   Grid.Row="5" Grid.Column="1" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Width="250" MaxLength="100" FontSize="12" FontWeight="Bold" TabIndex="5"  />
-                        <ComboBox Height="23" FocusVisualStyle="{DynamicResource MyFocusVisual}"  Grid.Row="2" Grid.Column="1" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Name="cmbCustomers" Width="280" DisplayMemberPath="LedgerName" SelectedValuePath="LedgerID" IsEditable="True" SelectionChanged="cmbCustomers_SelectionChanged" FontSize="12" FontWeight="Bold" TabIndex="3" />
-
-                        <ComboBox Height="23" Visibility="Hidden" Grid.Row="0" Grid.Column="1" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Name="cmbProductCategory" Width="200"  DisplayMemberPath="SectionName"  SelectedValuePath="SectionID" SelectionChanged="cmbProductCategory_SelectionChanged" FontSize="12" FontWeight="Bold" TabIndex="1" />
-                        <DatePicker FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="dtpTransactionDate" Grid.Row="1" Grid.Column="1" Width="200" Height="25" Margin="10,0,0,0" HorizontalAlignment="Left" FontSize="12" FontWeight="Bold" TabIndex="2" />
-
-                        <TextBlock Name="lblBillType" Text="Bill Type:" Grid.Row="0" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
-                        <TextBlock Name="lblBillNo" Text="Bill No.:" Grid.Row="0" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
-                        <TextBlock Name="lblMBillNo" Visibility="Hidden" Text="Manual Bill No.:" Grid.Row="2" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
-                        <TextBlock Name="lblTotAmt" Text="Total Amount:" Grid.Row="1" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
-                        <TextBlock Name="lbldis" Text="Discount:" Grid.Row="2" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
-                        <TextBlock Name="lblTax" Text="Tax:" Grid.Row="5" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontSize="12" FontWeight="Bold" Visibility="Hidden" />
-                        <TextBlock Name="lblNet" Text="Net Amount:" Grid.Row="3" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
-
-                        <ComboBox FocusVisualStyle="{DynamicResource MyFocusVisual}"  Height="23" Grid.Row="0" Grid.Column="1" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Name="cmbBillType" Width="200" SelectionChanged="cmbBillType_SelectionChanged" DisplayMemberPath="BillType" SelectedValuePath="id" FontSize="12" FontWeight="Bold" TabIndex="1">                            
-                            
-                        </ComboBox>
-
-
-                        <Popup Name="pdPopup">
-                            <Grid  Grid.Row="1" Grid.Column="0" Margin="14" >
-                                <Grid.RowDefinitions>
-                                    <RowDefinition  Height="200"/>
-                                    <RowDefinition Height="35"/>
-                                    <RowDefinition Height="28*" />
-                                </Grid.RowDefinitions>
-
-
-                                <DataGrid Margin="20,9,20,0" Name="attGrid1" MinHeight="200" Height="Auto" Width="Auto" AutoGenerateColumns="False" AreRowDetailsFrozen="False" VerticalAlignment="Top" CanUserAddRows="False" CanUserDeleteRows="True" RowBackground="#FFD3DEDE" AlternatingRowBackground="#FFFFFCFC" SelectedValuePath="PurchaseDetailsID" Grid.RowSpan="2" SelectionChanged="attGrid1_SelectionChanged" KeyDown="attGrid1_KeyDown">
-                                    <DataGrid.Columns>
-                                        <DataGridTextColumn IsReadOnly="True" Visibility="Hidden"  Header="Id" Binding="{Binding Path=PurchaseDetailsID}" />
-                                        <DataGridTextColumn IsReadOnly="True" Visibility="Hidden"  Header="Id" Binding="{Binding Path=ProductID}" />
-                                        <DataGridTextColumn  IsReadOnly="True" Header="Name" Width="200" Binding="{Binding Path=Product.ProductName}" />
-                                        <DataGridTextColumn  IsReadOnly="True" Header="MRP" Width="150" Binding="{Binding Path=MRP}" />
-                                        <DataGridTextColumn  IsReadOnly="True"   Header="Units" Width="80" Binding="{Binding Path=Size}" />
-                                        <DataGridTextColumn IsReadOnly="True"   Header="Sale Price" Width="80" Binding="{Binding Path=SalePrice}" />
-                                    </DataGrid.Columns>
-                                </DataGrid>
-                                <Button Grid.Row="1" Content="Exit" Height="24" HorizontalAlignment="Right"  Background="#83FFFFFF"   Name="btnCancel" VerticalAlignment="Top" Width="88"  Margin="0,10,13,0" FontSize="12" FontFamily="Verdana" FontWeight="Bold" TabIndex="4" Click="btnCancel_Click" />
-
-
-                            </Grid>
-                        </Popup>
-
-                        <Grid  Grid.Row="0" Grid.Column="3" VerticalAlignment="Center"  Margin="10,0,10,0">
-                            <StackPanel Orientation="Horizontal">
-                                <TextBox Name="txtbillPrefix" IsReadOnly="True" VerticalAlignment="Center"   Height="23"   Width="70" MaxLength="50" FontSize="12" FontWeight="Bold" />
-                            <TextBlock Name="lbltt" Text=" / " VerticalAlignment="Center" FontSize="12" FontWeight="Bold" />
-                                <TextBox Name="txtbillNo" IsReadOnly="True"  VerticalAlignment="Center"  Height="23"    Width="100" MaxLength="50" FontSize="12" FontWeight="Bold" />
-                            </StackPanel>
-                        </Grid>
-                        <TextBox FocusVisualStyle="{DynamicResource MyFocusVisual}" Visibility="Hidden"  Name="txtManulaBillNo" Height="23"  Grid.Row="2" Grid.Column="3" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Width="200" MaxLength="50" FontSize="12" FontWeight="Bold" TabIndex="7" />
-                        <TextBox FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="txtTotalAmount" IsReadOnly="True"   Height="23"  Grid.Row="1" Grid.Column="3" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Width="200" MaxLength="50" FontSize="12" FontWeight="Bold" />
-                        <TextBox FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="txtTotDiscount" Height="23"  Grid.Row="2" Grid.Column="3" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Width="200" MaxLength="50" FontSize="12" FontWeight="Bold" TabIndex="8" TextChanged="txtTotDiscount_TextChanged" />
-                        <TextBox FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="txtTotTaxAmount" IsReadOnly="True"   Height="23"  Grid.Row="5" Grid.Column="3" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Width="200" MaxLength="50" FontSize="12" FontWeight="Bold" Visibility="Hidden" />
-                        <TextBox FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="txtNetAmount" IsReadOnly="True"   Height="23"  Grid.Row="3" Grid.Column="3" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Width="200" MaxLength="50" FontSize="12" FontWeight="Bold" />
-                        
-                        <Grid  Grid.Column ="4" Grid.RowSpan ="4" HorizontalAlignment="Center"  VerticalAlignment="Center" >
-                            <Grid.RowDefinitions>
-                                <RowDefinition Height="50"></RowDefinition>
-                                <RowDefinition Height="50"></RowDefinition>
-                                <RowDefinition Height="50"></RowDefinition>
-                                
-                            </Grid.RowDefinitions>
-                            <Button Name="btnSave"  FocusVisualStyle="{DynamicResource MyFocusVisual}"  Background="#83FFFFFF"  Grid.Row  ="0"  Height="30" Width="120" Click="btnSave_Click" FontSize="14" FontWeight="Bold" TabIndex="19">_Save</Button>
-                            <Button Name="btnClear" FocusVisualStyle="{DynamicResource MyFocusVisual}"   Background="#83FFFFFF"  Grid.Row  ="1"  Height="30" Width="120" Click="btnClear_Click" FontSize="14" FontWeight="Bold" TabIndex="20">_Clear</Button>
-                            <Button Name="btnPrint"  FocusVisualStyle="{DynamicResource MyFocusVisual}"   Background="#83FFFFFF"  Grid.Row  ="2"  Height="30" Width="120" Click="btnPrint_Click" FontSize="14" FontWeight="Bold" TabIndex="21">_Print</Button>
-                            <Button Name="btnPrint1" Visibility="Hidden" FocusVisualStyle="{DynamicResource MyFocusVisual}"   Background="#83FFFFFF"  Grid.Row  ="3"  Height="30" Width="120" FontSize="14" FontWeight="Bold" TabIndex="21" Click="btnPrint1_Click">Print New</Button>
-
-                        </Grid>
-                        
-                      
-                        <TextBox Height="29" HorizontalAlignment="Left" Margin="239,3,0,0" Name="txtSaleDetailsID" VerticalAlignment="Top" Visibility="Hidden" Width="126" Grid.Column="3" Grid.ColumnSpan="2" Grid.Row="6" />
-                    </Grid>
-                    <Rectangle Style="{DynamicResource styleHomeContent}"  Grid.Row="1" Margin="20,0,20,0" Stroke="#FF03031A" StrokeDashArray="1" StrokeThickness="1" />
-                    <Grid Grid.Row="1"  HorizontalAlignment="Center" >
-                        <Grid.RowDefinitions>
-                            <RowDefinition Height="30" />
-                            <RowDefinition Height="30"/>
-                            <RowDefinition Height="30" />                            
-                            <RowDefinition Height="30"/>
-                            <RowDefinition Height="30"/>
-                            <RowDefinition Height="10*" />
-                        </Grid.RowDefinitions>
-                        <Grid.ColumnDefinitions >
-                            <ColumnDefinition Width="146"/>
-                            <ColumnDefinition Width="54" />
-                            <ColumnDefinition Width="300"/>
-                            <ColumnDefinition Width="200"/>
-                            <ColumnDefinition Width="200"/>
-                            <ColumnDefinition Width="200"/>
-
-                        </Grid.ColumnDefinitions>
-                        <TextBlock Name="lblBarcode" Text="Code" VerticalAlignment="Center" HorizontalAlignment="Center"  Margin="85,5,31,5" FontSize="12" FontWeight="Bold" />
-                        <TextBlock Name="lblProduct" Text="Product " Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Center"  Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
-                        <TextBlock Name="lblBatchNumber" Text="MRP" Grid.Column="4" VerticalAlignment="Center" HorizontalAlignment="Center"  Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
-                        <TextBlock Name="lblAvailabitems" Text="Available Stock" Grid.Column="5" VerticalAlignment="Center" HorizontalAlignment="Center"  Margin="5,5,5,5" FontWeight="Bold" Visibility="Hidden" />
-                        <TextBlock Name="lblQty" Text="Quantity" Grid.Row="2" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Center"  Margin="5,5,5,5" FontWeight="Bold" />
-
-                        <TextBox FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="txtBarcode" Height="23"  Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center"  Margin="15,0,5,0"   Width="180" MaxLength="50" TextChanged="txtBarcode_TextChanged" FontSize="12" FontWeight="Bold" TabIndex="9" KeyDown="txtBarcode_KeyDown" Grid.ColumnSpan="2" />
-                        <ComboBox FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="cmbProduct" Height="23" Grid.Row="1" Grid.Column="2" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Width="280"  DisplayMemberPath="ProductName"  SelectedValuePath="ProductID" IsEditable="True" SelectionChanged="cmbProduct_SelectionChanged" FontSize="12" FontWeight="Bold" TabIndex="10" KeyDown="cmbProduct_KeyDown" />
-                        <ComboBox FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="cmbModel" Height="23" Grid.Row="1" Grid.Column="4" IsEditable="True" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Width="180"  DisplayMemberPath="MRP" SelectedValuePath="MRP"  SelectionChanged="cmbModel_SelectionChanged" FontSize="12" FontWeight="Bold" TabIndex="12" LostFocus="cmbModel_LostFocus" />
-                        <ComboBox FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="cmbSize" Height="23" Grid.Row="1" IsEditable="True" Grid.Column="3" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0" Width="180"  DisplayMemberPath="SizeName" SelectedValuePath="SizeName" SelectionChanged="cmbSize_SelectionChanged" FontSize="12" FontWeight="Bold" TabIndex="11" KeyDown="cmbSize_KeyDown" />
-                        <TextBox FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="txtStockAvailable" Height="23"  IsReadOnly="True"  Grid.Row="1" Grid.Column="5" HorizontalAlignment="Left" VerticalAlignment="Center"  Margin="10,0,0,0"   Width="180" MaxLength="50" FontSize="12" FontWeight="Bold" Visibility="Hidden" />
-
-                        
-                        <TextBlock Name="lblSalePrice" Text="Sale Price" Grid.Row="2" VerticalAlignment="Center" HorizontalAlignment="Center"  Margin="71,5,17,5" FontWeight="Bold" />
-                        <TextBlock Name="lblSize" Text="Measurement" Grid.Column="3" VerticalAlignment="Center" HorizontalAlignment="Center"  Margin="5,5,5,5" FontSize="12" FontWeight="Bold" />
-                        <TextBlock Name="lblDisc11" Text="Discount" Grid.Row="4" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Center"  Margin="5,5,5,5" FontWeight="Bold" Visibility="Hidden" />
-                        <TextBox Name="txtQuantity" Height="23"  Grid.Row="3" Grid.Column="2" HorizontalAlignment="Center"  VerticalAlignment="Center"  Margin="10,0,0,0"   Width="180" MaxLength="50" FontSize="12" FontWeight="Bold" TabIndex="14" KeyDown="txtQuantity_KeyDown" TextChanged="txtQuantity_TextChanged" />
-
-                        <ComboBox FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="cmbSalePrice" Height="23" Grid.Row="3" IsEditable="True" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center"  Margin="10,0,0,0" Width="130"  DisplayMemberPath="SalePrice" SelectedValuePath="SalePrice"  FontSize="12" FontWeight="Bold" TabIndex="13" />
-                        <TextBox FocusVisualStyle="{DynamicResource MyFocusVisual}" Visibility="Hidden" Name="txtSalePrice" Height="23"  Grid.Row="3" HorizontalAlignment="Center" VerticalAlignment="Center"  Margin="15,1,5,5"   Width="180" MaxLength="50" FontSize="12" FontWeight="Bold" TabIndex="13" KeyDown="txtSalePrice_KeyDown" Grid.ColumnSpan="2" />
-                        
-                        <TextBlock Name="lblDis1" Visibility="Hidden"   Text="%" Grid.Row="4" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Right"    Margin="0,0,30,0" />
-                        <TextBox FocusVisualStyle="{DynamicResource MyFocusVisual}" Visibility="Hidden"  Name="txtDiscountAmount"   Height="23"  Grid.Row="3" Grid.Column="2" HorizontalAlignment="Right"  VerticalAlignment="Center"  Margin="10,0,0,0"   Width="100" MaxLength="50" FontSize="12" FontWeight="Bold" />
-                        
-                        <TextBox FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="txtItemTax" Height="23" Grid.Row="4" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center"  Margin="10,0,0,0"   Width="60" MaxLength="50" FontSize="12" FontWeight="Bold" Visibility="Hidden" />
-                        
-                        
-                        
-                        <Grid Grid.Row="2" Grid.Column="3" Grid.RowSpan="2" Grid.ColumnSpan="3" VerticalAlignment="Center" HorizontalAlignment="Center"  >
-                            <Grid>
-                                <Grid.RowDefinitions >
-                                    <RowDefinition Height="30"/>
-                                    <RowDefinition Height="30*"/>
-                                </Grid.RowDefinitions>
-                                <Grid.ColumnDefinitions >
-                                    <ColumnDefinition Width="260"/>
-                                    <ColumnDefinition Width="260*"/>
-                                </Grid.ColumnDefinitions>
-                                <TextBlock Grid.Row="0" Grid.Column="0"  Margin="5,5,5,5" VerticalAlignment="Center" Name="lblserial" HorizontalAlignment="Center" Text="Discount" FontWeight="Bold" ></TextBlock>
-                                
-                                <TextBox Grid.Row="1" Margin="5,4,5,3" Name="txtDesc" Height="23" Width="100" MaxLength="200" FontWeight="Bold" TabIndex="15" KeyDown="txtDesc_KeyDown" TextChanged="txtDesc_TextChanged" LostFocus="txtDesc_LostFocus" />
-                                <TextBlock Grid.Row="0" Grid.Column="1"  Margin="5,5,5,5" VerticalAlignment="Center" HorizontalAlignment="Center"  Name="lblIme" Text="Disc Value" FontWeight="Bold" ></TextBlock>
-                                <TextBox Grid.Row="1" Grid.Column="2"  Margin="5,5,5,5" Visibility="Hidden" Name="txtIME" Height="23" Width="250" MaxLength="200" FontWeight="Bold" TabIndex="16" KeyDown="txtIME_KeyDown"  />
-                                <TextBox FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="txtDiscount" Height="23" Grid.Row="1" Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center"  Margin="10,0,0,0"   Width="100" MaxLength="50" FontSize="12" FontWeight="Bold" TabIndex="16" />
-                            </Grid>
-                            
-                            
-                        </Grid>
-
-                        <Grid Grid.Row="5" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Center"  >
-                            <StackPanel Orientation="Horizontal">
-                              
-                            </StackPanel>
-                        </Grid>
-
-
-                        <Grid Grid.Row="4" Grid.Column="3" VerticalAlignment="Bottom" Grid.ColumnSpan="3" HorizontalAlignment="Right">
-                            <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="150"/>
-                                <ColumnDefinition Width="150"/>
-                                <ColumnDefinition Width="150"/>
-                            </Grid.ColumnDefinitions>
-                            <Button FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="btnAdd"  Background="#83FFFFFF" Height="30" Width="120" Click="btnAdd_Click" FontSize="14" FontWeight="Bold" TabIndex="15" Margin="15,0,15,-6">_Add</Button>
-                            <Button FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="btnDelete"  Background="#83FFFFFF"  Grid.Column ="1"  Height="30" Width="120" Click="btnDelete_Click" FontSize="14" FontWeight="Bold" TabIndex="16">Delete</Button>
-                            <Button FocusVisualStyle="{DynamicResource MyFocusVisual}"  Name="btnclearProduct"  Background="#83FFFFFF"  Grid.Column ="2"  Height="30" Width="120" FontSize="14" FontWeight="Bold" TabIndex="18" Click="btnclearProduct_Click">Clear</Button>
-                        </Grid>
-                    </Grid>
-
-                    <Grid Grid.Row="2">
-                        <Grid.RowDefinitions>
-                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="12"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="12"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="12"/>
+                            <RowDefinition Height="Auto"/>
                         </Grid.RowDefinitions>
 
+                        <TextBlock Grid.Row="0" Text="Bill Type"
+                                   Style="{StaticResource FormLabel}"/>
+                        <ComboBox Grid.Row="0" Grid.RowSpan="1"
+                                  Name="cmbBillType"
+                                  Margin="0,18,0,0"
+                                  DisplayMemberPath="BillType"
+                                  SelectedValuePath="id"
+                                  SelectionChanged="cmbBillType_SelectionChanged"
+                                  FocusVisualStyle="{StaticResource MyFocusVisual}"
+                                  TabIndex="1"/>
 
+                        <TextBlock Grid.Row="2" Text="Entry Date"
+                                   Style="{StaticResource FormLabel}"/>
+                        <DatePicker Grid.Row="2" Grid.RowSpan="1"
+                                    Name="dtpTransactionDate"
+                                    Margin="0,18,0,0"
+                                    FocusVisualStyle="{StaticResource MyFocusVisual}"
+                                    TabIndex="2"/>
 
-                        <DataGrid Margin="20,10,20,0" Name="attGrid" MinHeight="300" Height="Auto" Width="Auto" AutoGenerateColumns="False" AreRowDetailsFrozen="False" VerticalAlignment="Top" CanUserAddRows="False" CanUserDeleteRows="True" Grid.ColumnSpan="2" RowBackground="#FFD3DEDE" AlternatingRowBackground="#FFFFFCFC" SelectedValuePath="Sno" SelectionChanged="attGrid_SelectionChanged">
-                            <DataGrid.Columns>
-                                <DataGridTextColumn IsReadOnly="True" Visibility="Hidden"  Header="Id" Binding="{Binding Path=SaleDetailsID}" />
-                                <DataGridTextColumn IsReadOnly="True" Visibility="Hidden"  Header="Id" Binding="{Binding Path=ProductID}" />
-                                <DataGridTextColumn IsReadOnly="True" Visibility="Hidden"  Header="Code" Binding="{Binding Path=BarCode}" />
-                                <DataGridTextColumn IsReadOnly="True"  Header="S.No" Width="50" Binding="{Binding Path=Sno}" />
-                                <DataGridTextColumn  IsReadOnly="True" Header="Item" Width="200" Binding="{Binding Path=ProductName}" />
-                                <DataGridTextColumn  IsReadOnly="True"   Header="Measurement" Width="100" Binding="{Binding Path=Size}" />
-                                <DataGridTextColumn  IsReadOnly="True" Header="MRP" Width="80" Binding="{Binding Path=MRP}" />                                
-                                <DataGridTextColumn IsReadOnly="True"   Header="Sale Price" Width="80" Binding="{Binding Path=SalePrice}" />
-                                <DataGridTextColumn IsReadOnly="True"   Header="Quantity" Width="70" Binding="{Binding Path=Quantity}" />
-                                <DataGridTextColumn  IsReadOnly="True"  Header="Amount" Width="80" Binding="{Binding Path=Amount}" />                                
-                                <DataGridTextColumn  IsReadOnly="True"  Header="Discount" Width="80" Binding="{Binding Path=DiscountAmount}" />
-                                <DataGridTextColumn  IsReadOnly="True"  Header="Net Amount" Width="80" Binding="{Binding Path=NetAmount}" />
-                                <DataGridTextColumn  IsReadOnly="True"  Header="Code" Width="100" Binding="{Binding Path=BarCode}" Visibility="Hidden" />
+                        <TextBlock Grid.Row="4" Text="Customer Name"
+                                   Style="{StaticResource FormLabel}"/>
+                        <ComboBox Grid.Row="4" Grid.RowSpan="1"
+                                  Name="cmbCustomers"
+                                  Margin="0,18,0,0"
+                                  DisplayMemberPath="LedgerName"
+                                  SelectedValuePath="LedgerID"
+                                  IsEditable="True"
+                                  SelectionChanged="cmbCustomers_SelectionChanged"
+                                  FocusVisualStyle="{StaticResource MyFocusVisual}"
+                                  TabIndex="3"/>
 
-                            </DataGrid.Columns>
-                        </DataGrid>
-
+                        <TextBlock Grid.Row="6" Text="Phone"
+                                   Style="{StaticResource FormLabel}"/>
+                        <TextBox Grid.Row="6" Grid.RowSpan="1"
+                                 Name="txtphone"
+                                 Margin="0,18,0,0"
+                                 MaxLength="100"
+                                 FocusVisualStyle="{StaticResource MyFocusVisual}"
+                                 TabIndex="5"/>
                     </Grid>
 
+                    <!-- Right column: Bill no + amounts -->
+                    <Grid Grid.Column="2">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="12"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="12"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="12"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+
+                        <!-- Bill No. -->
+                        <TextBlock Grid.Row="0" Text="Bill No."
+                                   Style="{StaticResource FormLabel}"/>
+                        <StackPanel Grid.Row="0" Grid.RowSpan="1"
+                                    Orientation="Horizontal"
+                                    Margin="0,18,0,0">
+                            <TextBox Name="txtbillPrefix" IsReadOnly="True"
+                                     Width="70" MaxLength="50" TabIndex="6"/>
+                            <TextBlock Text=" / " VerticalAlignment="Center"
+                                       Margin="4,0" Foreground="#94A3B8"
+                                       TextTrimming="None"/>
+                            <TextBox Name="txtbillNo" IsReadOnly="True"
+                                     Width="100" MaxLength="50" TabIndex="7"/>
+                        </StackPanel>
+
+                        <!-- Total Amount -->
+                        <TextBlock Grid.Row="2" Text="Total Amount"
+                                   Style="{StaticResource FormLabel}"/>
+                        <TextBox Grid.Row="2" Grid.RowSpan="1"
+                                 Name="txtTotalAmount" IsReadOnly="True"
+                                 Margin="0,18,0,0"
+                                 MaxLength="50" TabIndex="8"/>
+
+                        <!-- Discount -->
+                        <TextBlock Grid.Row="4" Text="Discount"
+                                   Style="{StaticResource FormLabel}"/>
+                        <TextBox Grid.Row="4" Grid.RowSpan="1"
+                                 Name="txtTotDiscount"
+                                 Margin="0,18,0,0"
+                                 MaxLength="50" TabIndex="9"
+                                 TextChanged="txtTotDiscount_TextChanged"/>
+
+                        <!-- Net Amount -->
+                        <TextBlock Grid.Row="6" Text="Net Amount"
+                                   Style="{StaticResource FormLabel}"/>
+                        <TextBox Grid.Row="6" Grid.RowSpan="1"
+                                 Name="txtNetAmount" IsReadOnly="True"
+                                 Margin="0,18,0,0"
+                                 MaxLength="50" TabIndex="10"
+                                 FontWeight="Bold" FontSize="15"
+                                 Foreground="{StaticResource PrimaryBrush}"/>
+                    </Grid>
+
+                    <!-- Action buttons column -->
+                    <StackPanel Grid.Column="4"
+                                VerticalAlignment="Center"
+                                HorizontalAlignment="Center">
+                        <Button Name="btnSave" Content="_Save"
+                                Width="120" Margin="0,0,0,10"
+                                Style="{StaticResource SuccessButton}"
+                                FocusVisualStyle="{StaticResource MyFocusVisual}"
+                                Click="btnSave_Click" TabIndex="19"/>
+                        <Button Name="btnClear" Content="_Clear"
+                                Width="120" Margin="0,0,0,10"
+                                Style="{StaticResource SecondaryButton}"
+                                FocusVisualStyle="{StaticResource MyFocusVisual}"
+                                Click="btnClear_Click" TabIndex="20"/>
+                        <Button Name="btnPrint" Content="_Print"
+                                Width="120" Margin="0,0,0,10"
+                                Style="{StaticResource SecondaryButton}"
+                                FocusVisualStyle="{StaticResource MyFocusVisual}"
+                                Click="btnPrint_Click" TabIndex="21"/>
+                        <Button Name="btnPrint1" Content="Print New"
+                                Width="120" Visibility="Hidden"
+                                Style="{StaticResource SecondaryButton}"
+                                FocusVisualStyle="{StaticResource MyFocusVisual}"
+                                Click="btnPrint1_Click" TabIndex="22"/>
+                    </StackPanel>
+
+                    <!-- Hidden fields -->
+                    <TextBox Name="txtSaleDetailsID" Visibility="Hidden"
+                             Grid.Column="4"/>
+                    <TextBox Name="txtAddress"    Visibility="Hidden" MaxLength="200"
+                             Grid.Column="0"/>
+                    <TextBox Name="txtplace"      Visibility="Hidden" MaxLength="200"
+                             Grid.Column="0"/>
+                    <TextBox Name="txtManulaBillNo" Visibility="Hidden" MaxLength="50"
+                             Grid.Column="2"/>
+                    <TextBox Name="txtTotTaxAmount" IsReadOnly="True"
+                             Visibility="Hidden" MaxLength="50" Grid.Column="2"/>
+                    <ComboBox Name="cmbProductCategory" Visibility="Hidden"
+                              DisplayMemberPath="SectionName"
+                              SelectedValuePath="SectionID"
+                              SelectionChanged="cmbProductCategory_SelectionChanged"
+                              Grid.Column="0"/>
                 </Grid>
+            </Border>
 
-            </Grid>
+            <!-- ══════════════════════════════════════════════════════
+                 ROW 1  –  Product Entry Strip
+            ══════════════════════════════════════════════════════════ -->
+            <Border Grid.Row="1" Style="{StaticResource Card}" Margin="0,0,0,12">
+
+                <!-- Product lookup popup -->
+                <Popup Name="pdPopup" Placement="Bottom" AllowsTransparency="True">
+                    <Border Background="White"
+                            BorderBrush="{StaticResource BorderBrush}"
+                            BorderThickness="1" CornerRadius="8"
+                            Padding="12">
+                        <Border.Effect>
+                            <DropShadowEffect BlurRadius="12" ShadowDepth="3"
+                                              Direction="270" Color="#1A000000" Opacity="0.15"/>
+                        </Border.Effect>
+                        <Grid Width="560">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="220"/>
+                                <RowDefinition Height="Auto"/>
+                            </Grid.RowDefinitions>
+                            <DataGrid Name="attGrid1" Grid.Row="0"
+                                      AutoGenerateColumns="False"
+                                      CanUserAddRows="False"
+                                      SelectedValuePath="PurchaseDetailsID"
+                                      SelectionChanged="attGrid1_SelectionChanged"
+                                      KeyDown="attGrid1_KeyDown">
+                                <DataGrid.Columns>
+                                    <DataGridTextColumn Visibility="Hidden" Header="Id"
+                                                        Binding="{Binding PurchaseDetailsID}"/>
+                                    <DataGridTextColumn Visibility="Hidden" Header="PID"
+                                                        Binding="{Binding ProductID}"/>
+                                    <DataGridTextColumn IsReadOnly="True" Header="Name" Width="200"
+                                                        Binding="{Binding Product.ProductName}"/>
+                                    <DataGridTextColumn IsReadOnly="True" Header="MRP" Width="100"
+                                                        Binding="{Binding MRP}"/>
+                                    <DataGridTextColumn IsReadOnly="True" Header="Units" Width="80"
+                                                        Binding="{Binding Size}"/>
+                                    <DataGridTextColumn IsReadOnly="True" Header="Sale Price" Width="90"
+                                                        Binding="{Binding SalePrice}"/>
+                                </DataGrid.Columns>
+                            </DataGrid>
+                            <Button Grid.Row="1" Content="Exit"
+                                    HorizontalAlignment="Right"
+                                    Width="80" Height="30" Margin="0,8,0,0"
+                                    Style="{StaticResource SecondaryButton}"
+                                    Click="btnCancel_Click"/>
+                        </Grid>
+                    </Border>
+                </Popup>
+
+                <!-- Entry strip -->
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="12"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- Row 0: Barcode + Product + Measurement + MRP -->
+                    <Grid Grid.Row="0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="180"/>
+                            <ColumnDefinition Width="16"/>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="16"/>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="160"/>
+                            <ColumnDefinition Width="16"/>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="160"/>
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Grid.Column="0" Text="Code"
+                                   Style="{StaticResource FormLabel}"
+                                   VerticalAlignment="Center" Margin="0,0,8,0"/>
+                        <TextBox Grid.Column="1" Name="txtBarcode"
+                                 MaxLength="50" TabIndex="9"
+                                 FocusVisualStyle="{StaticResource MyFocusVisual}"
+                                 TextChanged="txtBarcode_TextChanged"
+                                 KeyDown="txtBarcode_KeyDown"/>
+
+                        <TextBlock Grid.Column="3" Text="Product"
+                                   Style="{StaticResource FormLabel}"
+                                   VerticalAlignment="Center" Margin="0,0,8,0"/>
+                        <ComboBox Grid.Column="4" Name="cmbProduct"
+                                  DisplayMemberPath="ProductName"
+                                  SelectedValuePath="ProductID"
+                                  IsEditable="True" TabIndex="10"
+                                  FocusVisualStyle="{StaticResource MyFocusVisual}"
+                                  SelectionChanged="cmbProduct_SelectionChanged"
+                                  KeyDown="cmbProduct_KeyDown"/>
+
+                        <TextBlock Grid.Column="6" Text="Measurement"
+                                   Style="{StaticResource FormLabel}"
+                                   VerticalAlignment="Center" Margin="0,0,8,0"/>
+                        <ComboBox Grid.Column="7" Name="cmbSize"
+                                  DisplayMemberPath="SizeName"
+                                  SelectedValuePath="SizeName"
+                                  IsEditable="True" TabIndex="11"
+                                  FocusVisualStyle="{StaticResource MyFocusVisual}"
+                                  SelectionChanged="cmbSize_SelectionChanged"
+                                  KeyDown="cmbSize_KeyDown"/>
+
+                        <TextBlock Grid.Column="9" Text="MRP"
+                                   Style="{StaticResource FormLabel}"
+                                   VerticalAlignment="Center" Margin="0,0,8,0"/>
+                        <ComboBox Grid.Column="10" Name="cmbModel"
+                                  DisplayMemberPath="MRP"
+                                  SelectedValuePath="MRP"
+                                  IsEditable="True" TabIndex="12"
+                                  FocusVisualStyle="{StaticResource MyFocusVisual}"
+                                  SelectionChanged="cmbModel_SelectionChanged"
+                                  LostFocus="cmbModel_LostFocus"/>
+                    </Grid>
+
+                    <!-- Row 2: Sale Price + Quantity + Discount + Add/Delete -->
+                    <Grid Grid.Row="2">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="140"/>
+                            <ColumnDefinition Width="16"/>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="140"/>
+                            <ColumnDefinition Width="16"/>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="140"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Grid.Column="0" Text="Sale Price"
+                                   Style="{StaticResource FormLabel}"
+                                   VerticalAlignment="Center" Margin="0,0,8,0"/>
+                        <ComboBox Grid.Column="1" Name="cmbSalePrice"
+                                  DisplayMemberPath="SalePrice"
+                                  SelectedValuePath="SalePrice"
+                                  IsEditable="True" TabIndex="13"
+                                  FocusVisualStyle="{StaticResource MyFocusVisual}"/>
+
+                        <TextBlock Grid.Column="3" Text="Quantity"
+                                   Style="{StaticResource FormLabel}"
+                                   VerticalAlignment="Center" Margin="0,0,8,0"/>
+                        <TextBox Grid.Column="4" Name="txtQuantity"
+                                 MaxLength="50" TabIndex="14"
+                                 KeyDown="txtQuantity_KeyDown"
+                                 TextChanged="txtQuantity_TextChanged"/>
+
+                        <TextBlock Grid.Column="6" Text="Discount"
+                                   Style="{StaticResource FormLabel}"
+                                   VerticalAlignment="Center" Margin="0,0,8,0"/>
+                        <TextBox Grid.Column="7" Name="txtDesc"
+                                 MaxLength="200" TabIndex="15"
+                                 KeyDown="txtDesc_KeyDown"
+                                 TextChanged="txtDesc_TextChanged"
+                                 LostFocus="txtDesc_LostFocus"/>
+
+                        <!-- Hidden fields kept for code-behind compatibility -->
+                        <TextBox Name="txtSalePrice"   Visibility="Hidden" MaxLength="50"
+                                 Grid.Column="1" TabIndex="13"
+                                 KeyDown="txtSalePrice_KeyDown"/>
+                        <TextBox Name="txtDiscount"    Visibility="Hidden" MaxLength="50"
+                                 Grid.Column="7" TabIndex="16"/>
+                        <TextBox Name="txtDiscountAmount" Visibility="Hidden"
+                                 MaxLength="50" Grid.Column="7"/>
+                        <TextBox Name="txtIME"         Visibility="Hidden" MaxLength="200"
+                                 Grid.Column="7"/>
+                        <TextBox Name="txtItemTax"     Visibility="Hidden" MaxLength="50"
+                                 Grid.Column="7"/>
+                        <TextBox Name="txtStockAvailable" IsReadOnly="True"
+                                 Visibility="Hidden" MaxLength="50" Grid.Column="1"/>
+
+                        <!-- Add / Delete / Clear buttons -->
+                        <StackPanel Grid.Column="9" Orientation="Horizontal"
+                                    VerticalAlignment="Bottom">
+                            <Button Name="btnAdd"   Content="_Add"
+                                    Width="90" Margin="0,0,8,0"
+                                    Style="{StaticResource SuccessButton}"
+                                    FocusVisualStyle="{StaticResource MyFocusVisual}"
+                                    Click="btnAdd_Click" TabIndex="17"/>
+                            <Button Name="btnDelete" Content="Delete"
+                                    Width="90" Margin="0,0,8,0"
+                                    Style="{StaticResource DangerButton}"
+                                    FocusVisualStyle="{StaticResource MyFocusVisual}"
+                                    Click="btnDelete_Click" TabIndex="18"/>
+                            <Button Name="btnclearProduct" Content="Clear"
+                                    Width="90"
+                                    Style="{StaticResource GhostButton}"
+                                    FocusVisualStyle="{StaticResource MyFocusVisual}"
+                                    Click="btnclearProduct_Click" TabIndex="19"/>
+                        </StackPanel>
+                    </Grid>
+                </Grid>
+            </Border>
+
+            <!-- ══════════════════════════════════════════════════════
+                 ROW 2  –  Sale Details DataGrid
+            ══════════════════════════════════════════════════════════ -->
+            <Border Grid.Row="2" Style="{StaticResource Card}" Padding="0">
+                <DataGrid Name="attGrid"
+                          BorderThickness="0"
+                          Margin="0"
+                          SelectedValuePath="Sno"
+                          SelectionChanged="attGrid_SelectionChanged">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Visibility="Hidden" Header="Id"
+                                            Binding="{Binding SaleDetailsID}"/>
+                        <DataGridTextColumn Visibility="Hidden" Header="PID"
+                                            Binding="{Binding ProductID}"/>
+                        <DataGridTextColumn Visibility="Hidden" Header="Code"
+                                            Binding="{Binding BarCode}"/>
+                        <DataGridTextColumn IsReadOnly="True" Header="S.No"
+                                            Width="50" Binding="{Binding Sno}"/>
+                        <DataGridTextColumn IsReadOnly="True" Header="Item"
+                                            Width="*" Binding="{Binding ProductName}"/>
+                        <DataGridTextColumn IsReadOnly="True" Header="Measurement"
+                                            Width="110" Binding="{Binding Size}"/>
+                        <DataGridTextColumn IsReadOnly="True" Header="MRP"
+                                            Width="80" Binding="{Binding MRP}"/>
+                        <DataGridTextColumn IsReadOnly="True" Header="Sale Price"
+                                            Width="90" Binding="{Binding SalePrice}">
+                            <DataGridTextColumn.ElementStyle>
+                                <Style TargetType="TextBlock">
+                                    <Setter Property="HorizontalAlignment" Value="Right"/>
+                                </Style>
+                            </DataGridTextColumn.ElementStyle>
+                        </DataGridTextColumn>
+                        <DataGridTextColumn IsReadOnly="True" Header="Qty"
+                                            Width="70" Binding="{Binding Quantity}"/>
+                        <DataGridTextColumn IsReadOnly="True" Header="Amount"
+                                            Width="90" Binding="{Binding Amount}">
+                            <DataGridTextColumn.ElementStyle>
+                                <Style TargetType="TextBlock">
+                                    <Setter Property="HorizontalAlignment" Value="Right"/>
+                                </Style>
+                            </DataGridTextColumn.ElementStyle>
+                        </DataGridTextColumn>
+                        <DataGridTextColumn IsReadOnly="True" Header="Discount"
+                                            Width="80" Binding="{Binding DiscountAmount}"/>
+                        <DataGridTextColumn IsReadOnly="True" Header="Net Amount"
+                                            Width="90" Binding="{Binding NetAmount}">
+                            <DataGridTextColumn.ElementStyle>
+                                <Style TargetType="TextBlock">
+                                    <Setter Property="HorizontalAlignment" Value="Right"/>
+                                    <Setter Property="FontWeight" Value="SemiBold"/>
+                                </Style>
+                            </DataGridTextColumn.ElementStyle>
+                        </DataGridTextColumn>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Border>
 
         </Grid>
-
     </Grid>
 </Window>

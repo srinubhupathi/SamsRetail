@@ -21,7 +21,6 @@ namespace SAMSClient
         public SAMSLogin()
         {
             InitializeComponent();
-            this.ApplySkin();
         }
 
         private void btnLogin_Click(object sender, RoutedEventArgs e)

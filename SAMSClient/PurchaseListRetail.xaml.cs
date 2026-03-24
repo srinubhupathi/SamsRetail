@@ -99,5 +99,10 @@ namespace SAMSClient
             MessageBox.Show(msg);
             cu = null;
         }
+
+        private void BtnClose_Click(object sender, RoutedEventArgs e)
+        {
+            this.Close();
+        }
     }
 }

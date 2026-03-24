@@ -1,231 +1,179 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
+using System;
 using System.Windows;
 using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Navigation;
-using System.Windows.Shapes;
 using System.Windows.Threading;
-using System.Configuration;
+
 namespace SAMSClient
 {
-    /// <summary>
-    /// Interaction logic for MainWindow.xaml
-    /// </summary>
     public partial class MainWindowRetail : Window
     {
-        private DispatcherTimer dispatcherTimer;
-        int cnt = 0;
-        int imgCnt=5;
+        private DispatcherTimer _clock;
 
         public MainWindowRetail()
         {
-            try
-            {
-                InitializeComponent();
-
-                BusinessBanner.Text = App.businessData.BusinessName;
-            }
-            catch (Exception ex)
-            {
-                //Debug.WriteLine("CTOR Exception: " + ex.Message);
-            }
-            this.ApplySkin();
-
-        }
-
-        
-
-        private void MenuItem_Click(object sender, RoutedEventArgs e)
-        {
-            try
-            {
-                MenuItem m = (MenuItem)sender;
-                //MessageBox.Show(m.Tag.ToString());
-                switch (m.Tag.ToString())
-                {
-                    case "1":
-                        {
-                            //SalePage sPage = new SalePage();
-                            //sPage.ShowDialog();
-
-                            SalePageRetail sPage = new SalePageRetail();
-                            sPage.ShowDialog();
-                            
-                            break;
-                        }
-                    case "2":
-                        {
-                            SalePageList sPage = new SalePageList();
-                            sPage.ShowDialog();
-                            break;
-                        }
-                
-                    case "3":
-                        {
-                            //PurchasePage purchPage = new PurchasePage();
-                            //purchPage.ShowDialog();
-                            PurchasePageRetail purchPage = new PurchasePageRetail();
-                            purchPage.ShowDialog();
-                            break;
-                        }
-                    case "4":
-                        {
-                            PurchaseList purchList = new PurchaseList();
-                            purchList.ShowDialog();
-                            break;
-                        }
-                    case "5":
-                        {
-                            VourcherPage vPage = new VourcherPage();
-                            vPage.voucherType  = 1;
-                            vPage.ShowDialog();
-                            break;
-                        }
-                    case "6":
-                        {
-                            VourcherPage vPage1 = new VourcherPage();
-                            vPage1.voucherType = 2;
-                            vPage1.ShowDialog();
-                            break;
-                        }
-
-                    case "9":
-                        {
-                            AccountsPage acctPage = new AccountsPage();
-                            acctPage.ShowDialog();
-                            break;
-                        }
-                    case "10":
-                        {
-                            ProductsPage prodPage = new ProductsPage();
-                            prodPage.ShowDialog();
-                            break;
-                        }
-                    case "11":
-                        {
-                            ProductGroupPage prodGroupPage = new ProductGroupPage();
-                            prodGroupPage.ShowDialog();
-                            break;
-                        }
-
-                    case "12":
-                        {
-                            ReportsPage rpPage = new ReportsPage();
-                            rpPage.ShowDialog();
-                            break;
-                        }
-                    case "21":
-                        {
-                            //ServicePage sPage = new ServicePage();
-                            //sPage.ShowDialog();
-                            break;
-                        }
-                    case "22":
-                        {
-                            //ServicePageList sPage = new ServicePageList();
-                       //     sPage.ShowDialog();
-                            break;
-                        }
-           
-
-
-
-
-                }
-            }
-            catch(Exception ex)
-            {
-            }
-  
-        }
-
-        void ApplySkin()
-        {
-
-            var rd = new ResourceDictionary();
-
-
-            string uriSkin = ".\\Resources\\Skins\\" + System.Configuration.ConfigurationManager.AppSettings["SkinName"].ToString() + ".xaml"; 
-            rd.MergedDictionaries.Add(Application.LoadComponent(new Uri(uriSkin, UriKind.Relative)) as ResourceDictionary);
-            Application.Current.Resources = rd;
-
-            
-        }
-
-        private void button1_Click(object sender, RoutedEventArgs e)
-        {
-            
-            
+            InitializeComponent();
         }
 
         private void Window_Loaded(object sender, RoutedEventArgs e)
         {
-            //dispatcherTimer = new DispatcherTimer();
-            //dispatcherTimer.Tick += new EventHandler(dispatcherTimer_Tick);
-            //dispatcherTimer.Interval = new TimeSpan(0, 0, 2);
-            //dispatcherTimer.Start();
-            
-        }
-
-        private void dispatcherTimer_Tick(object sender, EventArgs e)
-        {
-            string imagepath = "";
-            switch (cnt)
+            // Set business name in sidebar
+            try
             {
-                case 0:
-                    {
-                        imagepath = "Images/Image1.jpg";
-                        break;
-                    }
-                case 1:
-                    {
-                        imagepath = "Images/Image2.jpg";
-                        break;
-                    }
-                case 2:
-                    {
-                        imagepath = "Images/Image3.jpg";
-                        break;
-                    }
-                case 3:
-                    {
-                        imagepath = "Images/Image4.jpg";
-                        break;
-                    }
-                case 4:
-                    {
-                        imagepath = "Images/Image5.jpg";
-                        break;
-                    }
+                if (App.businessData != null)
+                {
+                    BusinessBanner.Text = App.businessData.BusinessName;
+                }
             }
+            catch { }
 
-            //BitmapImage b1 = new BitmapImage();
-            //b1.BeginInit();
-            //b1.UriSource = new Uri(imagepath, UriKind.Relative);
-            //b1.EndInit();
-           // Img.Stretch = Stretch.Fill;
-           // Img.Source = b1;
+            // Set user display name
+            try
+            {
+                string user = App.UserName ?? "User";
+                lblUserName.Text = user;
+                UserInitials.Text = user.Length > 0 ? user[0].ToString().ToUpper() : "U";
+                TopBarInitials.Text = UserInitials.Text;
+            }
+            catch { }
 
-            //cnt = ++cnt % 5;
+            // Start clock
+            _clock = new DispatcherTimer { Interval = TimeSpan.FromSeconds(1) };
+            _clock.Tick += (s, a) => lblClock.Text = DateTime.Now.ToString("hh:mm:ss tt");
+            _clock.Start();
+            lblClock.Text = DateTime.Now.ToString("hh:mm:ss tt");
+
+            // Navigate to dashboard as home page
+            NavigateToDashboard();
         }
 
-        private void button1_Click_1(object sender, RoutedEventArgs e)
+        // ── Sidebar: Dashboard button ──────────────────────────────────
+        private void NavDashboard_Click(object sender, RoutedEventArgs e)
         {
-            SalePageRetail sPage = new SalePageRetail();
-            sPage.ShowDialog();
+            NavigateToDashboard();
         }
 
-        private void button2_Click(object sender, RoutedEventArgs e)
+        private void NavigateToDashboard()
         {
-            SalePageList sPage = new SalePageList();
-            sPage.ShowDialog();
-        }        
+            lblPageTitle.Text = "Dashboard";
+            HighlightNav(btnNavDashboard);
+            var dashboard = new DashboardPage();
+            MainFrame.Navigate(dashboard);
+        }
+
+        // ── Sidebar: Generic menu navigation ──────────────────────────
+        private void NavMenu_Click(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                string tag = ((Button)sender).Tag?.ToString() ?? "";
+
+                switch (tag)
+                {
+                    case "1":
+                        lblPageTitle.Text = "New Sale";
+                        OpenDialog(() => new SalePageRetail());
+                        break;
+
+                    case "2":
+                        lblPageTitle.Text = "Sale List";
+                        OpenDialog(() => new SalePageListRetail());
+                        break;
+
+                    case "3":
+                        lblPageTitle.Text = "New Purchase";
+                        OpenDialog(() => new PurchasePageRetail());
+                        break;
+
+                    case "4":
+                        lblPageTitle.Text = "Purchase List";
+                        OpenDialog(() => new PurchaseListRetail());
+                        break;
+
+                    case "RTN1":
+                        lblPageTitle.Text = "Return Sale";
+                        OpenDialog(() => new ReturnSalePageListRetail());
+                        break;
+
+                    case "5":
+                        lblPageTitle.Text = "Receipt Voucher";
+                        OpenDialog(() => { var v = new VourcherPage(); v.voucherType = 1; return v; });
+                        break;
+
+                    case "6":
+                        lblPageTitle.Text = "Payment Voucher";
+                        OpenDialog(() => { var v = new VourcherPage(); v.voucherType = 2; return v; });
+                        break;
+
+                    case "9":
+                        lblPageTitle.Text = "Accounts";
+                        OpenDialog(() => new AccountsPage());
+                        break;
+
+                    case "10":
+                        lblPageTitle.Text = "Products";
+                        OpenDialog(() => new ProductsPage());
+                        break;
+
+                    case "11":
+                        lblPageTitle.Text = "Product Groups";
+                        OpenDialog(() => new ProductGroupPage());
+                        break;
+
+                    case "12":
+                        lblPageTitle.Text = "Reports";
+                        OpenDialog(() => new ReportsPage());
+                        break;
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Navigation Error", MessageBoxButton.OK, MessageBoxImage.Warning);
+            }
+        }
+
+        private void OpenDialog(Func<Window> factory)
+        {
+            try
+            {
+                var win = factory();
+                win.Owner = this;
+                win.ShowDialog();
+                // Refresh dashboard KPIs after any transaction window closes
+                if (MainFrame.Content is DashboardPage dp)
+                {
+                    dp.RefreshData();
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Error", MessageBoxButton.OK, MessageBoxImage.Warning);
+            }
+        }
+
+        private void BtnLogout_Click(object sender, RoutedEventArgs e)
+        {
+            var result = MessageBox.Show("Sign out of SAMS Retail?", "Confirm Sign Out",
+                MessageBoxButton.YesNo, MessageBoxImage.Question);
+
+            if (result == MessageBoxResult.Yes)
+            {
+                _clock?.Stop();
+                var login = new SAMSLogin();
+                login.Show();
+                this.Close();
+            }
+        }
+
+        // ── Helper: highlight active nav button ───────────────────────
+        private Button _activeNav;
+
+        private void HighlightNav(Button btn)
+        {
+            if (_activeNav != null)
+                _activeNav.Style = (Style)FindResource("SidebarNavButton");
+
+            btn.Style = (Style)FindResource("SidebarNavButtonActive");
+            _activeNav = btn;
+        }
     }
 }

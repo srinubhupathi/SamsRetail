@@ -381,8 +381,11 @@ namespace SAMSClient
 
             w.saleData = saleDetViewList;
             w.Show();
+        }
 
-
+        private void BtnClose_Click(object sender, RoutedEventArgs e)
+        {
+            this.Close();
         }
     }
 }
