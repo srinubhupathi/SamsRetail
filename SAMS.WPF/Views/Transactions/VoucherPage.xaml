@@ -1,0 +1,126 @@
+<UserControl x:Class="SAMS.WPF.Views.Transactions.VoucherPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource BackgroundBrush}">
+
+    <Grid Margin="24">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="400"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Form -->
+        <Border Grid.Column="0" Style="{StaticResource CardStyle}" Margin="0,0,12,0">
+            <StackPanel>
+                <TextBlock x:Name="txtVoucherTitle" Text="Payment Voucher"
+                           Style="{StaticResource HeadingSmall}" Margin="0,0,0,16"/>
+
+                <Grid Margin="0,0,0,12">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/><ColumnDefinition Width="12"/><ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Grid.Column="0">
+                        <TextBlock Text="VOUCHER NO" Style="{StaticResource FormLabel}"/>
+                        <TextBox x:Name="txtVoucherNo" Style="{StaticResource NumericTextBox}" IsReadOnly="True"
+                                 Background="#F8F9FA"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="2">
+                        <TextBlock Text="MANUAL NO" Style="{StaticResource FormLabel}"/>
+                        <TextBox x:Name="txtManualNo" Style="{StaticResource ModernTextBox}" MaxLength="20"/>
+                    </StackPanel>
+                </Grid>
+
+                <TextBlock Text="VOUCHER DATE *" Style="{StaticResource FormLabel}"/>
+                <DatePicker x:Name="dpVoucherDate" Style="{StaticResource ModernDatePicker}" Margin="0,0,0,12"/>
+
+                <TextBlock x:Name="txtFromLabel" Text="FROM LEDGER (Cash/Bank) *" Style="{StaticResource FormLabel}"/>
+                <ComboBox x:Name="cmbFromLedger" Style="{StaticResource ModernComboBox}"
+                          IsEditable="True" DisplayMemberPath="LedgerName" SelectedValuePath="LedgerID"
+                          Margin="0,0,0,12" SelectionChanged="cmbFromLedger_SelectionChanged"/>
+                <TextBlock x:Name="txtFromBalance" Text="Balance: --"
+                           Foreground="{StaticResource TextSecondaryBrush}" FontSize="11" Margin="0,-8,0,12"/>
+
+                <TextBlock x:Name="txtToLabel" Text="TO LEDGER (Payee) *" Style="{StaticResource FormLabel}"/>
+                <ComboBox x:Name="cmbToLedger" Style="{StaticResource ModernComboBox}"
+                          IsEditable="True" DisplayMemberPath="LedgerName" SelectedValuePath="LedgerID"
+                          Margin="0,0,0,12" SelectionChanged="cmbToLedger_SelectionChanged"/>
+                <TextBlock x:Name="txtToBalance" Text="Balance: --"
+                           Foreground="{StaticResource TextSecondaryBrush}" FontSize="11" Margin="0,-8,0,12"/>
+
+                <TextBlock Text="AMOUNT *" Style="{StaticResource FormLabel}"/>
+                <TextBox x:Name="txtAmount" Style="{StaticResource NumericTextBox}" Text="0.00"
+                         Margin="0,0,0,12" FontSize="18" FontWeight="Bold" Height="44"/>
+
+                <TextBlock Text="CHEQUE / REF NO" Style="{StaticResource FormLabel}"/>
+                <TextBox x:Name="txtChequeNo" Style="{StaticResource ModernTextBox}" MaxLength="30" Margin="0,0,0,12"/>
+
+                <TextBlock Text="NARRATION" Style="{StaticResource FormLabel}"/>
+                <TextBox x:Name="txtNarration" Height="70" Padding="12,8" FontSize="13"
+                         BorderBrush="{StaticResource BorderBrush}" BorderThickness="1"
+                         TextWrapping="Wrap" AcceptsReturn="True" Margin="0,0,0,16">
+                    <TextBox.Template>
+                        <ControlTemplate TargetType="TextBox">
+                            <Border BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="6" Background="White">
+                                <ScrollViewer x:Name="PART_ContentHost" Margin="{TemplateBinding Padding}"/>
+                            </Border>
+                        </ControlTemplate>
+                    </TextBox.Template>
+                </TextBox>
+
+                <Grid>
+                    <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions>
+                    <Button x:Name="btnSave" Grid.Column="0" Content="💾 Save"
+                            Style="{StaticResource SuccessButton}" Margin="0,0,4,0"
+                            Click="btnSave_Click"/>
+                    <Button Grid.Column="1" Content="✕ Clear"
+                            Style="{StaticResource OutlineButton}" Margin="4,0,0,0"
+                            Click="btnClear_Click"/>
+                </Grid>
+            </StackPanel>
+        </Border>
+
+        <!-- List -->
+        <Border Grid.Column="1" Style="{StaticResource CardStyle}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <Grid Grid.Row="0" Margin="0,0,0,12">
+                    <TextBlock x:Name="txtListTitle" Text="Recent Vouchers"
+                               Style="{StaticResource HeadingSmall}" VerticalAlignment="Center"/>
+                    <Button Content="🔄 Refresh" Style="{StaticResource OutlineButton}"
+                            HorizontalAlignment="Right" Padding="12,6" Click="btnRefresh_Click"/>
+                </Grid>
+                <DataGrid Grid.Row="1" x:Name="dgVouchers" Style="{StaticResource ModernDataGrid}"
+                          ColumnHeaderStyle="{StaticResource DataGridColumnHeaderStyle}"
+                          RowStyle="{StaticResource DataGridRowStyle}"
+                          BorderThickness="0">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="No" Binding="{Binding VoucherNo}" Width="60"/>
+                        <DataGridTextColumn Header="Date" Binding="{Binding DateDisplay}" Width="100"/>
+                        <DataGridTextColumn Header="From Ledger" Binding="{Binding FromLedgerName}" Width="*"/>
+                        <DataGridTextColumn Header="To Ledger" Binding="{Binding ToLedgerName}" Width="*"/>
+                        <DataGridTextColumn Header="Amount" Binding="{Binding AmountDisplay}" Width="110">
+                            <DataGridTextColumn.ElementStyle>
+                                <Style TargetType="TextBlock">
+                                    <Setter Property="TextAlignment" Value="Right"/>
+                                    <Setter Property="FontWeight" Value="SemiBold"/>
+                                </Style>
+                            </DataGridTextColumn.ElementStyle>
+                        </DataGridTextColumn>
+                        <DataGridTextColumn Header="Narration" Binding="{Binding Narration}" Width="140"/>
+                        <DataGridTemplateColumn Header="Del" Width="50">
+                            <DataGridTemplateColumn.CellTemplate>
+                                <DataTemplate>
+                                    <Button Content="🗑" Style="{StaticResource IconButton}" Foreground="Red"
+                                            Click="btnDeleteVoucher_Click"/>
+                                </DataTemplate>
+                            </DataGridTemplateColumn.CellTemplate>
+                        </DataGridTemplateColumn>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

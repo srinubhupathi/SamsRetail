@@ -1,0 +1,264 @@
+<UserControl x:Class="SAMS.WPF.Views.DashboardView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource BackgroundBrush}">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="24">
+
+            <!-- Welcome Row -->
+            <Grid Margin="0,0,0,20">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <StackPanel>
+                    <TextBlock x:Name="txtWelcome" Text="Good Morning!" 
+                               Style="{StaticResource HeadingLarge}"/>
+                    <TextBlock Text="Here's what's happening with your business today." 
+                               Style="{StaticResource BodyText}" 
+                               Foreground="{StaticResource TextSecondaryBrush}"
+                               Margin="0,4,0,0"/>
+                </StackPanel>
+            </Grid>
+
+            <!-- KPI Cards Row -->
+            <UniformGrid Columns="4" Rows="1" Margin="0,0,0,20">
+
+                <!-- Today Sales -->
+                <Border Margin="0,0,8,0" CornerRadius="12" Padding="20">
+                    <Border.Background>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                            <GradientStop Color="#667EEA" Offset="0"/>
+                            <GradientStop Color="#764BA2" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Border.Effect>
+                        <DropShadowEffect Color="#667EEA" BlurRadius="20" ShadowDepth="4" Opacity="0.35" Direction="270"/>
+                    </Border.Effect>
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Grid.Row="0" Orientation="Horizontal" VerticalAlignment="Center">
+                            <Border Background="#FFFFFF30" CornerRadius="8" Width="36" Height="36">
+                                <TextBlock Text="💰" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Border>
+                            <TextBlock Text="Today's Sales" Foreground="#FFFFFFCC" FontSize="12" 
+                                       Margin="10,0,0,0" VerticalAlignment="Center"/>
+                        </StackPanel>
+                        <TextBlock x:Name="txtTodaySales" Grid.Row="1" Text="₹ 0.00"
+                                   FontSize="28" FontWeight="Bold" Foreground="White" Margin="0,12,0,4"/>
+                        <TextBlock Grid.Row="2" Text="Bills today" Foreground="#FFFFFFAA" FontSize="11"/>
+                    </Grid>
+                </Border>
+
+                <!-- Today Purchase -->
+                <Border Margin="8,0,8,0" CornerRadius="12" Padding="20">
+                    <Border.Background>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                            <GradientStop Color="#F093FB" Offset="0"/>
+                            <GradientStop Color="#F5576C" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Border.Effect>
+                        <DropShadowEffect Color="#F5576C" BlurRadius="20" ShadowDepth="4" Opacity="0.35" Direction="270"/>
+                    </Border.Effect>
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Grid.Row="0" Orientation="Horizontal">
+                            <Border Background="#FFFFFF30" CornerRadius="8" Width="36" Height="36">
+                                <TextBlock Text="🛒" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Border>
+                            <TextBlock Text="Today's Purchase" Foreground="#FFFFFFCC" FontSize="12" 
+                                       Margin="10,0,0,0" VerticalAlignment="Center"/>
+                        </StackPanel>
+                        <TextBlock x:Name="txtTodayPurchase" Grid.Row="1" Text="₹ 0.00"
+                                   FontSize="28" FontWeight="Bold" Foreground="White" Margin="0,12,0,4"/>
+                        <TextBlock Grid.Row="2" Text="Total purchase amount" Foreground="#FFFFFFAA" FontSize="11"/>
+                    </Grid>
+                </Border>
+
+                <!-- Month Sales -->
+                <Border Margin="8,0,8,0" CornerRadius="12" Padding="20">
+                    <Border.Background>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                            <GradientStop Color="#4FACFE" Offset="0"/>
+                            <GradientStop Color="#00F2FE" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Border.Effect>
+                        <DropShadowEffect Color="#4FACFE" BlurRadius="20" ShadowDepth="4" Opacity="0.35" Direction="270"/>
+                    </Border.Effect>
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Grid.Row="0" Orientation="Horizontal">
+                            <Border Background="#FFFFFF30" CornerRadius="8" Width="36" Height="36">
+                                <TextBlock Text="📈" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Border>
+                            <TextBlock Text="Month Sales" Foreground="#FFFFFFCC" FontSize="12" 
+                                       Margin="10,0,0,0" VerticalAlignment="Center"/>
+                        </StackPanel>
+                        <TextBlock x:Name="txtMonthSales" Grid.Row="1" Text="₹ 0.00"
+                                   FontSize="28" FontWeight="Bold" Foreground="White" Margin="0,12,0,4"/>
+                        <TextBlock x:Name="txtMonthName" Grid.Row="2" Text="This month" Foreground="#FFFFFFAA" FontSize="11"/>
+                    </Grid>
+                </Border>
+
+                <!-- Total Products -->
+                <Border Margin="8,0,0,0" CornerRadius="12" Padding="20">
+                    <Border.Background>
+                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                            <GradientStop Color="#43E97B" Offset="0"/>
+                            <GradientStop Color="#38F9D7" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Border.Effect>
+                        <DropShadowEffect Color="#43E97B" BlurRadius="20" ShadowDepth="4" Opacity="0.35" Direction="270"/>
+                    </Border.Effect>
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Grid.Row="0" Orientation="Horizontal">
+                            <Border Background="#FFFFFF30" CornerRadius="8" Width="36" Height="36">
+                                <TextBlock Text="📦" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Border>
+                            <TextBlock Text="Total Products" Foreground="#FFFFFFCC" FontSize="12" 
+                                       Margin="10,0,0,0" VerticalAlignment="Center"/>
+                        </StackPanel>
+                        <TextBlock x:Name="txtTotalProducts" Grid.Row="1" Text="0"
+                                   FontSize="28" FontWeight="Bold" Foreground="White" Margin="0,12,0,4"/>
+                        <TextBlock Grid.Row="2" Text="Active products" Foreground="#FFFFFFAA" FontSize="11"/>
+                    </Grid>
+                </Border>
+
+            </UniformGrid>
+
+            <!-- Second Row: Charts + Quick Actions -->
+            <Grid Margin="0,0,0,20">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="280"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Monthly Sales Bar Chart -->
+                <Border Grid.Column="0" Style="{StaticResource CardStyle}" Margin="0,0,12,0">
+                    <StackPanel>
+                        <Grid Margin="0,0,0,16">
+                            <TextBlock Text="Monthly Sales Overview" Style="{StaticResource HeadingSmall}"/>
+                            <TextBlock x:Name="txtChartYear" Text="" HorizontalAlignment="Right"
+                                       Foreground="{StaticResource TextSecondaryBrush}" FontSize="12"
+                                       VerticalAlignment="Center"/>
+                        </Grid>
+                        <!-- Simple bar chart using Rectangles -->
+                        <ItemsControl x:Name="salesChartItems" Height="180">
+                            <ItemsControl.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <UniformGrid Rows="1"/>
+                                </ItemsPanelTemplate>
+                            </ItemsControl.ItemsPanel>
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <StackPanel VerticalAlignment="Bottom" Margin="2,0">
+                                        <TextBlock Text="{Binding FormattedAmount}" FontSize="9"
+                                                   HorizontalAlignment="Center" Foreground="{StaticResource TextSecondaryBrush}"
+                                                   Margin="0,0,0,2"/>
+                                        <Rectangle Height="{Binding BarHeight}" Fill="{StaticResource AccentGradientBrush}"
+                                                   RadiusX="3" RadiusY="3"/>
+                                        <TextBlock Text="{Binding MonthName}" FontSize="10"
+                                                   HorizontalAlignment="Center" Foreground="{StaticResource TextSecondaryBrush}"
+                                                   Margin="0,4,0,0"/>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </Border>
+
+                <!-- Quick Actions Panel -->
+                <Border Grid.Column="1" Style="{StaticResource CardStyle}">
+                    <StackPanel>
+                        <TextBlock Text="Quick Actions" Style="{StaticResource HeadingSmall}" Margin="0,0,0,16"/>
+
+                        <Button Content="+ New Sale" Style="{StaticResource AccentButton}"
+                                HorizontalAlignment="Stretch" Margin="0,0,0,8"
+                                Click="QuickNewSale_Click"/>
+                        <Button Content="+ New Purchase" Style="{StaticResource PrimaryButton}"
+                                HorizontalAlignment="Stretch" Margin="0,0,0,8"
+                                Click="QuickNewPurchase_Click"/>
+                        <Button Content="+ New Return" Style="{StaticResource OutlineButton}"
+                                HorizontalAlignment="Stretch" Margin="0,0,0,8"
+                                Click="QuickNewReturn_Click"/>
+                        <Button Content="Stock Report" Style="{StaticResource OutlineButton}"
+                                HorizontalAlignment="Stretch" Margin="0,0,0,8"
+                                Click="QuickStockReport_Click"/>
+
+                        <Separator Style="{StaticResource SectionSeparator}" Margin="0,8"/>
+
+                        <TextBlock Text="Month Summary" Style="{StaticResource HeadingSmall}" Margin="0,0,0,12"/>
+
+                        <Grid Margin="0,0,0,8">
+                            <TextBlock Text="Month Purchase:" Foreground="{StaticResource TextSecondaryBrush}" FontSize="12"/>
+                            <TextBlock x:Name="txtMonthPurchase" Text="₹ 0.00" HorizontalAlignment="Right"
+                                       FontWeight="SemiBold" FontSize="12"/>
+                        </Grid>
+                        <Grid Margin="0,0,0,8">
+                            <TextBlock Text="Total Customers:" Foreground="{StaticResource TextSecondaryBrush}" FontSize="12"/>
+                            <TextBlock x:Name="txtTotalCustomers" Text="0" HorizontalAlignment="Right"
+                                       FontWeight="SemiBold" FontSize="12"/>
+                        </Grid>
+                    </StackPanel>
+                </Border>
+            </Grid>
+
+            <!-- Recent Sales Table -->
+            <Border Style="{StaticResource CardStyle}">
+                <StackPanel>
+                    <Grid Margin="0,0,0,16">
+                        <TextBlock Text="Recent Sales" Style="{StaticResource HeadingSmall}"/>
+                        <Button Content="View All →" HorizontalAlignment="Right"
+                                Style="{StaticResource OutlineButton}" Padding="12,6"
+                                Click="ViewAllSales_Click"/>
+                    </Grid>
+                    <DataGrid x:Name="dgRecentSales" Style="{StaticResource ModernDataGrid}"
+                              ColumnHeaderStyle="{StaticResource DataGridColumnHeaderStyle}"
+                              RowStyle="{StaticResource DataGridRowStyle}"
+                              MaxHeight="260" BorderThickness="0"
+                              SelectionChanged="dgRecentSales_SelectionChanged">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="#" Binding="{Binding SalesID}" Width="60"/>
+                            <DataGridTextColumn Header="Bill No" Binding="{Binding BillDisplay}" Width="100"/>
+                            <DataGridTextColumn Header="Date" Binding="{Binding TransDate}" Width="110"/>
+                            <DataGridTextColumn Header="Customer" Binding="{Binding CustomerName}" Width="*"/>
+                            <DataGridTextColumn Header="Phone" Binding="{Binding Phone}" Width="120"/>
+                            <DataGridTextColumn Header="Amount" Binding="{Binding AmountDisplay}" Width="120">
+                                <DataGridTextColumn.ElementStyle>
+                                    <Style TargetType="TextBlock">
+                                        <Setter Property="TextAlignment" Value="Right"/>
+                                        <Setter Property="FontWeight" Value="SemiBold"/>
+                                        <Setter Property="Foreground" Value="#27AE60"/>
+                                    </Style>
+                                </DataGridTextColumn.ElementStyle>
+                            </DataGridTextColumn>
+                            <DataGridTextColumn Header="Bill Type" Binding="{Binding BillTypeDisplay}" Width="90"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </StackPanel>
+            </Border>
+
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

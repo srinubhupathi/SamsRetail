@@ -1,0 +1,185 @@
+<UserControl x:Class="SAMS.WPF.Views.Masters.ProductsPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource BackgroundBrush}">
+
+    <Grid Margin="24">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="380"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Left: Form -->
+        <Border Grid.Column="0" Style="{StaticResource CardStyle}" Margin="0,0,12,0">
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <StackPanel>
+                    <TextBlock Text="Product Details" Style="{StaticResource HeadingSmall}" Margin="0,0,0,16"/>
+
+                    <TextBlock Text="SECTION *" Style="{StaticResource FormLabel}"/>
+                    <ComboBox x:Name="cmbSection" Style="{StaticResource ModernComboBox}"
+                              DisplayMemberPath="SectionName" SelectedValuePath="SectionID"
+                              Margin="0,0,0,12"
+                              SelectionChanged="cmbSection_SelectionChanged"/>
+
+                    <TextBlock Text="PRODUCT GROUP" Style="{StaticResource FormLabel}"/>
+                    <ComboBox x:Name="cmbGroup" Style="{StaticResource ModernComboBox}"
+                              DisplayMemberPath="GroupName" SelectedValuePath="ProductGroupID"
+                              Margin="0,0,0,12"/>
+
+                    <TextBlock Text="PRODUCT NAME *" Style="{StaticResource FormLabel}"/>
+                    <TextBox x:Name="txtProductName" Style="{StaticResource ModernTextBox}"
+                             Margin="0,0,0,12" MaxLength="200"/>
+
+                    <TextBlock Text="DESCRIPTION" Style="{StaticResource FormLabel}"/>
+                    <TextBox x:Name="txtDescription" Height="60" Padding="12,8" FontSize="13"
+                             BorderBrush="{StaticResource BorderBrush}" BorderThickness="1"
+                             TextWrapping="Wrap" AcceptsReturn="True" Margin="0,0,0,12">
+                        <TextBox.Template>
+                            <ControlTemplate TargetType="TextBox">
+                                <Border BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="6" Background="White">
+                                    <ScrollViewer x:Name="PART_ContentHost" Margin="{TemplateBinding Padding}"/>
+                                </Border>
+                            </ControlTemplate>
+                        </TextBox.Template>
+                    </TextBox>
+
+                    <Grid Margin="0,0,0,12">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                            <ColumnDefinition Width="12"/>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+                        <StackPanel Grid.Column="0">
+                            <TextBlock Text="HSN CODE" Style="{StaticResource FormLabel}"/>
+                            <TextBox x:Name="txtHSN" Style="{StaticResource ModernTextBox}" MaxLength="20"/>
+                        </StackPanel>
+                        <StackPanel Grid.Column="2">
+                            <TextBlock Text="UNIT" Style="{StaticResource FormLabel}"/>
+                            <ComboBox x:Name="cmbUnit" Style="{StaticResource ModernComboBox}"
+                                      DisplayMemberPath="MeasurementName" SelectedValuePath="MeasurementID"/>
+                        </StackPanel>
+                    </Grid>
+
+                    <Grid Margin="0,0,0,12">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                            <ColumnDefinition Width="12"/>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+                        <StackPanel Grid.Column="0">
+                            <TextBlock Text="PURCHASE PRICE" Style="{StaticResource FormLabel}"/>
+                            <TextBox x:Name="txtPurchasePrice" Style="{StaticResource NumericTextBox}" Text="0.00"/>
+                        </StackPanel>
+                        <StackPanel Grid.Column="2">
+                            <TextBlock Text="SALE PRICE" Style="{StaticResource FormLabel}"/>
+                            <TextBox x:Name="txtSalePrice" Style="{StaticResource NumericTextBox}" Text="0.00"/>
+                        </StackPanel>
+                    </Grid>
+
+                    <Grid Margin="0,0,0,12">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                            <ColumnDefinition Width="12"/>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+                        <StackPanel Grid.Column="0">
+                            <TextBlock Text="MRP" Style="{StaticResource FormLabel}"/>
+                            <TextBox x:Name="txtMRP" Style="{StaticResource NumericTextBox}" Text="0.00"/>
+                        </StackPanel>
+                        <StackPanel Grid.Column="2">
+                            <TextBlock Text="REORDER LEVEL" Style="{StaticResource FormLabel}"/>
+                            <TextBox x:Name="txtReorder" Style="{StaticResource NumericTextBox}" Text="0"/>
+                        </StackPanel>
+                    </Grid>
+
+                    <TextBlock Text="TAX" Style="{StaticResource FormLabel}"/>
+                    <ComboBox x:Name="cmbTax" Style="{StaticResource ModernComboBox}"
+                              DisplayMemberPath="TaxName" SelectedValuePath="TaxID"
+                              Margin="0,0,0,12"/>
+
+                    <TextBlock Text="BARCODE" Style="{StaticResource FormLabel}"/>
+                    <TextBox x:Name="txtBarCode" Style="{StaticResource ModernTextBox}" Margin="0,0,0,16"/>
+
+                    <!-- Action Buttons -->
+                    <Grid Margin="0,0,0,8">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition/>
+                            <ColumnDefinition/>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+                        <Button x:Name="btnSave" Grid.Column="0" Content="💾 Save"
+                                Style="{StaticResource SuccessButton}" Margin="0,0,4,0"
+                                Click="btnSave_Click"/>
+                        <Button x:Name="btnUpdate" Grid.Column="1" Content="✏ Update"
+                                Style="{StaticResource PrimaryButton}" Margin="4,0,4,0"
+                                IsEnabled="False" Click="btnUpdate_Click"/>
+                        <Button Grid.Column="2" Content="✕ Clear"
+                                Style="{StaticResource OutlineButton}" Margin="4,0,0,0"
+                                Click="btnClear_Click"/>
+                    </Grid>
+                    <Button x:Name="btnDelete" Content="🗑 Delete Selected"
+                            Style="{StaticResource DangerButton}" HorizontalAlignment="Stretch"
+                            IsEnabled="False" Click="btnDelete_Click"/>
+
+                </StackPanel>
+            </ScrollViewer>
+        </Border>
+
+        <!-- Right: List -->
+        <Border Grid.Column="1" Style="{StaticResource CardStyle}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <Grid Grid.Row="0" Margin="0,0,0,12">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBox x:Name="txtSearch" Style="{StaticResource SearchBox}" Width="260"
+                             HorizontalAlignment="Left"
+                             TextChanged="txtSearch_TextChanged"/>
+                    <ComboBox x:Name="cmbFilterSection" Grid.Column="1" Style="{StaticResource ModernComboBox}"
+                              Width="140" Margin="8,0"
+                              DisplayMemberPath="SectionName" SelectedValuePath="SectionID"
+                              SelectionChanged="cmbFilterSection_SelectionChanged"/>
+                    <TextBlock x:Name="txtCount" Grid.Column="2" VerticalAlignment="Center"
+                               Foreground="{StaticResource TextSecondaryBrush}" FontSize="12"/>
+                </Grid>
+
+                <DataGrid Grid.Row="1" x:Name="dgProducts"
+                          Style="{StaticResource ModernDataGrid}"
+                          ColumnHeaderStyle="{StaticResource DataGridColumnHeaderStyle}"
+                          RowStyle="{StaticResource DataGridRowStyle}"
+                          SelectionChanged="dgProducts_SelectionChanged">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="ID" Binding="{Binding ProductID}" Width="55"/>
+                        <DataGridTextColumn Header="Product Name" Binding="{Binding ProductName}" Width="*"/>
+                        <DataGridTextColumn Header="Group" Binding="{Binding GroupName}" Width="130"/>
+                        <DataGridTextColumn Header="HSN" Binding="{Binding HSN}" Width="80"/>
+                        <DataGridTextColumn Header="Unit" Binding="{Binding UnitName}" Width="70"/>
+                        <DataGridTextColumn Header="MRP" Binding="{Binding MRPDisplay}" Width="90">
+                            <DataGridTextColumn.ElementStyle>
+                                <Style TargetType="TextBlock">
+                                    <Setter Property="TextAlignment" Value="Right"/>
+                                </Style>
+                            </DataGridTextColumn.ElementStyle>
+                        </DataGridTextColumn>
+                        <DataGridTextColumn Header="Sale Price" Binding="{Binding SalePriceDisplay}" Width="90">
+                            <DataGridTextColumn.ElementStyle>
+                                <Style TargetType="TextBlock">
+                                    <Setter Property="TextAlignment" Value="Right"/>
+                                    <Setter Property="FontWeight" Value="SemiBold"/>
+                                    <Setter Property="Foreground" Value="#27AE60"/>
+                                </Style>
+                            </DataGridTextColumn.ElementStyle>
+                        </DataGridTextColumn>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

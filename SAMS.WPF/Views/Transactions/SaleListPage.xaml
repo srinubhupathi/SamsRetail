@@ -1,0 +1,121 @@
+<UserControl x:Class="SAMS.WPF.Views.Transactions.SaleListPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource BackgroundBrush}">
+
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Filter Row -->
+        <Border Grid.Row="0" Style="{StaticResource CardStyle}" Margin="0,0,0,14">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="12"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="12"/>
+                    <ColumnDefinition Width="140"/>
+                    <ColumnDefinition Width="12"/>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="12"/>
+                    <ColumnDefinition Width="160"/>
+                    <ColumnDefinition Width="12"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0">
+                    <TextBlock Text="FROM" Style="{StaticResource FormLabel}"/>
+                    <DatePicker x:Name="dpFrom" Style="{StaticResource ModernDatePicker}" Width="130"/>
+                </StackPanel>
+                <StackPanel Grid.Column="2">
+                    <TextBlock Text="TO" Style="{StaticResource FormLabel}"/>
+                    <DatePicker x:Name="dpTo" Style="{StaticResource ModernDatePicker}" Width="130"/>
+                </StackPanel>
+                <StackPanel Grid.Column="4">
+                    <TextBlock Text="SECTION" Style="{StaticResource FormLabel}"/>
+                    <ComboBox x:Name="cmbSection" Style="{StaticResource ModernComboBox}"
+                              DisplayMemberPath="SectionName" SelectedValuePath="SectionID"/>
+                </StackPanel>
+                <StackPanel Grid.Column="6">
+                    <TextBlock Text="BILL TYPE" Style="{StaticResource FormLabel}"/>
+                    <ComboBox x:Name="cmbBillType" Style="{StaticResource ModernComboBox}">
+                        <ComboBoxItem Content="All" Tag="0" IsSelected="True"/>
+                        <ComboBoxItem Content="Cash" Tag="1"/>
+                        <ComboBoxItem Content="Credit" Tag="2"/>
+                        <ComboBoxItem Content="Card/Swipe" Tag="3"/>
+                        <ComboBoxItem Content="Paytm" Tag="4"/>
+                        <ComboBoxItem Content="Google Pay" Tag="5"/>
+                        <ComboBoxItem Content="Phone Pe" Tag="6"/>
+                    </ComboBox>
+                </StackPanel>
+                <StackPanel Grid.Column="8">
+                    <TextBlock Text="PHONE / SEARCH" Style="{StaticResource FormLabel}"/>
+                    <TextBox x:Name="txtSearch" Style="{StaticResource ModernTextBox}" MaxLength="30"/>
+                </StackPanel>
+                <StackPanel Grid.Column="10" VerticalAlignment="Bottom">
+                    <Button Content="🔍 Search" Style="{StaticResource PrimaryButton}"
+                            Click="btnSearch_Click"/>
+                </StackPanel>
+                <TextBlock x:Name="txtTotal" Grid.Column="12" VerticalAlignment="Bottom"
+                           FontWeight="Bold" FontSize="13" HorizontalAlignment="Right"
+                           Foreground="{StaticResource PrimaryBrush}"/>
+            </Grid>
+        </Border>
+
+        <!-- Grid -->
+        <Border Grid.Row="1" Style="{StaticResource CardStyle}">
+            <DataGrid x:Name="dgSales" Style="{StaticResource ModernDataGrid}"
+                      ColumnHeaderStyle="{StaticResource DataGridColumnHeaderStyle}"
+                      RowStyle="{StaticResource DataGridRowStyle}"
+                      BorderThickness="0">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ID" Binding="{Binding SalesID}" Width="60"/>
+                    <DataGridTextColumn Header="Bill No" Binding="{Binding BillDisplay}" Width="90"/>
+                    <DataGridTextColumn Header="Date" Binding="{Binding DateDisplay}" Width="100"/>
+                    <DataGridTextColumn Header="Customer" Binding="{Binding CustomerName}" Width="*"/>
+                    <DataGridTextColumn Header="Phone" Binding="{Binding Phone}" Width="110"/>
+                    <DataGridTextColumn Header="Section" Binding="{Binding SectionName}" Width="90"/>
+                    <DataGridTextColumn Header="Bill Type" Binding="{Binding BillTypeName}" Width="80"/>
+                    <DataGridTextColumn Header="Amount" Binding="{Binding AmountDisplay}" Width="110">
+                        <DataGridTextColumn.ElementStyle>
+                            <Style TargetType="TextBlock">
+                                <Setter Property="TextAlignment" Value="Right"/>
+                                <Setter Property="FontWeight" Value="SemiBold"/>
+                                <Setter Property="Foreground" Value="#27AE60"/>
+                            </Style>
+                        </DataGridTextColumn.ElementStyle>
+                    </DataGridTextColumn>
+                    <DataGridTemplateColumn Header="Actions" Width="110">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <StackPanel Orientation="Horizontal">
+                                    <Button Content="✏" Style="{StaticResource IconButton}"
+                                            Foreground="{StaticResource PrimaryBrush}"
+                                            ToolTip="Edit" Click="btnEdit_Click"/>
+                                    <Button Content="🗑" Style="{StaticResource IconButton}"
+                                            Foreground="Red" ToolTip="Delete"
+                                            Click="btnDelete_Click"/>
+                                </StackPanel>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Border>
+
+        <!-- Summary -->
+        <Border Grid.Row="2" Background="White" CornerRadius="8" Padding="16,10" Margin="0,10,0,0">
+            <Grid>
+                <TextBlock x:Name="txtSummary" Foreground="{StaticResource TextSecondaryBrush}" FontSize="12"/>
+                <TextBlock x:Name="txtGrandTotal" HorizontalAlignment="Right"
+                           FontWeight="Bold" FontSize="14" Foreground="{StaticResource SuccessBrush}"/>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

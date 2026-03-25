@@ -1,0 +1,185 @@
+<UserControl x:Class="SAMS.WPF.Views.Transactions.ReturnSalePage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource BackgroundBrush}">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="24">
+
+            <!-- Return Info -->
+            <Border Style="{StaticResource CardStyle}" Margin="0,0,0,14">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/><ColumnDefinition Width="12"/>
+                        <ColumnDefinition/><ColumnDefinition Width="12"/>
+                        <ColumnDefinition/><ColumnDefinition Width="12"/>
+                        <ColumnDefinition/><ColumnDefinition Width="12"/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Grid.Column="0">
+                        <TextBlock Text="SECTION *" Style="{StaticResource FormLabel}"/>
+                        <ComboBox x:Name="cmbSection" Style="{StaticResource ModernComboBox}"
+                                  DisplayMemberPath="SectionName" SelectedValuePath="SectionID"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="2">
+                        <TextBlock Text="BILL TYPE" Style="{StaticResource FormLabel}"/>
+                        <ComboBox x:Name="cmbBillType" Style="{StaticResource ModernComboBox}">
+                            <ComboBoxItem Content="Cash" Tag="1" IsSelected="True"/>
+                            <ComboBoxItem Content="Credit" Tag="2"/>
+                            <ComboBoxItem Content="Card/Swipe" Tag="3"/>
+                        </ComboBox>
+                    </StackPanel>
+                    <StackPanel Grid.Column="4">
+                        <TextBlock Text="RETURN DATE *" Style="{StaticResource FormLabel}"/>
+                        <DatePicker x:Name="dpReturnDate" Style="{StaticResource ModernDatePicker}"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="6">
+                        <TextBlock Text="BILL PREFIX" Style="{StaticResource FormLabel}"/>
+                        <TextBox x:Name="txtBillPrefix" Style="{StaticResource ModernTextBox}" MaxLength="5" Text="RET"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="8">
+                        <TextBlock Text="BILL NUMBER" Style="{StaticResource FormLabel}"/>
+                        <TextBox x:Name="txtBillNumber" Style="{StaticResource NumericTextBox}" Text="1"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Customer Info -->
+            <Border Style="{StaticResource CardStyle}" Margin="0,0,0,14">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/><ColumnDefinition Width="12"/>
+                        <ColumnDefinition/><ColumnDefinition Width="12"/>
+                        <ColumnDefinition/><ColumnDefinition Width="12"/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Grid.Column="0">
+                        <TextBlock Text="CUSTOMER NAME" Style="{StaticResource FormLabel}"/>
+                        <TextBox x:Name="txtCustomerName" Style="{StaticResource ModernTextBox}" MaxLength="100"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="2">
+                        <TextBlock Text="PHONE" Style="{StaticResource FormLabel}"/>
+                        <TextBox x:Name="txtPhone" Style="{StaticResource ModernTextBox}" MaxLength="15"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="4">
+                        <TextBlock Text="ADDRESS" Style="{StaticResource FormLabel}"/>
+                        <TextBox x:Name="txtAddress" Style="{StaticResource ModernTextBox}" MaxLength="150"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="6">
+                        <TextBlock Text="PLACE" Style="{StaticResource FormLabel}"/>
+                        <TextBox x:Name="txtPlace" Style="{StaticResource ModernTextBox}" MaxLength="60"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Product Add Row -->
+            <Border Style="{StaticResource CardStyle}" Margin="0,0,0,14">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="240"/>
+                        <ColumnDefinition Width="10"/>
+                        <ColumnDefinition Width="100"/>
+                        <ColumnDefinition Width="10"/>
+                        <ColumnDefinition Width="70"/>
+                        <ColumnDefinition Width="10"/>
+                        <ColumnDefinition Width="80"/>
+                        <ColumnDefinition Width="10"/>
+                        <ColumnDefinition Width="90"/>
+                        <ColumnDefinition Width="10"/>
+                        <ColumnDefinition Width="80"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="80"/>
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Grid.Column="0">
+                        <TextBlock Text="PRODUCT" Style="{StaticResource FormLabel}"/>
+                        <ComboBox x:Name="cmbProduct" Style="{StaticResource ModernComboBox}"
+                                  IsEditable="True" DisplayMemberPath="ProductName" SelectedValuePath="ProductID"
+                                  SelectionChanged="cmbProduct_SelectionChanged"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="2">
+                        <TextBlock Text="BATCH" Style="{StaticResource FormLabel}"/>
+                        <TextBox x:Name="txtBatch" Style="{StaticResource ModernTextBox}" MaxLength="50"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="4">
+                        <TextBlock Text="SIZE" Style="{StaticResource FormLabel}"/>
+                        <TextBox x:Name="txtSize" Style="{StaticResource ModernTextBox}" MaxLength="20"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="6">
+                        <TextBlock Text="QTY" Style="{StaticResource FormLabel}"/>
+                        <TextBox x:Name="txtQty" Style="{StaticResource NumericTextBox}" Text="1"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="8">
+                        <TextBlock Text="RETURN PRICE" Style="{StaticResource FormLabel}"/>
+                        <TextBox x:Name="txtSalePrice" Style="{StaticResource NumericTextBox}" Text="0.00"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="10">
+                        <TextBlock Text="MRP" Style="{StaticResource FormLabel}"/>
+                        <TextBox x:Name="txtMRP" Style="{StaticResource NumericTextBox}" Text="0.00"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="12">
+                        <TextBlock Text="ADD" Style="{StaticResource FormLabel}"/>
+                        <Button Content="+ Add" Style="{StaticResource AccentButton}" Click="btnAddRow_Click"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Items Grid -->
+            <Border Style="{StaticResource CardStyle}" Margin="0,0,0,14">
+                <DataGrid x:Name="dgItems" Style="{StaticResource ModernDataGrid}"
+                          ColumnHeaderStyle="{StaticResource DataGridColumnHeaderStyle}"
+                          RowStyle="{StaticResource DataGridRowStyle}"
+                          MinHeight="150" BorderThickness="0" IsReadOnly="False">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="#" Binding="{Binding Sno}" Width="45" IsReadOnly="True"/>
+                        <DataGridTextColumn Header="Product" Binding="{Binding ProductName}" Width="*" IsReadOnly="True"/>
+                        <DataGridTextColumn Header="Batch" Binding="{Binding BatchNumber}" Width="90"/>
+                        <DataGridTextColumn Header="Size" Binding="{Binding Size}" Width="60"/>
+                        <DataGridTextColumn Header="Qty" Binding="{Binding Quantity}" Width="65"/>
+                        <DataGridTextColumn Header="Price" Binding="{Binding SalePrice}" Width="80"/>
+                        <DataGridTextColumn Header="MRP" Binding="{Binding MRP}" Width="75"/>
+                        <DataGridTextColumn Header="Amount" Binding="{Binding AmountDisplay}" Width="90" IsReadOnly="True">
+                            <DataGridTextColumn.ElementStyle>
+                                <Style TargetType="TextBlock">
+                                    <Setter Property="TextAlignment" Value="Right"/>
+                                    <Setter Property="FontWeight" Value="SemiBold"/>
+                                    <Setter Property="Foreground" Value="#E74C3C"/>
+                                </Style>
+                            </DataGridTextColumn.ElementStyle>
+                        </DataGridTextColumn>
+                        <DataGridTemplateColumn Header="Del" Width="50">
+                            <DataGridTemplateColumn.CellTemplate>
+                                <DataTemplate>
+                                    <Button Content="✕" Style="{StaticResource IconButton}" Foreground="Red"
+                                            Click="btnDeleteRow_Click"/>
+                                </DataTemplate>
+                            </DataGridTemplateColumn.CellTemplate>
+                        </DataGridTemplateColumn>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Border>
+
+            <!-- Save Row -->
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="260"/>
+                </Grid.ColumnDefinitions>
+                <StackPanel Grid.Column="0" Orientation="Horizontal">
+                    <Button Content="💾 Save Return" Style="{StaticResource DangerButton}"
+                            Margin="0,0,8,0" Click="btnSave_Click"/>
+                    <Button Content="✕ Clear" Style="{StaticResource OutlineButton}"
+                            Click="btnClear_Click"/>
+                </StackPanel>
+                <Border Grid.Column="1" Style="{StaticResource CardStyleSmall}">
+                    <Grid>
+                        <TextBlock Text="RETURN TOTAL:" FontWeight="Bold" FontSize="14"
+                                   Foreground="{StaticResource DangerBrush}"/>
+                        <TextBlock x:Name="txtReturnTotal" Text="₹ 0.00" HorizontalAlignment="Right"
+                                   FontWeight="Bold" FontSize="20" Foreground="{StaticResource DangerBrush}"/>
+                    </Grid>
+                </Border>
+            </Grid>
+
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>
